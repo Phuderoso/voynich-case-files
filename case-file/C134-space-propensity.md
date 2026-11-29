@@ -53,3 +53,58 @@ Per stratum as in §1, using Holm-adjusted p. T3: Holm p ≤ 0.05 → **DIFFEREN
 - No reading, no meaning, no claim about what a word is in any language.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+---
+
+## Results (run 2026-11-28, 20:49:11–20:49:48 PT, America/Vancouver; prereg `bb39731`; tool sha256 `6c3e5187…` unchanged)
+Files: [`analysis/C134_results.json`](../analysis/C134_results.json), [`analysis/C134_run_log.txt`](../analysis/C134_run_log.txt), [`analysis/C134_SHA256SUMS`](../analysis/C134_SHA256SUMS); post-hoc: [`analysis/C134_posthoc_shape.json`](../analysis/C134_posthoc_shape.json) from [`tools/c134_posthoc_shape.py`](../tools/c134_posthoc_shape.py) (frozen functions imported unchanged, no new randomness). 37 s wall time. No pilot on the manuscript.
+
+### R1. Gates (recomputed in the frozen run; identical to the pre-freeze prices, `controls` objects equal)
+| Gate | A-size Latin / Italian | B-size Latin / Italian | Bar | |
+|---|---|---|---|---|
+| G-FPR1: T1 rejection at π 0 | 0.052 / 0.028 | 0.048 / 0.048 | ≤ 0.10 | pass |
+| G-POW1: T1 rejection at π 0.10 | 1.000 / 1.000 | 1.000 / 1.000 | ≥ 0.80 | pass |
+| G-FPR2: T2 rejection at π 1 | 0.052 / 0.044 | 0.048 / 0.052 | ≤ 0.10 | pass |
+| G-POW2: T2 rejection at π 0.90 | 0.996 / 1.000 | 1.000 / 1.000 | ≥ 0.80 | pass |
+| G-CAL: max \|mean π̂ − π\| | ≤ 0.002 | ≤ 0.002 | ≤ 0.05 | pass |
+| T3: FPR (0.75 / 0.75); power (Δ 0.15) | Latin 0.040; 1.000 | Italian 0.005; 1.000 | ≤ 0.10; ≥ 0.80 | pass |
+
+### R2. Manuscript (ZL3b; informative counts as §0.2: A 807 commas on 566 lines, B 1,628 on 1,114 lines)
+| | A | B |
+|---|---|---|
+| mean propensity at joins m_N / certain spaces m_S | 0.042 / 0.822 | 0.028 / 0.880 |
+| **mean propensity at commas m_C** | **0.455** | **0.485** |
+| T1 null mean (line joins), sd; z | 0.068, 0.0063; **z 61.6** | 0.052, 0.0040; **z 107.7** |
+| T2 null mean (line spaces), sd; z | 0.725, 0.0097; **z −27.7** | 0.798, 0.0064; **z −48.7** |
+| p T1 / T2 (moment z; normal tail) | < 1e-300 / 9e-170 | < 1e-300 / < 1e-300 |
+| MC check (R 2,000), T1 / T2 | 1/2001 / 1/2001 (floor; agrees) | 1/2001 / 1/2001 (agrees) |
+| **π̂** (page bootstrap 95 %) | **0.530** (0.498–0.563) | **0.537** (0.514–0.556) |
+| AUC C vs N; S vs N; S vs C (descriptive) | 0.916; 0.985; 0.814 | 0.953; 0.993; 0.856 |
+
+Holm over {T1_A, T1_B, T2_A, T2_B, T3}: the four T1/T2 tests < 1e-160; **T3: Δπ̂ = −0.007, z −0.35, p 0.727, Holm 0.727.**
+
+### R3. Verdict (pre-registered rule)
+- **Currier A: HALF-BOUNDARY. Currier B: HALF-BOUNDARY.** In both languages ZL's doubtful gaps sit far above random joins of their own line *and* far below the line's certain spaces, on a model that never saw a comma.
+- **T3: NO DIFFERENCE DETECTED** between A and B (π̂ 0.530 vs 0.537; the gate certifies that a difference of 0.15 would have been seen; the observed ±2 sd band on Δ is about ±0.04). The doubtful gap is the same kind of object in both languages.
+- **EXCLUDED** (gates passed): "commas are placed at random junctions" (down to π ≈ 0.10) and "commas are certain breaks the transcriber merely doubted" (π ≥ 0.90 excluded).
+- **IT2a: NOT TESTABLE** (no uncertain-space mark). Descriptive concordance on identical-glyph lines (registered as descriptive): IT2a writes a separator at 58.3 % of A commas (267/458) and 68.6 % of B commas (619/902); the propensity is higher where it does (A 0.570 vs 0.296, AUC 0.735; B 0.596 vs 0.292, AUC 0.764). The second reader and the certain-space model agree on which doubtful gaps are more break-like (C036's Harris version gave AUC 0.652).
+
+### R4. POST-HOC (labelled; not registered): the commas are not a two-point mixture
+`C134_posthoc_shape.json`. Share of sites with propensity in the middle band 0.2–0.8:
+| | joins | certain spaces | **commas** | two-point mixture at π̂ would give |
+|---|---|---|---|---|
+| A | 5.2 % | 22.7 % | **42.4 %** | 14.5 % |
+| B | 3.7 % | 17.7 % | **46.9 %** | 11.2 % |
+Commas concentrate at **contexts that are themselves ambiguous** — seams where the scribe's own certain spacing goes both ways — not at a mix of clear-break and clear-join contexts. Consequences, stated now:
+1. **π̂ ≈ 0.53 is a mean-equivalent, not "53 % of commas are real breaks".** G-CAL certified π̂ under the two-point plant; the manuscript does not follow that model. Read π̂ as "commas sit halfway along the join→break propensity scale".
+2. It reconciles with C035's f ≈ 0.89: a ranking measure (AUC-based, (AUC_CN − 0.5)/(AUC_SN − 0.5)) gives 0.86 (A) and 0.92 (B) here too, because almost every comma context outranks an ordinary join; the mean is lower because those contexts are mid-scale.
+3. On the cycle question: away from these seams the Voynich word is a very consistent unit (S vs N AUC 0.985–0.993 out of fold); **at the seams the transcriber doubted, the scribe's spacing is itself inconsistent** — cf. C075's seams `r.a`, `s.a`, `l.k`. Whether the doubt is the scribe's (narrow ink gaps, C039/C040) or the transcriber's expectation cannot be separated here (§7).
+
+### R5. Defects and disclosures
+- D1 (wording): the prereg's §5 phrase "a non-rejecting T2 would EXCLUDE 'a mix with ≥ 10 % non-breaks'" only applies to the two-point model; moot here (T2 rejected), and R4 shows the model is not the right picture.
+- The normal tail underflows to 0 for T1 and T2_B; the MC check (floor 1/2001) agrees in direction and significance for all four.
+- Folds by folio number: pages sharing a folio (r/v, foldout panels) are always in the same fold, as registered.
+
+**Seeds used:** 11920–11925 (11925 in the pre-freeze unit test); 11926–11927 reserved, unused. **Next free 11928.**
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

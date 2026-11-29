@@ -26,7 +26,7 @@
 - In P17, all 5 form-B top lines have a form-V twin at alphabet Y+2, with an identical score and identical fragments: 53155/53157, 37835/37837, 37820/37822, 23714/23716, 51664/51666.
 - The same twin appears in P12 (6 of 19), P11 (1 of 7) and P18 (1 of 1). It appears in no null and not in K4. N209774 has 13 form-B top lines and none has a twin.
 - So the B(Y) ≡ V(Y+2) equivalence looks systematic for some alphabet pairs, not universal, and not a one-off coincidence. That fits her "reflection-linked alphabets" guess. Caveat: the files are top lists, so a twin can fall below the cut. I put this in the note to her as a question.
-- Note for Kryptos (C133 verdict + the matched-R lesson + the B(Y)/V(Y+2) twin count); text in `/workspace/voynich/kryptos-notes/2026-11-28-C133-note.md`. The C132 note had already been delivered on 11-27.
+- Note for Kryptos (C133 verdict + the matched-R lesson + the B(Y)/V(Y+2) twin count) — **sent 2026-11-28** (~04:4x PT); text in `/workspace/voynich/kryptos-notes/2026-11-28-C133-note.md`. The C132 note had already been delivered on 11-27.
 
 **Outreach.** None. Nothing in a public thread depends on a four-page hand result.
 
