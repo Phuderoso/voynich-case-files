@@ -58,4 +58,40 @@ D1 comma rate (comma vs space-or-join) per seam A vs B, same null. D2 four-glyph
 ## 8. What this cannot show
 DRIFT does not say *why* (spelling convention, scribe habit, transcriber habit or vocabulary mix by section — different words bring different seams, and the seam rate is a property of the words present). It is not decipherment. NO DRIFT does not prove one scribe or one language. The transcription is ZL's interpretation of the gaps; image checks are out of scope this cycle.
 
+
+## Results (run 2026-11-30, 04:32:56–04:33:38 PT, America/Vancouver; prereg `1c18e3a`; tool sha256 `39c262f0…` unchanged)
+
+### R1. Gates (recomputed in the frozen run; ladders identical to `analysis/C135_gates_prefreeze.json`)
+T1, T2A, T2B pass; T3 fails power (Latin 0.615, Italian 0.370 at δ 0.10) → NOT TESTABLE, as registered in §4.
+
+### R2. Manuscript (ZL3b; commas held out)
+| test | eligible seams | G² | null mean (sd) | excess ratio | p (R 2,000) | Holm | ms-plant power | verdict |
+|---|---|---|---|---|---|---|---|---|
+| T1 A vs B | 87 | 908.0 | 145.3 (31.1) | 6.25 | 1/2001 | 0.002 | 1.00 | **DRIFT** |
+| T2A sections in A (H, P) | 54 | 128.9 | 75.2 (16.7) | 1.71 | 0.0080 | 0.016 | 1.00 | **DRIFT** |
+| T2B sections in B (B, C, H, S, T) | 68 | 800.4 | 447.3 (49.1) | 1.79 | 1/2001 | 0.002 | 1.00 | **DRIFT** |
+| T3 hands in B/H (2 vs 5) | 24 | 37.1 | 32.8 (9.8) | 1.13 | 0.330 | 0.330 | 0.66 | NOT TESTABLE (gates) |
+
+Pooled certain-space rate at eligible seams: A 0.262 (6,557 / 25,028), B 0.302 (15,917 / 52,731); A-H 0.277, A-P 0.270; B-B 0.348, B-C 0.325, B-H 0.342, B-S 0.350, B-T 0.359; B/H hand 2 0.358, hand 5 0.339.
+
+### R3. Registered descriptives (not in Holm)
+- **D1** comma rate per seam A vs B: G² 149.9 vs null 79.2 (sd 14.2), p 1/2001 — the doubtful gaps also drift by seam (C134's equal π̂ is a mean over seams).
+- **D2** four-glyph context instead of the seam, T1: G² 328.5 vs null 134.6 (sd 19.6), excess 2.44 (seam: 6.25), p 1/2001.
+- **D3** T1 per-seam log odds ratio B vs A: inverse-variance common shift **−0.239 (se 0.033)**, only 39 / 87 seams (44.8 %) have B higher, Q 771.5 on 86 df (χ² reference ignores folio clustering; descriptive). **Simpson's reversal:** pooled B spaces *more* (0.302 vs 0.262) only because B's seam mix leans to break-prone seams; seam for seam B breaks slightly *less*, and the A/B drift is mostly seam-specific, not a global shift.
+- **D4** IT2a concordance: T1 G² 907.1 (null 151.5) p 1/2001; T2A 121.2 (75.5) p 0.017; T2B 804.5 (372.6) p 1/2001; T3 34.5 (35.3) p 0.49. Concordant.
+
+### R4. Verdict (pre-registered rule)
+**DRIFT in T1, T2A and T2B; T3 NOT TESTABLE.** At the same glyph seam, the scribe's certain-space rate differs between Currier A and B, and between sections within each language, beyond what folio-to-folio variation produces. A drift of δ 0.10 at half the seams would have been found with power 1.00 in all three; the observed effects are far larger in T1 (excess 6.2×) and modest in T2A/T2B (1.7–1.8×).
+
+### R5. POST-HOC (labelled; not registered): where the A/B drift sits (`tools/c135_posthoc_top_seams.py`, output `analysis/C135_posthoc_top_seams.json`)
+Half of the T1 G² (908.0, reproduced exactly) comes from **6 of 87 seams**. Top: `l·ch` G² 230.8 (A 0.831 of 516 vs B 0.446 of 1,120), `l·sh` 62.8 (0.850 / 0.555), `o·k` 60.0 (0.031 / 0.004), `l·k` 53.2 (0.507 of 75 / 0.136 of 1,138), `d·o` 39.4 (0.050 / 0.237), `y·d` 33.4 (0.820 / 0.928), `s·d` 31.7 (n 16 / 19), `y·o` 28.9 (0.947 / 0.991), `l·d` 27.4 (0.627 / 0.452), `y·l` 24.4 (n 20 / 758). The biggest single difference: after `l`, A breaks before a bench/gallows glyph (`ch`, `sh`, `k`) most of the time and B mostly joins. A candidate explanation, **untested here**, is vocabulary: B's frequent word types may contain `l·ch` / `l·k` word-internally, so the seam rate moves with the word mix rather than with a spacing habit. D2's smaller excess with a four-glyph context points the same way but does not decide it.
+
+### R6. Defects and disclosures
+1. The first gate pricing (tool draft `1a3fd6e0…`) was superseded before the freeze (§0.3); the committed gates are from the frozen tool.
+2. The null permutes stratum labels across folio-units; folio-units with unequal sizes and A/B differing in folio counts make it a conditional test, priced only through the controls. Control FPR 0.005–0.055.
+3. Seams are the C134 parser's glyph pairs (EVA glyph segmentation as that parser defines it), not image-checked glyphs.
+4. DRIFT says nothing about meaning; no decipherment is claimed.
+
+**Seeds.** 11928–11932 used, 11933 reserved (unused). Next free **11934**.
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
