@@ -49,3 +49,44 @@ ZL3b `data/ZL3b-n.txt` (sha256 `bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c
 - The selection of hand 5 is not undone by fresh lines on the same pages. It is only weakened.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+---
+
+## Results (run 2026-12-01, 12:34:03–12:34:05 PT, America/Vancouver, UTC−7; prereg `0bba3da`; tool sha256 `33c75f68…` unchanged)
+Files: [`analysis/C137_results.json`](../analysis/C137_results.json), [`analysis/C137_run_log.txt`](../analysis/C137_run_log.txt), [`analysis/C137_SHA256SUMS`](../analysis/C137_SHA256SUMS) (`sha256sum -c` passes). Results commit `4a055d5`. One run, no re-run.
+
+### R1. Gates (ZL3b, computed before the hand-5 statistic)
+- **G-CAL:** 3 of 48 other pages flagged at p ≤ 0.05 = **0.063** (Wilson 0.021–0.168); ≤ 0.10, **pass**. The three are f16r (A-H), f31r (B-H) and f115v (B-S), with 16–19 tokens each.
+- **Planted pseudo-hands (500 per f, same null array as the real pool):**
+
+| f | 0 | 0.10 | 0.25 | **0.50** | 0.75 | 1.00 |
+|---|---|---|---|---|---|---|
+| rate p ≤ 0.05 | **0.038** | 0.148 | 0.370 | **0.828** (Wilson 0.792–0.859) | 0.988 | 1.000 |
+| mean planted d | 0.107 | 0.215 | 0.328 | 0.560 | 0.777 | 0.975 |
+
+**G-FPR (sim)** 0.038 ≤ 0.10, pass. **G-POW (matched size, f 0.5)** 0.828 ≥ 0.80, **pass**, but by a thin margin: the lower Wilson bound is 0.79. f80 = 0.5. At f 0.25 the rate is 0.37 (information only), so **a C133-style f 0.25 gate would have made this NOT TESTABLE** (§0.4).
+
+### R2. Manuscript
+| | tokens | D (d of pool) | null mean | null 95 % | e = D − null | p |
+|---|---|---|---|---|---|---|
+| **ZL3b T1P** (f48r + f57r + f66v) | 38 | **0.21** | 0.108 | 0.38 | +0.10 | **0.206** |
+| IT2a T1P | 37 | 0.22 | 0.126 | 0.39 | +0.09 | 0.246 |
+| f57r alone, ZL3b (descriptive) | 31 | 0.25 | 0.114 | — | +0.14 | 0.138 |
+| f57r alone, IT2a (descriptive) | 30 | 0.24 | 0.122 | — | +0.12 | 0.209 |
+
+### R3. Verdict
+- **T1P: NOT REPLICATED ON HELD-OUT LINES** (p 0.206, Holm 0.206 in a family of one; IT2a 0.246). With the matched-size gate passed, a held-out mixture of f ≥ 0.5 (about half the dropped lines being Currier A text) is **EXCLUDED**. The power behind that is 0.83. Smaller mixtures (f < 0.5) are **untested**: the power at f 0.25 is only 0.37.
+- **T1H and T1H-x57: NOT TESTABLE (structure).** Only f57r has enough dropped text. f66r: left out (B-T pool too small).
+- **Direction and size.** The dropped lines lean the same way: D 0.21 against a null mean of 0.11, about the d of a pseudo-hand with **one line in ten** replaced (0.215 at f 0.1). On f57r's retained lines, C133 measured e 0.70. On its 31 dropped tokens the descriptive e is 0.14. Either the strong A-ward profile of f57r is concentrated in its unbroken lines, or C131–C133 picked f57r partly because of a lucky draw on those lines. That second reading would be regression to the mean after selection, which is what a held-out check is for. **This cycle cannot tell those two apart.** 38 tokens are too few to measure a small effect.
+- **What it does not say.** It does not overturn C133. C133's T1 stands on its own lines, conditional on the selection. C137 only finds that the fresh lines **do not show an effect of C133's size**. A weaker A-ward lean (up to about f 0.25–0.4) is compatible with both.
+- **Nothing is a breakthrough.** Nothing is read; "mixture" is operational.
+
+### R4. Disclosures
+- **D1 (gate moved after the smoke run).** As §0.4: the gate was moved from f 0.25 to f 0.5 after a smoke run on pool tokens, with no hand-5 number seen. Under the C133 gate the verdict would be NOT TESTABLE. Both readings are printed.
+- **D2 (thin power).** 0.828 with a lower Wilson bound of 0.79. The EXCLUDED clause is as weak as that number.
+- **D3 (one page).** 31 of the 38 tokens are f57r's. This is in effect a held-out check of one page.
+
+### R5. Seeds
+11940 (real nulls), 11941 (plants), 11942 (G-CAL) used; **next free 11943**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
