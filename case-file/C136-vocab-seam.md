@@ -63,4 +63,42 @@ Caveat: the controls give W1 ~330–580 eligible contexts, the manuscript 48, so
 ## 8. What this cannot show
 Only contexts where both *L.R* and *LR* occur can be compared; most of the text has one of them only, so NO DRIFT here cannot say the whole C135 drift is vocabulary, and DRIFT here says the spacing habit itself differs in at least some shared contexts — not why (scribe, convention, transcriber). Fragments are delimited by transcribed gaps, so they inherit ZL's reading of the gaps. It is not decipherment.
 
+
+## Results (run 2026-11-30, 20:44:39–20:50:32 PT, America/Vancouver; prereg `9e13e6a`; tool sha256 `43b89b47…` unchanged)
+
+### R1. Gates (recomputed in the frozen run; identical to `analysis/C136_gates_prefreeze.json`)
+W1 passes; W2B fails power (Latin 0.235, Italian 0.655 at δ 0.25; FPR 0.000) → NOT TESTABLE; W2A NOT TESTABLE (structure, 9 contexts), all as registered in §0/§4.
+
+### R2. Manuscript (ZL3b; commas held out as labels; word-pair contexts)
+| test | eligible contexts | G² | null mean (sd) | excess ratio | p (R 2,000) | Holm | ms-plant power (δ 0.25) | verdict |
+|---|---|---|---|---|---|---|---|---|
+| W1 A vs B | 48 | 62.9 | 63.8 (12.4) | 0.99 | 0.504 | 1.00 | **0.79** | **NO DRIFT DETECTED; NOT EXCLUDED** |
+| W2A sections in A | 9 | — | — | — | — | 1.00 | — | NOT TESTABLE (structure) |
+| W2B sections in B | 34 | 135.2 | 151.0 (16.8) | 0.90 | 0.825 | 1.00 | 0.39 | NOT TESTABLE (gates) |
+
+Informative units (W1): A 54 folio-units, 940 junctions in 43 contexts (28 contexts mixed within A); B 41 units, 1,804 junctions in 47 contexts (42 mixed within B); 42 contexts shared. Pooled certain-space rate in the eligible contexts: A 0.119 (112 / 940), B 0.144 (259 / 1,804). W2B per stratum (units / spaces / joins): B 10 / 87 / 500, C 3 / 10 / 24, H 16 / 42 / 101, S 12 / 79 / 414, T 4 / 23 / 95.
+
+The manuscript-plant power fell **one plant short** of the registered 0.80 (79 / 100), so the rule says NOT EXCLUDED, and it stays that way: no re-run, no bar moved.
+
+### R3. Registered descriptives (not in Holm)
+- **D1 same junctions, seam key:** on exactly the 2,744 junctions inside W1's contexts, C135's seam-level statistic still shows drift — G² 42.4 vs null 26.5 (sd 8.6), **excess 1.60**, p 0.047 (18 eligible seams). Keyed by word-pair context instead, the same junctions give **excess 0.99** (R2). On this subset, conditioning on the words removes the seam drift.
+- **D2 spaceless 3+3 glyph window**, T1: G² 75.1 vs null 87.9 (sd 14.5), excess 0.85, p 0.80 (60 eligible cells). (C135's 2+2 window at 20/5/5 had excess 2.44; thresholds differ, so not a like-for-like comparison.)
+- **D3** Mantel–Haenszel common log OR B vs A over the 48 contexts **−0.39**; B higher in 20 / 42 shared contexts (47.6 %). Pooled B is higher (0.144 vs 0.119): the same Simpson direction as C135.
+- **D4 IT2a concordance:** W1 G² 97.6 vs 86.9, p 0.21; W2A 18.4 vs 13.8, p 0.17; W2B 164.0 vs 153.3, p 0.26. No drift there either (IT2a's `.` includes ZL's doubtful gaps).
+- **D5 top contexts** (10 carry 57 % of the W1 G²; none significant alone): `r|chey` A 3/4 spaces vs B 0/7; `ol|kaiin` A 1/1 vs B 3/31; `or|ol` 5/6 vs 5/14; `or|ar` 0/2 vs 8/13; `shol|dy` 3/7 vs 0/4; `ol|chey` 3/6 vs 4/26; `d|aiin` 3/502 vs 0/305; `y|kaiin` 2/13 vs 1/36; `ol|chy` 2/4 vs 1/9; `s|or` 5/25 vs 2/30. The `l·ch` contexts lean the C135 way (A breaks more) but on single-digit counts.
+- **D6 census** of the 145,856 A/B junctions (no strata): **2,744 (1.9 %) in eligible contexts**, 65,499 (44.9 %) in *pure* contexts (n ≥ 10, always space or always join), 72,733 (49.9 %) in rare contexts (n < 10), 4,880 other ineligible.
+- **D7 complement, seam key:** junctions *outside* the eligible contexts carry G² 885.9 vs null 181.5 (sd 30.1), **excess 4.88**, p 1/2001 — essentially all of C135's T1 drift.
+
+### R4. Verdict (pre-registered rule)
+**W1 NO DRIFT DETECTED INSIDE SHARED WORD-PAIR CONTEXTS, NOT EXCLUDED (manuscript-plant power 0.79 < 0.80); W2A and W2B NOT TESTABLE.** Where Currier A and B could have written the *same letters* either as two words or as one, they make that choice at the same rate as far as this test can see (excess 0.99, p 0.50), while the very same junctions keyed by glyph seam show the C135-type drift (1.6×). That is what the vocabulary account predicts. But those contexts hold only 1.9 % of the text; essentially all of C135's drift (D7: excess 4.88 on the complement) sits where A and B write *different strings*, and there "vocabulary" and "spacing habit" are the same thing seen twice — no junction-level test can separate them. So: **the vocabulary account is not contradicted, and on the only ground where it can be checked it fits; it is not proven.**
+
+### R5. Defects and disclosures
+1. Power gate raised from δ 0.10 to δ 0.25 before the freeze, after Latin W1 gave 0.640 at δ 0.10 (§0.3). δ 0.10 results are in the ladder.
+2. W2B's control FPR is exactly 0.000 (Latin and Italian): the five-stratum, unequal-unit-size, sparse-cell G² is very conservative under the folio-unit permutation; it failed power and was NOT TESTABLE. A size-matched or stratified null would be needed before sections in B can be asked this way.
+3. Contexts are delimited by ZL's transcribed gaps, so the "word" in a context inherits ZL's reading of every other gap; a junction's context depends on its neighbours' labels (never on its own).
+4. Control contexts are made mixed by an assumed common noise ε 0.10; real scribal mixing may be structured differently. The controls have 7–12× more eligible contexts than the manuscript; the manuscript-plant check is the binding power figure.
+5. DRIFT / NO DRIFT says nothing about meaning; no decipherment is claimed.
+
+**Seeds.** 11934–11938 used, 11939 reserved (unused). Next free **11940**.
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
