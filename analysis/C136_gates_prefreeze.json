@@ -1,0 +1,463 @@
+{
+ "cycle": "C136",
+ "tool_sha256": "43b89b478f8cc4338b93df50b7c40b2538d47418d9ddb5651bd0c8f0051a2d75",
+ "c135_sha256": "39c262f03c9dff3ba63f7d95e2eade637b3c7b90d1ca7762aaad0853102793c2",
+ "zl_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "started": "2026-11-30 20:35:28 MST",
+ "gates": {
+  "W2A": {
+   "pass": false,
+   "structural": "NOT TESTABLE (structure: 9 eligible cells)"
+  },
+  "W1": {
+   "latin_caesar": {
+    "scale": 0.8143508666081615,
+    "junctions_used": 121202,
+    "lines_used": 2152,
+    "file": "pg218.txt",
+    "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+    "ladder": [
+     {
+      "delta": 0.0,
+      "nsim": 200,
+      "rej": 0.045,
+      "median_p": 0.5124378109452736,
+      "median_eligible_cells": 332.0
+     },
+     {
+      "delta": 0.1,
+      "nsim": 100,
+      "rej": 0.63,
+      "median_p": 0.03482587064676617,
+      "median_eligible_cells": 331.0
+     },
+     {
+      "delta": 0.25,
+      "nsim": 200,
+      "rej": 1.0,
+      "median_p": 0.004975124378109453,
+      "median_eligible_cells": 331.0
+     }
+    ],
+    "first_design": [
+     {
+      "block": "0",
+      "eligible_cells": 330,
+      "strata": {
+       "0": {
+        "units": 54,
+        "units_with_informative": 54,
+        "junctions_in_eligible_cells": 4287,
+        "cells_present": 328
+       },
+       "1": {
+        "units": 41,
+        "units_with_informative": 41,
+        "junctions_in_eligible_cells": 9718,
+        "cells_present": 330
+       }
+      },
+      "cells_shared_by_all_strata": 328
+     }
+    ],
+    "gates": {
+     "G-FPR (rej at delta 0 <= 0.10)": true,
+     "G-POW (rej at delta 0.25 >= 0.80)": true
+    }
+   },
+   "italian_dante": {
+    "scale": 1.0,
+    "junctions_used": 147226,
+    "lines_used": 5395,
+    "file": "pg1012.txt",
+    "sha256": "568035b4af7bda4f69f8ed5dea160f59bcf5b9371c7f2a62a97f94b826c0c1c6",
+    "ladder": [
+     {
+      "delta": 0.0,
+      "nsim": 200,
+      "rej": 0.065,
+      "median_p": 0.5024875621890548,
+      "median_eligible_cells": 582.0
+     },
+     {
+      "delta": 0.1,
+      "nsim": 100,
+      "rej": 0.96,
+      "median_p": 0.004975124378109453,
+      "median_eligible_cells": 577.0
+     },
+     {
+      "delta": 0.25,
+      "nsim": 200,
+      "rej": 1.0,
+      "median_p": 0.004975124378109453,
+      "median_eligible_cells": 576.0
+     }
+    ],
+    "first_design": [
+     {
+      "block": "0",
+      "eligible_cells": 584,
+      "strata": {
+       "0": {
+        "units": 54,
+        "units_with_informative": 54,
+        "junctions_in_eligible_cells": 9815,
+        "cells_present": 580
+       },
+       "1": {
+        "units": 41,
+        "units_with_informative": 41,
+        "junctions_in_eligible_cells": 22675,
+        "cells_present": 584
+       }
+      },
+      "cells_shared_by_all_strata": 580
+     }
+    ],
+    "gates": {
+     "G-FPR (rej at delta 0 <= 0.10)": true,
+     "G-POW (rej at delta 0.25 >= 0.80)": true
+    }
+   },
+   "pass": true
+  },
+  "W2B": {
+   "latin_caesar": {
+    "scale": 1.0,
+    "junctions_used": 103603,
+    "lines_used": 1838,
+    "file": "pg218.txt",
+    "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+    "ladder": [
+     {
+      "delta": 0.0,
+      "nsim": 200,
+      "rej": 0.0,
+      "median_p": 0.9676616915422886,
+      "median_eligible_cells": 266.0
+     },
+     {
+      "delta": 0.1,
+      "nsim": 100,
+      "rej": 0.0,
+      "median_p": 0.8905472636815921,
+      "median_eligible_cells": 261.0
+     },
+     {
+      "delta": 0.25,
+      "nsim": 200,
+      "rej": 0.235,
+      "median_p": 0.14676616915422885,
+      "median_eligible_cells": 260.5
+     }
+    ],
+    "first_design": [
+     {
+      "block": "0",
+      "eligible_cells": 276,
+      "strata": {
+       "0": {
+        "units": 10,
+        "units_with_informative": 10,
+        "junctions_in_eligible_cells": 2779,
+        "cells_present": 274
+       },
+       "1": {
+        "units": 3,
+        "units_with_informative": 3,
+        "junctions_in_eligible_cells": 234,
+        "cells_present": 122
+       },
+       "2": {
+        "units": 16,
+        "units_with_informative": 16,
+        "junctions_in_eligible_cells": 1703,
+        "cells_present": 264
+       },
+       "3": {
+        "units": 12,
+        "units_with_informative": 12,
+        "junctions_in_eligible_cells": 5579,
+        "cells_present": 276
+       },
+       "4": {
+        "units": 4,
+        "units_with_informative": 4,
+        "junctions_in_eligible_cells": 1053,
+        "cells_present": 240
+       }
+      },
+      "cells_shared_by_all_strata": 110
+     }
+    ],
+    "gates": {
+     "G-FPR (rej at delta 0 <= 0.10)": true,
+     "G-POW (rej at delta 0.25 >= 0.80)": false
+    }
+   },
+   "italian_dante": {
+    "scale": 1.0,
+    "junctions_used": 102863,
+    "lines_used": 3774,
+    "file": "pg1012.txt",
+    "sha256": "568035b4af7bda4f69f8ed5dea160f59bcf5b9371c7f2a62a97f94b826c0c1c6",
+    "ladder": [
+     {
+      "delta": 0.0,
+      "nsim": 200,
+      "rej": 0.0,
+      "median_p": 0.9701492537313433,
+      "median_eligible_cells": 373.0
+     },
+     {
+      "delta": 0.1,
+      "nsim": 100,
+      "rej": 0.0,
+      "median_p": 0.8805970149253731,
+      "median_eligible_cells": 372.0
+     },
+     {
+      "delta": 0.25,
+      "nsim": 200,
+      "rej": 0.655,
+      "median_p": 0.024875621890547265,
+      "median_eligible_cells": 370.5
+     }
+    ],
+    "first_design": [
+     {
+      "block": "0",
+      "eligible_cells": 372,
+      "strata": {
+       "0": {
+        "units": 10,
+        "units_with_informative": 10,
+        "junctions_in_eligible_cells": 5135,
+        "cells_present": 371
+       },
+       "1": {
+        "units": 3,
+        "units_with_informative": 3,
+        "junctions_in_eligible_cells": 418,
+        "cells_present": 173
+       },
+       "2": {
+        "units": 16,
+        "units_with_informative": 16,
+        "junctions_in_eligible_cells": 2750,
+        "cells_present": 352
+       },
+       "3": {
+        "units": 12,
+        "units_with_informative": 12,
+        "junctions_in_eligible_cells": 9630,
+        "cells_present": 372
+       },
+       "4": {
+        "units": 4,
+        "units_with_informative": 4,
+        "junctions_in_eligible_cells": 1831,
+        "cells_present": 320
+       }
+      },
+      "cells_shared_by_all_strata": 148
+     }
+    ],
+    "gates": {
+     "G-FPR (rej at delta 0 <= 0.10)": true,
+     "G-POW (rej at delta 0.25 >= 0.80)": false
+    }
+   },
+   "pass": false
+  }
+ },
+ "struct": {
+  "n_junctions": 151709,
+  "n_contexts_used": 55327,
+  "W1": {
+   "design": {
+    "blocks": [
+     {
+      "block": "all",
+      "strata": {
+       "A": {
+        "units": 54,
+        "junctions": 43652
+       },
+       "B": {
+        "units": 41,
+        "junctions": 102204
+       }
+      }
+     }
+    ],
+    "eligible_cells": [
+     48
+    ],
+    "dropped": [],
+    "distinct_arrangements": [
+     27.126352470615792
+    ]
+   },
+   "informative": [
+    {
+     "block": "all",
+     "eligible_cells": 48,
+     "strata": {
+      "A": {
+       "units": 54,
+       "units_with_informative": 54,
+       "junctions_in_eligible_cells": 940,
+       "cells_present": 43
+      },
+      "B": {
+       "units": 41,
+       "units_with_informative": 41,
+       "junctions_in_eligible_cells": 1804,
+       "cells_present": 47
+      }
+     },
+     "cells_shared_by_all_strata": 42
+    }
+   ]
+  },
+  "W2A": {
+   "design": {
+    "blocks": [
+     {
+      "block": "A",
+      "strata": {
+       "H": {
+        "units": 47,
+        "junctions": 29854
+       },
+       "P": {
+        "units": 6,
+        "junctions": 9771
+       }
+      }
+     }
+    ],
+    "eligible_cells": [
+     9
+    ],
+    "dropped": [
+     {
+      "block": "A",
+      "stratum": "S",
+      "units": 1,
+      "junctions": 3257
+     },
+     {
+      "block": "A",
+      "stratum": "T",
+      "units": 1,
+      "junctions": 770
+     }
+    ],
+    "distinct_arrangements": [
+     7.360924214642383
+    ]
+   },
+   "informative": [
+    {
+     "block": "A",
+     "eligible_cells": 9,
+     "strata": {
+      "H": {
+       "units": 47,
+       "units_with_informative": 47,
+       "junctions_in_eligible_cells": 517,
+       "cells_present": 9
+      },
+      "P": {
+       "units": 6,
+       "units_with_informative": 6,
+       "junctions_in_eligible_cells": 152,
+       "cells_present": 9
+      }
+     },
+     "cells_shared_by_all_strata": 9
+    }
+   ]
+  },
+  "W2B": {
+   "design": {
+    "blocks": [
+     {
+      "block": "B",
+      "strata": {
+       "B": {
+        "units": 10,
+        "junctions": 27019
+       },
+       "C": {
+        "units": 3,
+        "junctions": 2097
+       },
+       "H": {
+        "units": 16,
+        "junctions": 14393
+       },
+       "S": {
+        "units": 12,
+        "junctions": 49748
+       },
+       "T": {
+        "units": 4,
+        "junctions": 8947
+       }
+      }
+     }
+    ],
+    "eligible_cells": [
+     34
+    ],
+    "dropped": [],
+    "distinct_arrangements": [
+     25.358729778280612
+    ]
+   },
+   "informative": [
+    {
+     "block": "B",
+     "eligible_cells": 34,
+     "strata": {
+      "B": {
+       "units": 10,
+       "units_with_informative": 10,
+       "junctions_in_eligible_cells": 587,
+       "cells_present": 32
+      },
+      "C": {
+       "units": 3,
+       "units_with_informative": 3,
+       "junctions_in_eligible_cells": 34,
+       "cells_present": 16
+      },
+      "H": {
+       "units": 16,
+       "units_with_informative": 16,
+       "junctions_in_eligible_cells": 143,
+       "cells_present": 27
+      },
+      "S": {
+       "units": 12,
+       "units_with_informative": 12,
+       "junctions_in_eligible_cells": 493,
+       "cells_present": 34
+      },
+      "T": {
+       "units": 4,
+       "units_with_informative": 4,
+       "junctions_in_eligible_cells": 118,
+       "cells_present": 25
+      }
+     },
+     "cells_shared_by_all_strata": 10
+    }
+   ]
+  }
+ }
+}
