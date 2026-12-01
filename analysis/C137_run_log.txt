@@ -1,0 +1,19 @@
+C137 run start 2026-12-01 12:34:03 MST
+33c75f6822b30356ff647e202f4b1ac963242e8ad8ad7c301c81d9d85d863646  tools/c137_heldout_hand5.py
+259472b33a4433647f8ac1680d4a3ea92ff475e2213931fa72ddace5fef1d3ea  tools/c131_intermediate_pages.py
+da797e7a3b65ce0ca04257c1a54a5d2b1009a31a8addbb000c7041c0eca01f92  tools/c133_hand_stratum.py
+0239d97f792fe1a33605a893da468f3b0db8c3697d114433a25200fc54292efe  tools/c070_word2_sh.py
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc  data/ZL3b-n.txt
+7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5  data/IT2a-n.txt
+G-CAL 3 48 [1.1s]
+power 0.0 {"rate": 0.038, "wilson": [0.024459922123289107, 0.0585852253992656], "planted_d_mean": 0.10662} [1.2s]
+power 0.1 {"rate": 0.148, "wilson": [0.11956093151848089, 0.18180679992727505], "planted_d_mean": 0.21514} [1.2s]
+power 0.25 {"rate": 0.37, "wilson": [0.328821530528825, 0.4131608702892099], "planted_d_mean": 0.32827999999999996} [1.2s]
+power 0.5 {"rate": 0.828, "wilson": [0.7924518552217157, 0.8585463950220116], "planted_d_mean": 0.5604} [1.3s]
+power 0.75 {"rate": 0.988, "wilson": [0.9740692922810136, 0.9944890800328247], "planted_d_mean": 0.77662} [1.3s]
+power 1.0 {"rate": 1.0, "wilson": [0.9923753814690964, 0.9999999999999999], "planted_d_mean": 0.9751200000000001} [1.4s]
+GATES {"G_CAL": true, "G_FPR_sim": true, "G_POW": true, "G_POW_025_info": false, "f80": 0.5} [1.4s]
+ZL3b {"hand5_herbal": ["f48r", "f57r", "f66v"], "n_tokens": 38, "line_template": [2, 3, 7, 7, 8, 5, 1, 5], "null_mean": 0.10832999999999998, "null_q95": 0.38, "D": 0.20999999999999996, "e": 0.10166999999999998, "p": 0.2063968015992004, "f57r_alone_descriptive": {"n": 31, "D": 0.25, "null_mean": 0.11388, "p": 0.13843078460769614}} [1.5s]
+IT2a {"hand5_herbal": ["f48r", "f57r", "f66v"], "n_tokens": 37, "line_template": [2, 2, 6, 7, 9, 5, 1, 5], "null_mean": 0.125715, "null_q95": 0.39, "D": 0.21999999999999997, "e": 0.09428499999999998, "p": 0.24587706146926536, "f57r_alone_descriptive": {"n": 30, "D": 0.24, "null_mean": 0.12188999999999998, "p": 0.20889555222388806}} [1.7s]
+VERDICT {"T1P": "NOT REPLICATED ON HELD-OUT LINES (EXCLUDED for held-out mixtures f >= 0.5)", "p": 0.2063968015992004, "holm": 0.2063968015992004, "IT2a_p": 0.24587706146926536, "T1H": "NOT TESTABLE (structure)", "T1H-x57": "NOT TESTABLE (structure)"} [1.7s]
+exit 0 end 2026-12-01 12:34:05 MST
