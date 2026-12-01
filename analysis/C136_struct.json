@@ -1,0 +1,196 @@
+{
+ "cycle": "C136",
+ "tool_sha256": "57ea9ff2d537bd204dfcb8baefe7224b55463c7cedd1f6a10e3c2a8d0dd2a02d",
+ "c135_sha256": "39c262f03c9dff3ba63f7d95e2eade637b3c7b90d1ca7762aaad0853102793c2",
+ "zl_sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+ "started": "2026-11-30 20:32:32 MST",
+ "gates": {},
+ "struct": {
+  "n_junctions": 151709,
+  "n_contexts_used": 55327,
+  "W1": {
+   "design": {
+    "blocks": [
+     {
+      "block": "all",
+      "strata": {
+       "A": {
+        "units": 54,
+        "junctions": 43652
+       },
+       "B": {
+        "units": 41,
+        "junctions": 102204
+       }
+      }
+     }
+    ],
+    "eligible_cells": [
+     48
+    ],
+    "dropped": [],
+    "distinct_arrangements": [
+     27.126352470615792
+    ]
+   },
+   "informative": [
+    {
+     "block": "all",
+     "eligible_cells": 48,
+     "strata": {
+      "A": {
+       "units": 54,
+       "units_with_informative": 54,
+       "junctions_in_eligible_cells": 940,
+       "cells_present": 43
+      },
+      "B": {
+       "units": 41,
+       "units_with_informative": 41,
+       "junctions_in_eligible_cells": 1804,
+       "cells_present": 47
+      }
+     },
+     "cells_shared_by_all_strata": 42
+    }
+   ]
+  },
+  "W2A": {
+   "design": {
+    "blocks": [
+     {
+      "block": "A",
+      "strata": {
+       "H": {
+        "units": 47,
+        "junctions": 29854
+       },
+       "P": {
+        "units": 6,
+        "junctions": 9771
+       }
+      }
+     }
+    ],
+    "eligible_cells": [
+     9
+    ],
+    "dropped": [
+     {
+      "block": "A",
+      "stratum": "S",
+      "units": 1,
+      "junctions": 3257
+     },
+     {
+      "block": "A",
+      "stratum": "T",
+      "units": 1,
+      "junctions": 770
+     }
+    ],
+    "distinct_arrangements": [
+     7.360924214642383
+    ]
+   },
+   "informative": [
+    {
+     "block": "A",
+     "eligible_cells": 9,
+     "strata": {
+      "H": {
+       "units": 47,
+       "units_with_informative": 47,
+       "junctions_in_eligible_cells": 517,
+       "cells_present": 9
+      },
+      "P": {
+       "units": 6,
+       "units_with_informative": 6,
+       "junctions_in_eligible_cells": 152,
+       "cells_present": 9
+      }
+     },
+     "cells_shared_by_all_strata": 9
+    }
+   ]
+  },
+  "W2B": {
+   "design": {
+    "blocks": [
+     {
+      "block": "B",
+      "strata": {
+       "B": {
+        "units": 10,
+        "junctions": 27019
+       },
+       "C": {
+        "units": 3,
+        "junctions": 2097
+       },
+       "H": {
+        "units": 16,
+        "junctions": 14393
+       },
+       "S": {
+        "units": 12,
+        "junctions": 49748
+       },
+       "T": {
+        "units": 4,
+        "junctions": 8947
+       }
+      }
+     }
+    ],
+    "eligible_cells": [
+     34
+    ],
+    "dropped": [],
+    "distinct_arrangements": [
+     25.358729778280612
+    ]
+   },
+   "informative": [
+    {
+     "block": "B",
+     "eligible_cells": 34,
+     "strata": {
+      "B": {
+       "units": 10,
+       "units_with_informative": 10,
+       "junctions_in_eligible_cells": 587,
+       "cells_present": 32
+      },
+      "C": {
+       "units": 3,
+       "units_with_informative": 3,
+       "junctions_in_eligible_cells": 34,
+       "cells_present": 16
+      },
+      "H": {
+       "units": 16,
+       "units_with_informative": 16,
+       "junctions_in_eligible_cells": 143,
+       "cells_present": 27
+      },
+      "S": {
+       "units": 12,
+       "units_with_informative": 12,
+       "junctions_in_eligible_cells": 493,
+       "cells_present": 34
+      },
+      "T": {
+       "units": 4,
+       "units_with_informative": 4,
+       "junctions_in_eligible_cells": 118,
+       "cells_present": 25
+      }
+     },
+     "cells_shared_by_all_strata": 10
+    }
+   ]
+  }
+ }
+}
