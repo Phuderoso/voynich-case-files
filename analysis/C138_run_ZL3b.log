@@ -1,0 +1,8 @@
+ZL3b {"paras_B": 480, "pairs_B": {"space": 18711, "gap": 213, "unc": 1620, "line": 1966}, "dropped_B": {"space": 145, "line": 32, "unc": 14, "gap": 1}, "hands": {"2": {"space": 8657, "gap": 160, "unc": 733, "line": 1052}, "3": {"space": 8963, "line": 799, "unc": 796, "gap": 17}, "4": {"space": 23, "unc": 3, "line": 5}, "5": {"unc": 59, "space": 683, "gap": 36, "line": 78}, "?": {"space": 385, "unc": 29, "line": 32}}} [0.1s]
+ZL3b cal {'M_line': 0.4932778879782446, 'sep_sd': 15.685929665974456, 'G_SEP': True, 'rec_PAUSE_below': 10, 'fp_RULE_below': 0, 'G_REC': True} [38.8s]
+ZL3b H1 SUPPORTED R_line 0.0065 CI [0.1137, 0.2876] M 0.4933 [52.1s]
+ZL3b hand 2 SUPPORTED 0.0544 [0.1804, 0.4741] [59.1s]
+ZL3b hand 3 SUPPORTED -0.0591 [0.1313, 0.4642] [66.5s]
+ZL3b H5 raw SUPPORTED 0.0194 [0.0944, 0.2597] [84.3s]
+ZL3b A (explor) {'n': {'space': 8304, 'line': 1302, 'unc': 796, 'gap': 517}, 'exc_space': 0.1084, 'exc_line': 0.0018, 'R_line': 0.0166, 'exc_unc': 0.4819, 'R_unc': 4.4447, 'exc_gap': 0.0165, 'R_gap': 0.1524} [84.4s]
+done [84.4s]

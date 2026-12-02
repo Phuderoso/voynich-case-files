@@ -1,0 +1,8 @@
+IT2a {"paras_B": 491, "pairs_B": {"space": 20097, "gap": 213, "line": 1970}, "dropped_B": {"space": 47, "line": 5}, "hands": {"2": {"space": 9307, "gap": 158, "line": 1053}, "3": {"space": 9649, "line": 808, "gap": 19}, "5": {"space": 742, "gap": 36, "line": 77}, "?": {"space": 399, "line": 32}}} [0.1s]
+IT2a cal {'M_line': 0.4772301256812689, 'sep_sd': 14.20396736150701, 'G_SEP': True, 'rec_PAUSE_below': 10, 'fp_RULE_below': 0, 'G_REC': True} [38.0s]
+IT2a H1 SUPPORTED R_line 0.0246 CI [0.1171, 0.274] M 0.4772 [52.4s]
+IT2a hand 2 SUPPORTED 0.0233 [0.1627, 0.4297] [60.1s]
+IT2a hand 3 SUPPORTED -0.0301 [0.1081, 0.4499] [67.9s]
+IT2a H5 raw SUPPORTED 0.0461 [0.1053, 0.2517] [86.4s]
+IT2a A (explor) {'n': {'space': 8952, 'line': 1294, 'gap': 544}, 'exc_space': 0.1222, 'exc_line': 0.0025, 'R_line': 0.0203, 'exc_gap': 0.0225, 'R_gap': 0.1841} [86.4s]
+done [86.4s]
