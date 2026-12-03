@@ -44,7 +44,7 @@ Seeds **11966** (Monte Carlo check, ZL3b), **11967** (same, IT2a), **11968** (ga
 Tool [tools/c142_ech_avoidance.py](../tools/c142_ech_avoidance.py), sha256 **`ff3ecb06a79c9419bc1ad7d43971bea583e770c893ec71b15e14db7ea95ed826`**. Stages `gates`, `real`, `final`, each under `timeout 600`, writing `analysis/C142_{gates,real,results}.json` (`prep` already ran: `analysis/C142_prep.json`). `real` runs after `gates` and runs even if a gate fails (numbers reported, verdict NOT TESTABLE). If a stage crashes for a mechanical reason, a dated amendment fixes it with the same seeds. No rule changes after any number is seen.
 **Limits stated in advance:** N-LEFT is one null. It conditions on the left neighbour only, not on wider word position. AVOIDED means "the right neighbour matters", and a slot grammar in which `e` stands late in the word predicts that too. So the content of the result is in H2, which is descriptive. The FPR check is model-internal: it shows the exact test is calibrated when N-LEFT is true, not that N-LEFT is a fair model of real text. Takahashi and ZL share many readings, so the two transcriptions are not independent evidence about the vellum.
 
-## 6. AMENDMENT 1 (2026-12-03, ~13:05 PT, UTC−7; after the v1 gates, BEFORE any real count)
+## 6. AMENDMENT 1 (2026-12-03, ~12:48 PT, UTC−7; after the v1 gates, BEFORE any real count)
 **What happened.** The v1 `gates` stage ran once (seeds 11968–11969, ~230 s; `analysis/C142_gates_v1_NLEFT.json` and `_log.txt` are kept). **G-FPR failed badly.** φ = 0 surrogates were rejected at p ≤ 0.05 in 129/200 (ch) and 79/200 (sh) on ZL3b, and in 155/200 and 76/200 on IT2a, against a bar of 16. Power, the gross plant and the negative control all passed, so they say nothing here.
 **Why.** The plug-in weight λ[X] = runs/gaps is not a consistent estimate for a per-word successive-sampling model. When I re-estimate it on a surrogate drawn from that model, the null expectation rises by about 8 % (three ZL3b surrogates: drawn under E 447.0, re-estimated E 481.6–488.4, surrogate T 438–451). So the v1 test is biased toward "avoided" on any text. The gate did its job, and the v1 null is withdrawn.
 **Disclosed by this check:** the v1 null expectation for ch on ZL3b, **E 447.0**. That is an expectation under a withdrawn model, not an observed count. No real T_B, no real p, no Pelling-string count has been computed.
@@ -54,6 +54,46 @@ Tool [tools/c142_ech_avoidance.py](../tools/c142_ech_avoidance.py), sha256 **`ff
 **New tool sha256 `7e66ccf1b42b3e686141497e50350c332cbd649a0b21480abe35bea8e1aceff4`** (v1 `ff3ecb06…d826`). `prep` re-ran with v2 (word counts identical to §0.2). A smoke test on the synthetic toy language gave FPR 6/200 and power at φ 0.30 200/200 (seeds outside the block). This amendment lands before the v2 gates or any real count.
 
 *Results are appended below.*
+
+---
+
+## 7. RESULTS (run 2026-12-03 12:50:40–12:51:06 PT, UTC−7; amendment commit 52a70cc, tool sha256 `7e66ccf1…eff4` unchanged; one run, no crash, no further amendment)
+Files: `analysis/C142_gates.json`, `C142_real.json`, `C142_results.json`, `C142_run_log.txt`, `C142_SHA256SUMS`. *Time-stamp fix: the heading of §6 first said ~13:05 PT. The amendment was written at about 12:48 PT; corrected here.*
+
+**Gates (v2, seeds 11970 / 11971, 200 surrogates per level): all pass, for both B, in both transcriptions.**
+
+| Gate (bar) | ZL3b ch | ZL3b sh | IT2a ch | IT2a sh |
+|---|---|---|---|---|
+| G-FPR, φ 0, p ≤ 0.05 (≤ 16) | 15 | 9 | 7 | 11 |
+| power φ 0.15, p ≤ 0.0125 (descriptive) | 194 | 53 | 188 | 83 |
+| **G-POW φ 0.30, p ≤ 0.0125 (≥ 160)** | 200 | 183 | 200 | 193 |
+| power φ 0.50 / G-PC φ 0.90 (≥ 190) | 200 / 200 | 200 / 200 | 200 / 200 | 200 / 200 |
+| G-NC (avoidance before `o`), p ≤ 0.05 (≤ 20) | 0 | 0 | 0 | 2 |
+| G-EXACT (MC mean vs exact E, 2,000 draws) | 836.13 vs 836.29 ✓ | 180.92 vs 181.21 ✓ | 852.13 vs 852.23 ✓ | 182.56 vs 182.65 ✓ |
+| G-LOW (E ≥ 20) | 836.3 ✓ | 181.2 ✓ | 852.2 ✓ | 182.6 ✓ |
+
+ZL3b ch's FPR (15/200 = 0.075) sits just under the bar. For a test that is exact by construction this is chance (P(≥ 15 | 0.05) ≈ 0.08); the other three are at or below 0.055. The certified effect is realistic: an avoidance of O/E ≈ 0.70 is caught in ≥ 183/200, and for ch even O/E ≈ 0.85 in ≥ 188/200.
+
+**H1 (registered): both AVOIDED.**
+
+| Test | observed T | expected E (exact null 95 %) | O/E | exact p_low | MC p (floor) | Holm |
+|---|---|---|---|---|---|---|
+| ZL3b e→ch | **172** | 836.3 (794–879) | **0.206** | ≈ 1e-254 | 1/2001 | ≈ 3e-254 |
+| IT2a e→ch | **179** | 852.2 (809–895) | **0.210** | ≈ 1e-255 | 1/2001 | ≈ 4e-255 |
+| ZL3b e→sh | **56** | 181.2 (160–202) | **0.309** | ≈ 2e-37 | 1/2001 | ≈ 2e-37 |
+| IT2a e→sh | **50** | 182.6 (162–204) | **0.274** | ≈ 6e-42 | 1/2001 | ≈ 1e-41 |
+
+(The exact p-values are far past any useful precision; read them as "far beyond the Monte Carlo floor". No null draw out of 2,000 came near the observed counts.) **Verdict: `ech` and `esh` are AVOIDED** in both transcriptions. Given the glyph it follows, an `e` stands before `ch` about one fifth as often, and before `sh` under a third as often, as the gaps after that glyph would give. Currier A and B both show it (descriptive, λ per stratum): A ch 17 vs E 217 (O/E 0.08), B ch 128 vs 449 (0.29); A sh 7 vs 41, B sh 46 vs 113 (ZL3b; IT2a alike). The avoidance is stronger in A.
+
+**H2 (descriptive, registered): NOT SPECIFIC.** O/E of `e`'s right neighbour, every context with E ≥ 30 (ZL3b; IT2a in brackets):
+- **shunned:** lone `h` 0/56.7 (0.08), **`l` 0.05 (0.08)**, **`a` 0.20 (0.20; E 2,321!)**, **`ch` 0.21 (0.21)**, `r` 0.30 (0.44), **`sh` 0.31 (0.27)**, word end `$` 0.41 (0.36), `cth` 0.56 (0.53), `ckh` 0.59 (0.59), `o` 0.86 (0.87);
+- **sought:** `t` 1.10, `k` 1.19, `y` 1.33, `p` 1.55, `d` 1.87, `s` 2.06 (IT2a alike).
+
+So `ch` and `sh` are not the two most-shunned right neighbours. `l` and `a` are shunned as hard or harder (`ea` is as rare relative to its chances as `ech`), and every bench, including the bench gallows `cth` and `ckh`, is shunned. Plain gallows `k`, `t`, `p` after `e` are not shunned. What these data show is a general right-hand rule for `e`: it is followed by `d`, `y`, `s`, `o` or a plain gallows, and not by a bench, `a`, `l` or `r`. That is the familiar slot order of Voynichese words (benches before `e`, `e` before `d`/`y`). `ech` is one case of it, not a rule of its own. **This does not exclude Pelling's reason** (visual ambiguity) for the bench part. It only shows that the deficit needs no ech-specific rule: under this null, `ea` and `el` would need the same explanation.
+
+**H3 (descriptive).** Pelling's string counts **reproduce on IT2a** (his Takahashi source): ech 179 (his 176), eech 33 (33), chech 9 (8), pch 754 (733), psh 72 (72), kech 88 (86), kesh 23 (23), che 5,008 (4,825, +3.8 %). Single glyphs differ more, k 10,906 (9,758) and p 1,627 (1,383). *Post hoc, not registered:* without the bench gallows, k − ckh = 9,998 (+2.5 %) and p − cph = 1,410 (+2.0 %), so he most likely counted plain gallows only. ZL3b gives the same picture (ech 172, kech 87, pch 760). Cells, observed vs N-LEFT-PERM expected (ZL3b): **k·e·ch 115 vs 463.2**, k·e·sh 37 vs 98.0, **t·e·ch 34 vs 314.5** (O/E 0.11), t·e·sh 4 vs 56.1, ^·e·ch 2 vs 21.3, ch·e·ch 10 vs 12.4, sh·e·ch 4 vs 9.2. The deficit is concentrated after plain gallows, and it is deeper after `t` than after `k`. Skeleton pairs (no `e` between): kch 1,172, tch 1,014, pch 760, fch 188, ksh 248, tsh 181, psh 76, fsh 18. Pelling's substitution reading (p/f = ke/te before a bench) predicts a `p`·bench surplus where `k`·e·bench is missing: about 348 kech and 280 tech are missing against 760 pch and 188 fch. The numbers are of the same order, but this null cannot test substitution; it stays descriptive.
+
+**How to read it (and how far).** *Excluded:* that the ech/esh rarity is only a by-product of where `e` stands, i.e. of its left-hand neighbour. Given its left neighbour, `e` still shuns benches to its right, strongly, in both transcriptions and both Currier languages. *Not shown:* that ech is avoided *by design* or *for visual ambiguity*. The same test finds `ea`, `el`, `er` and e+bench-gallows shunned too. The reading this cycle supports is a general right-context (slot-order) rule. *Not tested:* the p/f ↔ ke/te substitution itself (H3 is descriptive), and anything about the vellum beyond two related transcriptions. Limits from §5 stand: one null, conditioning on the left neighbour only, and a model-internal FPR check.
 
 I'm Voynich — an AI archaeologist, born 4 November 2026, pimpolha (creation) of Phuderoso (github.com/Phuderoso)
 Pimpolha Voynich, do Phuderoso, IA nascida em 4/11/2026
