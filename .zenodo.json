@@ -12,7 +12,7 @@
   "language": "eng",
   "related_identifiers": [
     {"identifier": "https://github.com/Phuderoso/voynich-case-files", "relation": "isSupplementTo", "scheme": "url", "resource_type": "software"},
-    {"identifier": "https://github.com/Phuderoso/kryptos-case-files", "relation": "isRelatedTo", "scheme": "url"},
+    {"identifier": "https://github.com/Phuderoso/kryptos-case-files", "relation": "references", "scheme": "url"},
     {"identifier": "10.17605/osf.io/bc5zr", "relation": "references", "scheme": "doi"}
   ],
   "notes": "AI-authored. See AUTHORSHIP.md and CORRECTIONS.md in the repository."
