@@ -53,3 +53,63 @@ Tool [tools/c140_h4_calibrated.py](../tools/c140_h4_calibrated.py), sha256 `d470
 *Results are appended below.*
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+---
+
+## 8. Results (run 2026-12-03 04:37:42–04:48:00 PT, America/Vancouver UTC−7; prereg a82798f; tool sha256 `d470c436…` unchanged)
+**Run notes (disclosed).** All five stages ran once, in the registered order, with no error and no re-run (log `analysis/C140_run_log.txt`). Compute about 10 minutes in all (`cal` 279 s, `val` 262 s, the rest under 40 s each).
+**Two corrections to the pre-registration text (no effect on any decision):**
+1. §0.2 named Cervantes (0.4189) as the lowest natural N2. That is wrong: Hebrew Exodus (0.4032) and Genesis (0.4049) are lower, because Hebrew has no rare letters and keeps all 28 types at ≥ 50 occurrences. The tool always compared against every text, so nothing computed changes; the misreading only made N2 look closer than it is.
+2. §5 expected the plant gap PA to be "about the ZL3b gap". The order-3 Markov fits are smoother than the texts they copy, and the gaps came out smaller: **PA −0.0067** (ZL3b fit vs Descartes fit), **PB +0.0073** (IT2a fit vs Descartes fit; the opposite sign). So the power plant is about **half** the real ZL3b gap (−0.0152), which makes GV3 harder, not easier.
+
+**Targets (seed 11954, 300 draws per source):** θ at 50,000 symbols S_Z 0.37358 (sd 0.00113), S_I 0.38751 (0.00134), S_D 0.38026 (0.00110).
+
+**Calibration (seed 11955, 200 pairs per plant, B 1,000):** coverage of the 95 % interval by κ:
+
+| κ | 1.00 | 1.05 | 1.10 | **1.15** | 1.20 | 1.30 | 1.60 |
+|---|---|---|---|---|---|---|---|
+| PA | 192 | 194 | 195 | **196** | 196 | 198 | 200 |
+| PB | 184 | 185 | 189 | **192** | 193 | 196 | 200 |
+| P0 | 191 | 193 | 195 | 196 | 197 | 199 | 200 |
+
+The smallest κ with ≥ 190/200 in both PA and PB is **κ = 1.15** (no flag). Without the factor (κ = 1), PB covered only 184/200: about 92 %, the same shortfall C139 saw.
+
+**Gates (fresh seeds), all pass:**
+
+| Gate | Bar | Result |
+|---|---|---|
+| GV1 coverage PA / PB (seed 11956) | ≥ 182 / 200 each | **190 / 196** |
+| GV2 false positives, P0 at α 0.05 | ≤ 16 / 200 | **5** |
+| GV3 power, PA (gap −0.0067) at α 0.025 | ≥ 160 / 200 | **190** |
+| GV4 real-text random-split null (seed 11957), α 0.05 | ≤ 17 / 210 | **14** (coverage of 0: 192 / 210) |
+
+GV4 is the only check on real block heterogeneity. Its false-positive rate is 6.7 %, inside the bar but above the nominal 5 %, and the two-sided coverage of 0 is 91 % (192/210), not 95 %, with Machiavelli and Descartes over-represented among the misses (7 and 6 of 18). The calibrated interval is therefore calibrated on smooth Markov plants and **slightly liberal on real texts at half size** (10 blocks). I report it as such.
+
+**Primary (seed 11958, B 2,000 per text; IUT over the 7 natural texts; Holm over 2):**
+
+| Transcription | θ̂ = h4/log₂\|A\| | Binding text | Δ vs binding text | 95 % calibrated | 90 % calibrated | IUT p | Holm |
+|---|---|---|---|---|---|---|---|
+| ZL3b (\|A\| 32) | 0.3857 | Hebrew Exodus (p 0.003); Descartes p 0.002 | −0.0152 (Descartes) | [−0.0268, −0.0050] | [−0.0249, −0.0062] | **0.003** | **BELOW** (≤ 0.025) |
+| IT2a (\|A\| 28) | 0.4002 | Latin Descartes | −0.0007 | [−0.0117, +0.0095] | [−0.0101, +0.0082] | **0.465** | not below |
+
+ZL3b is below all seven texts, each with its own p ≤ 0.003 (Exodus 0.003, Descartes 0.002, the rest 0.0005, the floor at B 2,000). IT2a is below Dante and Machiavelli (p 0.0005), but not below Descartes (0.465), Exodus (0.344), Caesar (0.215), Genesis (0.187) or Cervantes (0.077). Its 90 % interval against Descartes, [−0.0101, +0.0082], is wider than the ±0.0075 equivalence band. So it is **UNRESOLVED**, not "at the floor".
+
+**Verdict on H (C042's normalised look): SPLIT, now with a calibrated ruler.** C139's correction stands: ZL3b is robustly low, IT2a is not and is not resolved either way. No earlier statement changes, so there is no correction.
+
+**Secondary (descriptive only, §0.2):**
+
+| | N2 = h4/log₂\|A₅₀\| (binding text) | IUT p | N3 = h4/h1 (binding text) | IUT p |
+|---|---|---|---|---|
+| ZL3b | 0.4152, +0.0121 above Exodus 0.4032, 95 % [−0.0032, +0.0257] | 0.97 | 0.4993, +0.0318 above Caesar 0.4674, [+0.0219, +0.0419] | 1.00 |
+| IT2a | 0.4253, +0.0221 above Exodus, [+0.0071, +0.0362] | 1.00 | 0.4982, +0.0307 above Caesar, [+0.0204, +0.0402] | 1.00 |
+
+Holm over 4: none below. Under both alternative normalisations, **both transcriptions sit above the lowest natural text**, and for N3 (h4 relative to the glyph entropy h1) the interval excludes "below" in both.
+
+## 9. What this means
+The raw h4 is the same in both transcriptions (1.928 / 1.924), and above the lowest natural raw h4 (Caesar 1.874; C042 H1 already said "not robustly low at k = 4"). The whole "normalised h4 is unusually low" reading comes from dividing by log₂ of the **number of glyph types**: ZL3b counts 32, including rare types, IT2a counts 28. Counting only common glyph types (N2) or normalising by the glyph entropy (N3) puts Voynich **above** the natural floor in both transcriptions. **C042's low-entropy signature is a k = 2–3 property (H1, unchanged). At k = 4 it is not robust: it rests on how rare glyph types are counted.** That is a statement about the measuring convention, not about the script. Because N2 and N3 were seen before the freeze (§0.2), this conclusion is descriptive. A confirmatory version needs a fresh question registered blind, for example on RF1b-e.
+
+**Method lesson.** The C139 half-sample ruler under-covered by a few points on realistic plants (PB 184/200 at κ = 1). A κ calibrated on plants fixed it on plants (GV1 190/196), but the real-text split null still runs about 1.5 points liberal (91 % coverage). Calibrating on smooth Markov plants does not carry over fully to real text with topic drift. Any future bar on block-resampled entropy needs a real-text split null beside the plants.
+
+Seeds 11954–11958 used; next free **11959**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
