@@ -1,0 +1,43 @@
+{
+ "P3": {
+  "seed": 11959,
+  "reps": 200,
+  "B": 2000,
+  "T": -0.05,
+  "half": 194,
+  "withrep": 191,
+  "half_wilson": [
+   0.9361,
+   0.9862
+  ],
+  "with_wilson": [
+   0.9167,
+   0.9761
+  ],
+  "covers_own_estimate_half": 200,
+  "covers_own_estimate_with": 200,
+  "median_width_half": 0.1690264771782764,
+  "median_width_with": 0.169325192852734
+ },
+ "P4": {
+  "seed": 11960,
+  "reps": 200,
+  "B": 2000,
+  "T": 0.0,
+  "half": 184,
+  "withrep": 184,
+  "half_wilson": [
+   0.874,
+   0.9502
+  ],
+  "with_wilson": [
+   0.874,
+   0.9502
+  ],
+  "covers_own_estimate_half": 200,
+  "covers_own_estimate_with": 200,
+  "median_width_half": 0.1695054021494246,
+  "median_width_with": 0.1707021520749413
+ },
+ "GC_pass": true
+}
