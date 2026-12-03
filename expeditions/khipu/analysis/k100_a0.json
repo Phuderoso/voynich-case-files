@@ -1,0 +1,33 @@
+{
+ "k057_results.json": {
+  "equal_except_secs": true,
+  "keys": [
+   "decision",
+   "design",
+   "g0",
+   "primary",
+   "r5_load",
+   "secondary",
+   "secs",
+   "stage"
+  ]
+ },
+ "k058_results.json": {
+  "equal_except_secs": true,
+  "keys": [
+   "G0",
+   "decision",
+   "design",
+   "masked_counts",
+   "primary",
+   "secs",
+   "sens_p",
+   "sens_p_mean",
+   "stage",
+   "without_KH0502",
+   "without_KH0502_sens_p"
+  ]
+ },
+ "pass": true,
+ "seconds": 6.8
+}

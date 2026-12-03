@@ -1,0 +1,202 @@
+{
+ "cycle": "K100",
+ "mode": "fixture",
+ "imports": {
+  "k057_engine": "7e4ebb1859d0ce82b42d9258a14fc757d1af3ca27e5b356563c850f37ec39fce",
+  "k058_engine": "634d809ac952b23ab1dd094c30172506caf8ce5a6a22934b904c61b530f3091c",
+  "k074_colour": "36f77a31ea6594f187068ad9d6541c566f9a5f67ed38f65577e21f263c8c0479",
+  "k080_r5": "cf8b6bf2581843cd4d211963bd73e54b1a72576636da3cede8e70eebd5ad5d48"
+ },
+ "design": {
+  "seeds_k057": {
+   "p_null": 6521,
+   "p_fpr": 6522,
+   "p_pow": 6523,
+   "s_null": 6524,
+   "s_fpr": 6525,
+   "s_pow": 6526
+  },
+  "seeds_k058": {
+   "null": 6527,
+   "fpr": 6528,
+   "power": 6529,
+   "sens": [
+    6530,
+    6531,
+    6532,
+    6533,
+    6534
+   ]
+  },
+  "next_free_seed": 6535,
+  "R": 20000,
+  "N_CAL": 200,
+  "N_POW": 200,
+  "alpha_k057": 0.025,
+  "gate_k057": 0.05,
+  "alpha_k058": 0.05,
+  "gate_k058": 0.08,
+  "power_bar": 0.5,
+  "colour": "KFG primary coding c_prim (K074); c_sort descriptive",
+  "mask": "K008 structure-preserving R5 (kfg_r5, K080)"
+ },
+ "G0": {
+  "okr_sha_ok": true,
+  "kfg_sha_ok": true
+ },
+ "fixture": {
+  "nonseq_excluded": [
+   "KH0521"
+  ],
+  "n_kfg_khipus": 695,
+  "n_R5_kfg_pendants": 2585,
+  "n_colour_cords_kfg": 44327,
+  "k057_empty": {
+   "primary": {
+    "n_khipus": 10,
+    "n_sum": 93,
+    "n_elig": 1012,
+    "T1": 34,
+    "T2": 398
+   },
+   "secondary": {
+    "n_khipus": 289,
+    "n_sum": 901,
+    "n_elig": 12672,
+    "T1": 367,
+    "T2": 966
+   }
+  },
+  "k057_want_k074": {
+   "primary": {
+    "n_khipus": 10,
+    "n_sum": 93,
+    "n_elig": 1012,
+    "T1": 34,
+    "T2": 398
+   },
+   "secondary": {
+    "n_khipus": 289,
+    "n_sum": 901,
+    "n_elig": 12672,
+    "T1": 367,
+    "T2": 966
+   }
+  },
+  "k058_empty": {
+   "n_sum": 49,
+   "n_khipus": 15,
+   "A": 13.576406926406927,
+   "khipus": [
+    "KH0498",
+    "KH0499",
+    "KH0500",
+    "KH0502",
+    "KH0505",
+    "KH0509",
+    "KH0511",
+    "KH0512",
+    "KH0516",
+    "KH0608",
+    "KH0612",
+    "KH0616",
+    "KH0617",
+    "KH0618",
+    "KH0620"
+   ]
+  },
+  "k058_want_k075": {
+   "n_sum": 49,
+   "n_khipus": 15,
+   "A": 13.576406926406927,
+   "khipus": [
+    "KH0498",
+    "KH0499",
+    "KH0500",
+    "KH0502",
+    "KH0505",
+    "KH0509",
+    "KH0511",
+    "KH0512",
+    "KH0516",
+    "KH0608",
+    "KH0612",
+    "KH0616",
+    "KH0617",
+    "KH0618",
+    "KH0620"
+   ]
+  },
+  "r5_primary_okr_vs_kfg": {
+   "KH0359": {
+    "n_r5_kfg": 4,
+    "n_pend_kfg": 173,
+    "n_r5_okr": 5
+   },
+   "KH0405": {
+    "n_r5_kfg": 0,
+    "n_pend_kfg": 30,
+    "n_r5_okr": 0
+   },
+   "KH0491": {
+    "n_r5_kfg": 13,
+    "n_pend_kfg": 89,
+    "n_r5_okr": 12
+   },
+   "KH0492": {
+    "n_r5_kfg": 13,
+    "n_pend_kfg": 118,
+    "n_r5_okr": 13
+   },
+   "KH0503": {
+    "n_r5_kfg": 14,
+    "n_pend_kfg": 82,
+    "n_r5_okr": 14
+   },
+   "KH0504": {
+    "n_r5_kfg": 17,
+    "n_pend_kfg": 103,
+    "n_r5_okr": 17
+   },
+   "KH0506": {
+    "n_r5_kfg": 21,
+    "n_pend_kfg": 289,
+    "n_r5_okr": 21
+   },
+   "KH0507": {
+    "n_r5_kfg": 22,
+    "n_pend_kfg": 162,
+    "n_r5_okr": 22
+   },
+   "KH0513": {
+    "n_r5_kfg": 0,
+    "n_pend_kfg": 101,
+    "n_r5_okr": 1
+   },
+   "KH0514": {
+    "n_r5_kfg": 13,
+    "n_pend_kfg": 112,
+    "n_r5_okr": 13
+   }
+  },
+  "r5_k058_set_kfg": {
+   "KH0498": 2,
+   "KH0499": 1,
+   "KH0500": 1,
+   "KH0502": 10,
+   "KH0505": 21,
+   "KH0509": 16,
+   "KH0511": 3,
+   "KH0512": 7,
+   "KH0516": 33,
+   "KH0608": 0,
+   "KH0612": 0,
+   "KH0616": 6,
+   "KH0617": 0,
+   "KH0618": 0,
+   "KH0620": 4
+  },
+  "pass": true
+ },
+ "secs": 0.5
+}
