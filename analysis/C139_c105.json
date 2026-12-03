@@ -1,0 +1,70 @@
+{
+ "cycle": "C139",
+ "audited": "C105",
+ "seed": 11953,
+ "B": 500,
+ "RB": 200,
+ "subsets": {
+  "IT2a|A": {
+   "runs": 187,
+   "m": 93,
+   "delta": -0.02819570463273969,
+   "pub": [
+    -0.1349753055330533,
+    0.10021188621231569
+   ],
+   "pub_reading": "no difference resolved",
+   "sub": [
+    -0.14248973077768873,
+    0.0812532633163765
+   ],
+   "sub_reading": "no difference resolved"
+  },
+  "IT2a|B": {
+   "runs": 242,
+   "m": 121,
+   "delta": -0.001222678737837983,
+   "pub": [
+    -0.06663751087469565,
+    0.056227960497979484
+   ],
+   "pub_reading": "no difference resolved",
+   "sub": [
+    -0.057739965560876905,
+    0.05544672351839669
+   ],
+   "sub_reading": "no difference resolved"
+  },
+  "ZL3b|A": {
+   "runs": 200,
+   "m": 100,
+   "delta": -0.0026505674847562945,
+   "pub": [
+    -0.11822793562148518,
+    0.10914315905200712
+   ],
+   "pub_reading": "no difference resolved",
+   "sub": [
+    -0.11934743470999976,
+    0.11646825080764817
+   ],
+   "sub_reading": "no difference resolved"
+  },
+  "ZL3b|B": {
+   "runs": 259,
+   "m": 129,
+   "delta": -0.010939317490532455,
+   "pub": [
+    -0.07410108089832779,
+    0.05250230876720118
+   ],
+   "pub_reading": "no difference resolved",
+   "sub": [
+    -0.06782411965049603,
+    0.04922730490408092
+   ],
+   "sub_reading": "no difference resolved"
+  }
+ },
+ "elapsed_s": 62.3
+}
