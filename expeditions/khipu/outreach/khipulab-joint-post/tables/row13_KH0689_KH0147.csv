@@ -1,0 +1,10 @@
+pos,a_cord,a_value,a_alt_value,a_color,a_knots,a_term,a_subsidiaries,b_cord,b_value,b_alt_value,b_color,b_knots,b_term,b_subsidiaries,status
+1,p15,44,,W,"4S(15.0,S),40;4L(21.5,S),4",K,,p1,44,,W,"4S(14.5,Z),40;4L(21.5,S),4",K,0,identical
+2,p16,38,,W,"3S(15.5,Z),30;8L(20.5,S),8",K,,p2,38,,W,"3S(13.5,Z),30;8L(21.0,S),8",K,0,identical
+3,p17,33,,W,"3S(16.0,S),30;3L(22.0,S),3",K,,p3,33,,W,"3S(14.5,Z),30;3L(22.0,S),3",K,3,identical
+4,p18,26,,W,"2S(17.5,S),20;6L(23.5,S),6",K,,p4,26,,W,"2S(15.5,Z),20;6L(22.5,S),6",B,9,identical
+5,p19,18,,W,"1S(16.5,S),10;8L(23.0,S),8",K,,p5,18,,W,"1S(16.0,Z),10;8L(23.0,S),8",K,0,identical
+6,p20,18,,W,"1S(16.0,S),10;8L(21.0,S),8",K,,p6,18,,W,"1S(16.5,Z),10;8L(24.0,S),8",U,22,identical
+7,p21,4,,W:GL(0.0-10.5)/W(10.5-48.0),"4L(23.5,S),4",K,,p7,broken,,NB:KB,,B,2,broken in B
+8,p22,13,,W:AB,"1S(17.0,Z),10;3L(23.0,S),3",K,,p8,13,,W:NB,"1S(17.5,Z),10;3L(24.5,S),3",K,21,identical
+9,p23,7,,W,"7L(21.0,S),7",K,4;0;0;0;4;0;0;0;0,p9,7,,W,"7L(24.5,S),7",K,20,identical
