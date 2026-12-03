@@ -190,5 +190,115 @@ def stage_final():
     out = dict(verdict=v, holm=holm, r_sym={n: R[n]['r_sym'] for n in FILES}, P={n: R[n]['P'] for n in FILES}, gates=G['gates'])
     json.dump(out, open(os.path.join(OUT, 'C143_results.json'), 'w'), indent=1, default=float); log(json.dumps(out, indent=1, default=float))
 
+
+
+# ---------------- AMENDMENT 1 (committed before it runs; frozen run above gave NOT TESTABLE by G-FPR 8/40) ----------------
+# Frozen O/E (C142's left-conditioned N-LEFT-PERM expectation) is not neutral for a pairwise test: the comparator gaps
+# for A->B are the gaps after A's left neighbours, which are themselves shaped by B->A, so x and y share a term (neutral toy
+# median r +0.08, FPR 8/40). A1 replaces the O/E by the adjacent-bigram contingency O/E under QUASI-INDEPENDENCE (diagonal
+# excluded, IPF), keeping r_sym, the pair rule (E >= 30 both ways), RE-PAIR null, decision rule and bars. A1 gates: slot50 /
+# slot10 / sym50 at 40 toys (same bars) and two neutral families at 1,000 toys each (FPR bar: rejections at p <= 0.05
+# <= 70/1000): 'neutral' (as frozen) and 'neutralcol' (adds a column effect gamma_B ~ N(0, 0.5) to the log weights).
+# Seeds: A1 toys [11977, level, rep]; real re-pairing 11978 (ZL3b), 11979 (IT2a). Next free 11980.
+S_A1, S_A1_REAL = 11977, {'ZL3b': 11978, 'IT2a': 11979}
+A1_LEVELS = {'slot50': 40, 'slot10': 40, 'sym50': 40, 'neutral': 1000, 'neutralcol': 1000}
+
+def bigram_pairs(words, focal):
+    """A1 O/E: adjacent focal-unit bigrams inside words; E by quasi-independence (diagonal excluded, IPF on off-diagonal
+    row and column sums). Pairs {A,B} with E >= 30 both ways; x = ln O/E(AB), y = ln O/E(BA), O = 0 -> 0.5."""
+    idx = {x: i for i, x in enumerate(focal)}; K = len(focal); N = np.zeros((K, K))
+    for u in words:
+        for a, b in zip(u, u[1:]):
+            if a in idx and b in idx: N[idx[a], idx[b]] += 1
+    np.fill_diagonal(N, 0); off = ~np.eye(K, dtype=bool); r = N.sum(1); c = N.sum(0); a = np.ones(K); b = np.ones(K)
+    for _ in range(2000):
+        a_new = r / np.maximum((off * b[None, :]).sum(1), 1e-300); b_new = c / np.maximum((off * a_new[:, None]).sum(0), 1e-300)
+        done = np.abs(a_new - a).max() < 1e-9 * a.max() and np.abs(b_new - b).max() < 1e-9 * b.max(); a, b = a_new, b_new
+        if done: break
+    E = np.outer(a, b) * off; P = []
+    for i in range(K):
+        for j in range(i + 1, K):
+            if E[i, j] >= EMIN and E[j, i] >= EMIN:
+                P.append((focal[i], focal[j], float(np.log(max(N[i, j], 0.5) / E[i, j])), float(np.log(max(N[j, i], 0.5) / E[j, i]))))
+    return P, N, E
+
+def toy_a1(level, rep, focal, freq, lens):
+    rng = np.random.default_rng([S_A1, list(A1_LEVELS).index(level), rep])
+    K = len(focal); f = np.array([freq[x] for x in focal], float); f /= f.sum(); W = np.tile(f, (K, 1))
+    if level.startswith('slot'):
+        v = 0.5 if level == 'slot50' else 0.1; rank = rng.permutation(K); W = W * np.where(rank[None, :] > rank[:, None], 1.0, v)
+    elif level == 'sym50':
+        S = np.ones((K, K)); iu = np.triu_indices(K, 1); hit = rng.random(len(iu[0])) < 0.3
+        S[iu[0][hit], iu[1][hit]] = 0.5; S[iu[1][hit], iu[0][hit]] = 0.5; W = W * S
+    else:
+        sig = rng.uniform(0.2, 1.0, K); g = rng.normal(0, 0.5, K) if level == 'neutralcol' else np.zeros(K)
+        W = W * np.exp(g[None, :] + sig[:, None] * rng.normal(size=(K, K)))
+    np.fill_diagonal(W, 0); W /= W.sum(1, keepdims=True); cum = np.cumsum(W, 1)
+    words = []
+    for l in rng.choice(lens, TOY_WORDS):
+        s = [int(rng.choice(K, p=f))]
+        for _ in range(int(l) - 1): s.append(int(np.searchsorted(cum[s[-1]], rng.random() * cum[s[-1], -1])))
+        words.append(tuple(focal[i] for i in s))
+    return words
+
+def run_toy_a1(args):
+    level, rep, focal, freq, lens = args
+    w = toy_a1(level, rep, focal, freq, lens); P, _, _ = bigram_pairs(w, focal)
+    if len(P) < 3: return dict(level=level, rep=rep, P=len(P), r=None, p=1.0)
+    t = perm_test(P, R_PERM_TOY, [S_A1, 99, list(A1_LEVELS).index(level), rep])
+    return dict(level=level, rep=rep, P=len(P), r=t['r_sym'], p=t['p_two'])
+
+def stage_gates_a1():
+    pr = json.load(open(os.path.join(OUT, 'C143_prep.json'))); foc = pr['ZL3b']['focal']
+    w = parse('ZL3b'); freq = Counter(x for u in w for x in u if x in foc)
+    lens = np.array([len([x for x in u if x in foc]) for u in w]); lens = lens[lens >= 1]
+    jobs = [(lv, i, foc, dict(freq), lens) for lv, n in A1_LEVELS.items() for i in range(n)]
+    with Pool(8) as pool: res = pool.map(run_toy_a1, jobs, chunksize=8)
+    out = {}
+    for lv in A1_LEVELS:
+        R = [r for r in res if r['level'] == lv and r['r'] is not None]
+        out[lv] = dict(n=len(R), neg_sig=sum(r['r'] < 0 and r['p'] <= 0.025 for r in R), pos_sig=sum(r['r'] > 0 and r['p'] <= 0.025 for r in R),
+                       rej05=sum(r['p'] <= 0.05 for r in R), median_r=float(np.median([r['r'] for r in R])),
+                       q975_r=float(np.quantile([r['r'] for r in R], 0.975)), max_r=float(max(r['r'] for r in R)))
+        log(lv, out[lv])
+    out['gates'] = dict(G_POW_SLOT=out['slot50']['neg_sig'] >= 36, G_PC_SLOT=out['slot10']['neg_sig'] >= 38, G_POW_SYM=out['sym50']['pos_sig'] >= 36,
+                        G_FPR=out['neutral']['rej05'] <= 70, G_FPR_COL=out['neutralcol']['rej05'] <= 70,
+                        G_WRONGSIGN=out['slot50']['pos_sig'] + out['sym50']['neg_sig'] <= 2)
+    log('A1 gates', out['gates']); json.dump(out, open(os.path.join(OUT, 'C143_a1_gates.json'), 'w'), indent=1)
+
+def stage_real_a1():
+    pr = json.load(open(os.path.join(OUT, 'C143_prep.json'))); foc = pr['ZL3b']['focal']; rep = {}
+    for nme in FILES:
+        P, N, E = bigram_pairs(parse(nme), foc); t = perm_test(P, R_PERM, S_A1_REAL[nme]); t['G_LOW'] = len(P) >= MINPAIRS
+        t['pairs'] = [dict(A=a, B=b, lnOE_AB=x, lnOE_BA=y, O_AB=int(N[foc.index(a), foc.index(b)]), E_AB=float(E[foc.index(a), foc.index(b)]),
+                           O_BA=int(N[foc.index(b), foc.index(a)]), E_BA=float(E[foc.index(b), foc.index(a)])) for a, b, x, y in P]
+        lo, hi = np.log(0.5), np.log(0.8)
+        rel = {(p['A'], p['B']) if p['lnOE_BA'] <= lo and p['lnOE_AB'] >= hi else (p['B'], p['A']) if p['lnOE_AB'] <= lo and p['lnOE_BA'] >= hi else None for p in t['pairs']} - {None}
+        both = sorted((p['A'], p['B']) for p in t['pairs'] if p['lnOE_AB'] <= lo and p['lnOE_BA'] <= lo)
+        seek = sorted((p['A'], p['B']) for p in t['pairs'] if p['lnOE_AB'] >= hi and p['lnOE_BA'] >= hi)
+        cyc = [(a, b, c) for (a, b) in rel for (b2, c) in rel if b2 == b for (c2, a2) in rel if c2 == c and a2 == a and a < b and a < c]
+        t['desc'] = dict(ordered=sorted(rel), n_ordered=len(rel), both_shunned=both, n_both_shunned=len(both), both_sought=seek, n_both_sought=len(seek), three_cycles=cyc)
+        rep[nme] = t; log(nme, {k: t[k] for k in ('r_sym', 'P', 'p_two', 'null_mean', 'null_sd', 'null_q025', 'null_q975', 'G_LOW')})
+        log(nme, 'ordered', len(rel), 'both-shunned', len(both), 'both-sought', len(seek), '3-cycles', len(cyc))
+    json.dump(rep, open(os.path.join(OUT, 'C143_a1_real.json'), 'w'), indent=1, default=float)
+
+def stage_final_a1():
+    G = json.load(open(os.path.join(OUT, 'C143_a1_gates.json'))); R = json.load(open(os.path.join(OUT, 'C143_a1_real.json')))
+    ok = all(G['gates'].values()) and all(R[n]['G_LOW'] for n in FILES)
+    ps = sorted(FILES, key=lambda n: R[n]['p_two']); holm = {}; run = 0
+    for i, n in enumerate(ps): run = max(run, min(1.0, (2 - i) * R[n]['p_two'])); holm[n] = run
+    sg = {n: (np.sign(R[n]['r_sym']) if holm[n] <= 0.05 else 0) for n in FILES}
+    if not ok: v = 'NOT TESTABLE'
+    elif all(s < 0 for s in sg.values()): v = 'SLOT ORDER'
+    elif all(s > 0 for s in sg.values()): v = 'SYMMETRIC'
+    elif all(s == 0 for s in sg.values()): v = 'NOT DETECTED'
+    else: v = 'MIXED'
+    out = dict(verdict_A1=v, frozen_verdict='NOT TESTABLE (G-FPR 8/40 > 4/40)', holm=holm, r_sym_bigram={n: R[n]['r_sym'] for n in FILES},
+               P={n: R[n]['P'] for n in FILES}, gates=G['gates'])
+    json.dump(out, open(os.path.join(OUT, 'C143_results.json'), 'w'), indent=1, default=float); log(json.dumps(out, indent=1, default=float))
+
+
 if __name__ == '__main__':
-    os.chdir(ROOT); dict(prep=stage_prep, gates=stage_gates, real=stage_real, final=stage_final)[sys.argv[1]]()
+    os.chdir(ROOT); dict(prep=stage_prep, gates=stage_gates, real=stage_real, final=stage_final,
+                        gates_a1=stage_gates_a1, real_a1=stage_real_a1, final_a1=stage_final_a1)[sys.argv[1]]()
+

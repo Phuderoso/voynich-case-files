@@ -1,0 +1,5 @@
+slot50 {'n': 40, 'neg_sig': 40, 'pos_sig': 0, 'rej05': 40, 'median_r': -0.6915164819229596, 'median_P': 128.0} [22.4s]
+slot10 {'n': 40, 'neg_sig': 40, 'pos_sig': 0, 'rej05': 40, 'median_r': -0.697024020496213, 'median_P': 124.5} [22.4s]
+sym50 {'n': 40, 'neg_sig': 0, 'pos_sig': 40, 'rej05': 40, 'median_r': 0.9291570965581939, 'median_P': 128.0} [22.4s]
+neutral {'n': 40, 'neg_sig': 0, 'pos_sig': 4, 'rej05': 8, 'median_r': 0.08349776157555203, 'median_P': 127.0} [22.4s]
+gates {'G_POW_SLOT': True, 'G_PC_SLOT': True, 'G_POW_SYM': True, 'G_FPR': False, 'G_WRONGSIGN': True} [22.4s]

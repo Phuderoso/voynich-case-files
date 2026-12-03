@@ -42,4 +42,19 @@ SLOT ORDER says the shunning in Voynichese words is mostly about which glyph may
 ## 6. Seeds and files
 11972–11976 used by this cycle; next free **11977** (11964–11965 still reserved for Kryptos). Tool: [tools/c143_slot_order.py](../tools/c143_slot_order.py). Stages: `prep | gates | real | final`, each under `timeout 600`.
 
+
+## 7. Frozen run (published as run, nothing changed)
+Tool sha256 `ba29d7dc…15ff0` (prereg commit 25e85e5). Logs: [gates](../analysis/C143_frozen_gates.log), [real](../analysis/C143_frozen_real.log), [final](../analysis/C143_frozen_final.log); JSON `C143_gates.json`, `C143_real.json`, `C143_frozen_results.json`.
+- Gates: slot50 40/40 negative and significant (median r −0.69), slot10 40/40 (−0.70), sym50 40/40 positive (+0.93), wrong-sign 0/80. **G-FPR FAILED: neutral toys rejected 8/40 at p ≤ 0.05 (bar 4/40), median r +0.083, 4/40 significantly positive.**
+- Real (computed by the frozen pipeline, now seen and disclosed): **ZL3b r_sym +0.538 (P 104 pairs; re-pair null mean −0.005, 95 % band −0.20…+0.19), IT2a +0.538 (P 106)**, both p at the floor 1e-4. Descriptive: ordered relations 32 / 31, both-shunned pairs 52 / 54, 3-cycles 2 / 2.
+- **Frozen verdict: NOT TESTABLE** (G-FPR). It stays in the record.
+
+## 8. Amendment 1 (committed before it runs; the frozen real value above is known)
+**Diagnosis.** The O/E of §2 is C142's *left-conditioned* expectation. For a single row that is the right null; for a *pairwise* comparison it is not neutral. The comparator gaps for A→B are the gaps after A's left neighbours, and those neighbours are shaped by how often B stands before A, so x and y share a term even when the A→B and B→A preferences are independent. The neutral toy shows it (median +0.08, FPR 0.20).
+**Change.** O/E(A→B) is now the classic adjacent-bigram contingency ratio: N[A,B] = # adjacent focal-unit pairs AB inside words; E[A,B] = a_A·b_B fitted by **quasi-independence** (diagonal excluded, iterative proportional fitting on off-diagonal row and column sums). Unchanged: the focal set, the pair rule E ≥ 30 both ways, x/y with the 0.5 continuity, r_sym, RE-PAIR null (10,000 draws), Holm over the two transcriptions, decision rule, the toy generator and all power/sign bars.
+**Gate changes (stronger, not weaker).** Neutral toys go from 40 to **1,000** (C140/K100 lesson: a 40- or 200-draw FPR gate has a wide CP interval), bar **≤ 70/1000** rejections at p ≤ 0.05. A second neutral family **neutralcol** adds a column effect γ_B ~ N(0, 0.5) to the log weights, same bar. Slot50/slot10/sym50 keep 40 toys and their bars.
+**Tried and dropped before this freeze (disclosed).** (a) Double-centring the frozen O/E (row + column additive fit) on smoke toys rep 99999: neutralcol r +0.246, p 0.003, so it was not adopted. (b) The contingency O/E on smoke toys reps 99999 and 99000–99039 (outside the registered reps): slot50 −0.86, sym50 +0.93; neutral 4/40 and neutralcol 3/40 rejections at 0.05 (medians +0.03, −0.01). No Voynich number was computed with the A1 statistic.
+**Seeds.** A1 toys [11977, level, rep]; real re-pairing 11978 (ZL3b), 11979 (IT2a). Next free **11980**.
+**What A1 can and cannot fix.** The frozen real value (+0.54) points to SYMMETRIC, so an A1 SYMMETRIC is not a blind result; it is reported beside the frozen NOT TESTABLE, and the gates decide whether A1 can be read at all.
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

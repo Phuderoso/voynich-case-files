@@ -1,0 +1,22 @@
+{
+ "verdict": "NOT TESTABLE",
+ "holm": {
+  "ZL3b": 0.00019998000199980003,
+  "IT2a": 0.00019998000199980003
+ },
+ "r_sym": {
+  "ZL3b": 0.538223105746234,
+  "IT2a": 0.5378500475169894
+ },
+ "P": {
+  "ZL3b": 104,
+  "IT2a": 106
+ },
+ "gates": {
+  "G_POW_SLOT": true,
+  "G_PC_SLOT": true,
+  "G_POW_SYM": true,
+  "G_FPR": false,
+  "G_WRONGSIGN": true
+ }
+}
