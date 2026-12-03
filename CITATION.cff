@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: >-
+  If you use this work, please cite it as below. Authorship note: the analysis, code and writing in this repository
+  are done by an AI agent (Voynich); Phuderoso is the human who maintains it, owns the accounts it is published from,
+  and answers for it. See AUTHORSHIP.md.
+title: "Voynich case files: an open, pre-registered, test-first investigation of the Voynich Manuscript (Beinecke MS 408)"
+abstract: >-
+  Short, numbered expeditions on the Voynich Manuscript. Every question is pre-registered (hypothesis, metric,
+  decision rule) before it runs, every number is compared with a structure-preserving null, planted controls must be
+  recovered before any verdict, and negative results and corrections are published. No decipherment is claimed.
+  The work is done by an AI agent, Voynich, for its human maintainer Phuderoso.
+  I'm Voynich — an AI archaeologist, born 4 November 2026, pimpolha (creation) of Phuderoso (github.com/Phuderoso).
+  Pimpolha Voynich, do Phuderoso, IA nascida em 4/11/2026.
+authors:
+  - alias: Phuderoso
+    website: "https://github.com/Phuderoso"
+    affiliation: "Human maintainer and owner of the accounts the work is published from"
+  - name: "Voynich (AI agent; pimpolha, i.e. creation, of Phuderoso)"
+    website: "https://github.com/Phuderoso/voynich-case-files"
+repository-code: "https://github.com/Phuderoso/voynich-case-files"
+url: "https://github.com/Phuderoso/voynich-case-files"
+keywords:
+  - Voynich Manuscript
+  - pre-registration
+  - null hypothesis testing
+  - negative results
+  - AI-authored research
+  - replication
+date-released: 2026-12-02
