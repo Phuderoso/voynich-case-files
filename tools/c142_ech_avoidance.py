@@ -7,18 +7,19 @@ Pre-registered in case-file/C142-ech-avoidance.md. Stages: prep | gates | real |
 Units: EVA glyph units cth|ckh|cph|cfh|ch|sh|<single letter>. Words: [a-z]+ after markup removal, all loci.
 An e-run is a maximal run of 'e' units inside a word; the skeleton is the word with its e-runs removed; an e-run sits in
 a gap g of the skeleton (g = 0..n; left(g) = '^' or skel[g-1]; right(g) = skel[g] or '$').
-Null N-LEFT: each word keeps its skeleton and its number m of e-runs; the m runs are re-placed in m distinct gaps by
-successive weighted sampling with weight lambda[left(g)], lambda[X] = (# e-runs in gaps with left X) / (# gaps with left X),
-estimated on the text under test. The null keeps where 'e' likes to stand (after k, t, ch, sh ...) and ignores what follows.
-Statistic T_B = # e-runs whose right neighbour is B, for B in {ch, sh}. Exact null distribution: per word, the pmf of the
-number of chosen gaps with right == B (closed form for m = 1, enumeration of ordered placements for m <= 4, Monte Carlo
-pmf from 20,000 draws for m > 4), convolved over words. p_low = P_null(T <= T_obs). Holm over 4 = {ch, sh} x {ZL3b, IT2a}.
+AMENDMENT 1 (v2, before any real count): null N-LEFT-PERM. For every left label X, the o_X gaps with left X that hold an
+e-run are re-drawn uniformly (without replacement) from all d_X gaps with left X in the whole text (every word, with or
+without e). The number of e-runs after each glyph is kept exactly; skeletons are untouched; only the right neighbour is
+freed. Under it, T_B = sum over X of independent Hypergeometric(d_X, n_XB, o_X), n_XB = gaps with left X and right B;
+exact null = convolution of these pmfs. p_low = P_null(T <= T_obs). Holm over 4 = {ch, sh} x {ZL3b, IT2a}.
+(v1 null N-LEFT, a per-word successive-sampling model with plug-in weights, failed its own FPR gate 129/200 and 155/200:
+the plug-in weights are not consistent for that model; see the case file, Amendment 1.)
 -- Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (an AI wrote and ran this)"""
 import sys, os, re, json, time, hashlib, itertools
 from collections import Counter, defaultdict
 from multiprocessing import Pool
 import numpy as np
-from scipy.stats import binom
+from scipy.stats import hypergeom
 
 T0 = time.time()
 def log(*a): print(*a, f'[{time.time()-T0:.1f}s]', flush=True)
@@ -27,7 +28,7 @@ FILES = {'ZL3b': 'data/ZL3b-n.txt', 'IT2a': 'data/IT2a-n.txt'}
 SHA = {'ZL3b': 'bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc',
        'IT2a': '7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5'}
 S_MC = {'ZL3b': 11966, 'IT2a': 11967}        # Monte Carlo cross-check of the exact null on the real text
-S_GATE = {'ZL3b': 11968, 'IT2a': 11969}      # surrogates for the gates; next free 11970
+S_GATE = {'ZL3b': 11970, 'IT2a': 11971}      # v2 gate surrogates (v1 spent 11968-11969); next free 11972
 BENCH = ('ch', 'sh')
 R_MC, NSIM, ALPHA, HOLM1, EMIN, EMIN_DESC = 2000, 200, 0.05, 0.0125, 20.0, 30.0
 LEVELS = [('fpr', 0.0, 'B'), ('pc15', 0.15, 'B'), ('pc30', 0.30, 'B'), ('pc50', 0.50, 'B'), ('pc90', 0.90, 'B'),
@@ -72,194 +73,128 @@ def decompose(w):
     return tuple(skel), tuple(gaps)
 
 class Text:
-    """Words grouped by type = (skeleton, m). placement = per type an int array (count, m) of occupied gaps."""
+    """all gaps of all skeletons, as counts n[X, R] (left X, right R); o[X, R] = gaps that hold an e-run"""
     def __init__(self, words):
-        self.types, self.obs = {}, {}
-        tmp = defaultdict(list)
-        for w in words:
-            s, g = decompose(w); tmp[(s, len(g))].append(g)
-        labs = sorted({x for (s, m) in tmp for x in s} | {'^', '$'})
-        self.lab = {x: i for i, x in enumerate(labs)}; self.labs = labs
-        self.den = np.zeros(len(labs))
-        for (s, m), gl in tmp.items():
-            left = np.array([self.lab['^']] + [self.lab[x] for x in s]); right = np.array([self.lab[x] for x in s] + [self.lab['$']])
-            self.types[(s, m)] = dict(left=left, right=right, c=len(gl))
-            self.den += np.bincount(left, minlength=len(labs)) * len(gl)
-            if m: self.obs[(s, m)] = np.array(gl, dtype=np.int64).reshape(len(gl), m)
-        self.n_words = len(words); self.n_runs = sum(a.size for a in self.obs.values())
-    def lam(self, plc):
-        num = np.zeros(len(self.labs))
-        for k, a in plc.items(): num += np.bincount(self.types[k]['left'][a.ravel()], minlength=len(self.labs))
-        return np.where(self.den > 0, num / np.maximum(self.den, 1), 0.0)
-    def T(self, plc, B):
-        b = self.lab.get(B, -1)
-        return int(sum((self.types[k]['right'][a] == b).sum() for k, a in plc.items()))
-    def right_counts(self, plc):
-        c = np.zeros(len(self.labs))
-        for k, a in plc.items(): c += np.bincount(self.types[k]['right'][a.ravel()], minlength=len(self.labs))
-        return c
-    def draw(self, lam, rng, phi=0.0, target='B'):
-        """successive weighted sampling without replacement (Gumbel-top-m); plant multiplies weights at right==target by 1-phi"""
+        dec = [decompose(w) for w in words]
+        labs = sorted({x for s, g in dec for x in s} | {'^', '$'}); self.labs = labs; self.lab = {x: i for i, x in enumerate(labs)}
+        K = len(labs); self.n = np.zeros((K, K), np.int64); self.o = np.zeros((K, K), np.int64)
+        for s, g in dec:
+            L = [self.lab['^']] + [self.lab[x] for x in s]; R = [self.lab[x] for x in s] + [self.lab['$']]
+            for a, b in zip(L, R): self.n[a, b] += 1
+            for gg in g: self.o[L[gg], R[gg]] += 1
+        self.d = self.n.sum(1); self.ox = self.o.sum(1)
+        self.n_words = len(words); self.n_runs = int(self.o.sum())
+        self.rlab = [np.repeat(np.arange(K), self.n[x]) for x in range(K)]
+    def T(self, o, B):
+        b = self.lab.get(B); return int(o[:, b].sum()) if b is not None else 0
+    def null(self, B):
+        b = self.lab.get(B); dist = np.array([1.0]); E = 0.0; V = 0.0
+        if b is None: return dict(dist=dist, mean=0.0)
+        for x in range(len(self.labs)):
+            M, nB, N = int(self.d[x]), int(self.n[x, b]), int(self.ox[x])
+            if N == 0 or nB == 0: continue
+            k = np.arange(0, min(nB, N) + 1); part = hypergeom.pmf(k, M, nB, N)
+            dist = np.convolve(dist, part); E += N * nB / M
+        dist = np.clip(dist, 0, None); dist /= dist.sum()
+        return dict(dist=dist, mean=E)
+    def expected(self):
+        return (self.ox / np.maximum(self.d, 1))[:, None] * self.n
+    def draw(self, rng, phi=0.0, target='B'):
         tgt = [self.lab[x] for x in (BENCH if target == 'B' else (target,)) if x in self.lab]
-        out = {}
-        for k in self.obs:
-            t = self.types[k]; m = k[1]; w = lam[t['left']].copy()
-            if phi: w[np.isin(t['right'], tgt)] *= (1 - phi)
-            with np.errstate(divide='ignore'): lw = np.log(w)
-            key = lw[None, :] + rng.gumbel(size=(t['c'], len(w)))
-            out[k] = np.argsort(-key, axis=1)[:, :m]
-        return out
-
-def word_pmf(w, isB, m, rng):
-    """pmf of #chosen gaps with isB, and inclusion probs pi_g, for successive sampling of m gaps with weights w"""
-    G = len(w); pos = np.flatnonzero(w > 0)
-    if m == 1:
-        p = w[isB].sum() / w.sum(); return np.array([1 - p, p]), w / w.sum()
-    pmf = np.zeros(m + 1); pi = np.zeros(G)
-    if m <= 4 and len(pos) <= 16:
-        tot = w.sum()
-        for seq in itertools.permutations(pos, m):
-            pr, rem = 1.0, tot
-            for g in seq: pr *= w[g] / rem; rem -= w[g]
-            pmf[int(isB[list(seq)].sum())] += pr; pi[list(seq)] += pr
-        return pmf, pi
-    lw = np.log(np.where(w > 0, w, 1e-300)); key = lw[None, :] + rng.gumbel(size=(20000, G))
-    ch = np.argsort(-key, axis=1)[:, :m]; k = isB[ch].sum(1)
-    return np.bincount(k, minlength=m + 1) / 20000.0, np.bincount(ch.ravel(), minlength=G) / 20000.0
-
-def exact_null(txt, lam, B, rng=None, want_pi=False):
-    """exact null pmf of T_B (convolution over words), mean, plus expected right-context counts if want_pi"""
-    b = txt.lab.get(B, -1); rng = rng or np.random.default_rng(0); dist = np.array([1.0]); mean = 0.0
-    erc = np.zeros(len(txt.labs)); nmc = 0
-    for k in txt.obs:
-        t = txt.types[k]; m = k[1]; w = lam[t['left']]; isB = t['right'] == b; c = t['c']
-        if m > 4: nmc += c
-        pmf, pi = word_pmf(w, isB, m, rng)
-        erc += np.bincount(t['right'], weights=pi, minlength=len(txt.labs)) * c
-        mean += c * float((np.arange(len(pmf)) * pmf).sum())
-        if m == 1:
-            if pmf[1] <= 0: continue
-            part = binom.pmf(np.arange(c + 1), c, pmf[1])
-        else:
-            if pmf[0] >= 1: continue
-            part = np.array([1.0]); base = pmf; e = c
-            while e:
-                if e & 1: part = np.convolve(part, base)
-                e >>= 1
-                if e: base = np.convolve(base, base)
-        dist = np.convolve(dist, part)
-        nz = np.flatnonzero(dist > 1e-300); dist = dist[:nz[-1] + 1] if len(nz) else dist
-    dist = np.clip(dist, 0, None); dist /= dist.sum()
-    return dict(dist=dist, mean=mean, erc=erc, n_mc_words=nmc)
+        o = np.zeros_like(self.o)
+        for x in range(len(self.labs)):
+            N = int(self.ox[x])
+            if N == 0: continue
+            r = self.rlab[x]
+            if phi == 0:
+                pick = rng.choice(len(r), N, replace=False)
+            else:
+                w = np.where(np.isin(r, tgt), 1 - phi, 1.0); key = np.log(w) + rng.gumbel(size=len(r))
+                pick = np.argpartition(-key, N - 1)[:N]
+            o[x] = np.bincount(r[pick], minlength=len(self.labs))
+        return o
 
 def ptest(nul, obs):
-    cdf = np.cumsum(nul['dist']); p = float(cdf[obs]) if obs < len(cdf) else 1.0
+    cdf = np.cumsum(nul['dist']); p = float(min(1.0, cdf[obs])) if obs < len(cdf) else 1.0
     q = lambda a: int(np.searchsorted(cdf, a))
     var = float((np.arange(len(nul['dist']))**2 * nul['dist']).sum() - nul['mean']**2)
-    return dict(obs=obs, E=nul['mean'], sd=var ** 0.5, OE=obs / nul['mean'] if nul['mean'] else None,
+    return dict(obs=obs, E=nul['mean'], sd=max(var, 0) ** 0.5, OE=obs / nul['mean'] if nul['mean'] else None,
                 p_low=max(p, 0.0), q025=q(0.025), q975=q(0.975))
 
 def load(name):
     ws, dropped = parse(name); return Text([w for w, _ in ws]), ws, dropped
-
-def sim_one(args):
-    name, lev, phi, target, i = args
-    txt = G_TXT[name]; rng = np.random.default_rng([S_GATE[name], LEVELS.index((lev, phi, target)), i])
-    sur = txt.draw(G_LAM[name], rng, phi, target); lam = txt.lam(sur); r = {}
-    for B in BENCH:
-        r[B] = ptest(exact_null(txt, lam, B, rng), txt.T(sur, B))['p_low']
-    return lev, i, r
-
-G_TXT, G_LAM = {}, {}
-def init_pool(names):
-    for n in names:
-        t, _, _ = load(n); G_TXT[n] = t; G_LAM[n] = t.lam(t.obs)
 
 def stage_prep():
     rep = {}
     for n in FILES:
         h = sha(FILES[n]); assert h == SHA[n], (n, h)
         txt, ws, dr = load(n)
-        rep[n] = dict(sha256=h, words=txt.n_words, dropped_tokens=dr, types=len(txt.types), labels=len(txt.labs))
+        rep[n] = dict(sha256=h, words=txt.n_words, dropped_tokens=dr, labels=len(txt.labs))
         log(n, rep[n])
-    t0 = time.time(); txt = Text([w for w, _ in parse('ZL3b')[0]]); lam = txt.lam(txt.obs)
-    _ = exact_null(txt, lam, 'ch'); rep['timing_exact_null_s'] = time.time() - t0   # prints no statistic
-    log('timing one exact null (no statistic printed):', round(rep['timing_exact_null_s'], 2), 's')
     json.dump(rep, open(os.path.join(OUT, 'C142_prep.json'), 'w'), indent=1)
 
 def stage_gates():
     rep = {}
-    with Pool(8, initializer=init_pool, initargs=(list(FILES),)) as P:
-        for n in FILES:
-            jobs = [(n, lev, phi, tg, i) for (lev, phi, tg) in LEVELS for i in range(NSIM)]
-            res = defaultdict(lambda: defaultdict(list))
-            for lev, i, r in P.imap_unordered(sim_one, jobs, chunksize=4):
-                for B in BENCH: res[lev][B].append(r[B])
-            out = {}
-            for lev, phi, tg in LEVELS:
-                out[lev] = {B: dict(n=len(res[lev][B]), rej05=int(sum(p <= ALPHA for p in res[lev][B])),
-                                    rej0125=int(sum(p <= HOLM1 for p in res[lev][B]))) for B in BENCH}
-                out[lev]['phi'] = phi; out[lev]['target'] = tg
-                log(n, lev, {B: (out[lev][B]['rej05'], out[lev][B]['rej0125']) for B in BENCH})
-            g = {}
-            for B in BENCH:
-                g[B] = dict(G_FPR=out['fpr'][B]['rej05'] <= 16, G_POW=out['pc30'][B]['rej0125'] >= 160,
-                            G_PC=out['pc90'][B]['rej0125'] >= 190, G_NC=out['nc_o'][B]['rej05'] <= 20)
-            out['gates'] = g; rep[n] = out; log(n, 'gates', g)
-            json.dump(rep, open(os.path.join(OUT, 'C142_gates.json'), 'w'), indent=1)
+    for n in FILES:
+        txt, _, _ = load(n); nul = {B: txt.null(B) for B in BENCH}; cdf = {B: np.cumsum(nul[B]['dist']) for B in BENCH}
+        pv = lambda B, t: float(cdf[B][t]) if t < len(cdf[B]) else 1.0
+        out = {}
+        for li, (lev, phi, tg) in enumerate(LEVELS):
+            rng = np.random.default_rng([S_GATE[n], li]); ps = {B: [] for B in BENCH}
+            for i in range(NSIM):
+                o = txt.draw(rng, phi, tg)
+                for B in BENCH: ps[B].append(pv(B, txt.T(o, B)))
+            out[lev] = {B: dict(n=NSIM, rej05=int(sum(p <= ALPHA for p in ps[B])), rej0125=int(sum(p <= HOLM1 for p in ps[B])))
+                        for B in BENCH}
+            out[lev]['phi'] = phi; out[lev]['target'] = tg
+            log(n, lev, {B: (out[lev][B]['rej05'], out[lev][B]['rej0125']) for B in BENCH})
+        out['gates'] = {B: dict(G_FPR=out['fpr'][B]['rej05'] <= 16, G_POW=out['pc30'][B]['rej0125'] >= 160,
+                                G_PC=out['pc90'][B]['rej0125'] >= 190, G_NC=out['nc_o'][B]['rej05'] <= 20) for B in BENCH}
+        rep[n] = out; log(n, 'gates', out['gates'])
+    json.dump(rep, open(os.path.join(OUT, 'C142_gates.json'), 'w'), indent=1)
 
 def substr(ws, s): return sum(len(re.findall('(?=%s)' % s, w)) for w in ws)
 
 def stage_real():
     rep = {}; L = currier()
     for n in FILES:
-        txt, ws, dr = load(n); lam = txt.lam(txt.obs); r = dict(lam={txt.labs[i]: float(lam[i]) for i in range(len(lam)) if txt.den[i] > 0})
+        txt, ws, dr = load(n); r = {}
         rng = np.random.default_rng(S_MC[n]); mc = {B: np.empty(R_MC) for B in BENCH}
         for i in range(R_MC):
-            d = txt.draw(lam, rng)
-            for B in BENCH: mc[B][i] = txt.T(d, B)
+            o = txt.draw(rng)
+            for B in BENCH: mc[B][i] = txt.T(o, B)
         for B in BENCH:
-            nul = exact_null(txt, lam, B); res = ptest(nul, txt.T(txt.obs, B)); res['n_mc_words'] = nul['n_mc_words']
+            res = ptest(txt.null(B), txt.T(txt.o, B))
             res['mc'] = dict(R=R_MC, mean=float(mc[B].mean()), se=float(mc[B].std(ddof=1) / R_MC ** 0.5),
                              p=float((1 + (mc[B] <= res['obs']).sum()) / (R_MC + 1)))
             res['G_EXACT'] = abs(res['mc']['mean'] - res['E']) <= 3 * max(res['mc']['se'], 1e-9)
             res['G_LOW'] = res['E'] >= EMIN
             r[B] = res; log(n, B, {k: res[k] for k in ('obs', 'E', 'OE', 'p_low', 'q025', 'q975', 'G_EXACT', 'G_LOW')}, 'mc', res['mc'])
-        # descriptive: every right context (O/E with E >= 30), Pelling's contexts, strata
-        nul = exact_null(txt, lam, 'ch'); oc = txt.right_counts(txt.obs)
-        r['right_contexts'] = sorted([dict(ctx=txt.labs[i], O=int(oc[i]), E=float(nul['erc'][i]), OE=float(oc[i] / nul['erc'][i]))
-                                      for i in range(len(txt.labs)) if nul['erc'][i] >= EMIN_DESC], key=lambda d: d['OE'])
-        # left x right cells for Pelling's kech/kesh/tech/tesh (expected from inclusion probabilities)
-        cells = Counter(); ecells = Counter()
-        for k, a in txt.obs.items():
-            t = txt.types[k]; m = k[1]; w = lam[t['left']]
-            pmf, pi = word_pmf(w, t['right'] == -9, m, np.random.default_rng(1))
-            for g in range(len(w)):
-                key = (txt.labs[t['left'][g]], txt.labs[t['right'][g]])
-                ecells[key] += pi[g] * t['c']
-            for g in a.ravel(): cells[(txt.labs[t['left'][g]], txt.labs[t['right'][g]])] += 1
-        r['pelling_cells'] = {f'{l}e{rr}': dict(O=cells[(l, rr)], E=float(ecells[(l, rr)])) for l in ('k', 't', 'p', 'f', 'o', 'ch', 'sh', '^') for rr in BENCH}
-        sk = Counter()
-        for k, v in txt.types.items():
-            s = k[0]
-            for i in range(len(s) - 1):
-                if s[i] in ('k', 't', 'p', 'f') and s[i + 1] in BENCH: sk[s[i] + s[i + 1]] += v['c']
-        r['skeleton_gallows_bench_words_counted_once_per_pair'] = dict(sk)
+        Ex = txt.expected(); O = txt.o.sum(0); E = Ex.sum(0)
+        r['right_contexts'] = sorted([dict(ctx=txt.labs[i], O=int(O[i]), E=float(E[i]), OE=float(O[i] / E[i]))
+                                      for i in range(len(txt.labs)) if E[i] >= EMIN_DESC], key=lambda d: d['OE'])
+        cells = {}
+        for l in ('k', 't', 'p', 'f', 'o', 'ch', 'sh', '^', 'q', 'd', 'y', 'cth', 'ckh'):
+            for rr in BENCH:
+                if l in txt.lab and rr in txt.lab:
+                    a, b = txt.lab[l], txt.lab[rr]
+                    cells[f'{l}|e|{rr}'] = dict(O=int(txt.o[a, b]), E=float(Ex[a, b]), gaps=int(txt.n[a, b]), runs_after_left=int(txt.ox[a]), gaps_after_left=int(txt.d[a]))
+        r['pelling_cells'] = cells
+        r['skeleton_pairs'] = {f'{l}{rr}': int(txt.n[txt.lab[l], txt.lab[rr]]) for l in ('k', 't', 'p', 'f') for rr in BENCH if l in txt.lab}
         words = [w for w, _ in ws]
         r['pelling_strings'] = {s: dict(ours=substr(words, s), pelling=PELLING[s]) for s in PELLING}
         strata = {}
         for lang in ('A', 'B'):
-            sub = Text([w for w, p in ws if L.get(p) == lang]); sl = sub.lam(sub.obs); strata[lang] = {}
-            for B in BENCH:
-                strata[lang][B] = ptest(exact_null(sub, sl, B), sub.T(sub.obs, B))
+            sub = Text([w for w, p in ws if L.get(p) == lang]); strata[lang] = {B: ptest(sub.null(B), sub.T(sub.o, B)) for B in BENCH}
             strata[lang]['words'] = sub.n_words
         r['strata_descriptive'] = strata
         r['words'] = txt.n_words; r['runs'] = txt.n_runs; r['dropped_tokens'] = dr
-        rep[n] = r; log(n, 'right contexts (lowest 8):', [(d['ctx'], round(d['OE'], 3), round(d['E'], 1)) for d in r['right_contexts'][:8]])
-        log(n, 'pelling strings', r['pelling_strings']); log(n, 'cells', {k: (v['O'], round(v['E'], 1)) for k, v in r['pelling_cells'].items() if v['E'] >= 1 or v['O']})
+        rep[n] = r; log(n, 'right contexts (lowest 10):', [(d['ctx'], round(d['OE'], 3), round(d['E'], 1)) for d in r['right_contexts'][:10]])
+        log(n, 'all right contexts:', [(d['ctx'], d['O'], round(d['E'], 1)) for d in r['right_contexts']])
+        log(n, 'pelling strings', r['pelling_strings']); log(n, 'cells', {k: (v['O'], round(v['E'], 1)) for k, v in cells.items()})
+        log(n, 'skeleton pairs', r['skeleton_pairs'])
         log(n, 'strata', {l: {B: (strata[l][B]['obs'], round(strata[l][B]['E'], 1), strata[l][B]['p_low']) for B in BENCH} for l in strata})
     json.dump(rep, open(os.path.join(OUT, 'C142_real.json'), 'w'), indent=1, default=float)
-
 def holm(ps):
     k = sorted(ps, key=ps.get); out = {}; run = 0.0; m = len(k)
     for i, key in enumerate(k): run = max(run, min(1.0, (m - i) * ps[key])); out[key] = run
