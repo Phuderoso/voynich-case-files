@@ -1,0 +1,17 @@
+{
+ "inputs_ok": true,
+ "k4_hmax_full_texts": -5.25975,
+ "k4_hmax_tiny_texts": -5.25975,
+ "published": -5.25975,
+ "reproduced": true,
+ "thresholds": {
+  "power_pass_k": 160,
+  "power_fail_k_le": 150,
+  "fpr_fail_x_gt": 10,
+  "fpr_suspicious_low_x_le": 0,
+  "expected_fpr_exceed": 5.405405405405405,
+  "expected_neg_control_exceed": 5.405405405405405
+ },
+ "TARGET": -4.78413,
+ "note": "only K4 (a published value) was scored; no plant, null or gate number computed"
+}
