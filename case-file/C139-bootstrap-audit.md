@@ -57,3 +57,51 @@ Tool: [tools/c139_mi_bootstrap_audit.py](../tools/c139_mi_bootstrap_audit.py), s
 *Results are appended below.*
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+---
+
+## 7. Results (run 2026-12-02 20:39:45–20:46:23 PT, America/Vancouver UTC−7; prereg dc7affe; tool sha256 `1ae30de8…` unchanged)
+**Run notes (disclosed).** The first `c041` call stopped at once because `data/corpora/ts_generated_text.txt` (the Timm–Schinner sample, not committed) was missing from this clone; I linked the box copy, whose sha256 `1e954a17…2888dc11` equals [data/MANIFEST.md](../data/MANIFEST.md), and re-ran. No number came out of the failed call. `c003`, `c105` and `c042` then ran in parallel. Every published non-decision number of C041 and C042 reproduced exactly in the scratch copies (0 differences), so the cycles' own random streams were untouched.
+
+**Method gate GC (planted controls), passes:**
+| Control | Target T (true value) | Half-sample interval covers T | With-replacement interval covers T | Median width, half / with |
+|---|---|---|---|---|
+| P1 edge MI, 400 × 12 pairs | 0.2339 bits (true MI 0.2340) | **182 / 200** (bar 182) | 147 / 200 | 0.053 / 0.053 |
+| P2 null MI, 480 × 4 pairs | −0.0001 (true 0) | **200 / 200** | **0 / 200** | 0.041 / 0.037 |
+| P3 Markov h2, 50,000 symbols | 2.8770 bits (rate 2.8815) | **183 / 200** | 164 / 200 | 0.0235 / 0.0235 |
+
+The half-sample interval passes, but only just for P1 and P3 (91 %, under the nominal 95 %): treat it as about a 91 % interval, not an exact 95 %. On P2 it over-covers (conservative at a true zero). The with-replacement percentile interval fails in all three. At a true MI of 0 it **never** covered the truth (0/200): duplicated units manufacture coupling. That is the C138 defect, now shown on data whose truth is known.
+
+**Known positive:** the published-number check flags all **3/3** C138 H1 intervals (12/12 C138 intervals in all). C081: 10 of its 14 published intervals exclude their own K (already superseded by C082).
+
+**Per cycle:**
+| Cycle | Own-estimate coverage (published) | Width ratio pub / half (median, range) | Median shift (half-widths) | Registered decisions changed | **Label** |
+|---|---|---|---|---|---|
+| C003 (R at 6,000 words) | 15 / 15 cover | 0.97 (0.80–1.25) | 0.06 | none: D1 V and V′ "more rigid than every control" stands (V 0.485 [0.470, 0.500] vs max control HE 0.208 [0.199, 0.216]); planted D1 stands; D2 "G1 does not reproduce" stands; D1 calibration 0/50 splits | **CLEAN** |
+| C041 (h2) | 22 / 22 cover | 1.04 (0.80–1.30) | 0.63, all 182 shifted **down** | none (verdicts, leave-one-out, gates FPR/power identical) | **INTERVAL-ONLY** |
+| C042 (h2, h3, h4) | **32 / 66 exclude their own estimate** (h4 11, h4_norm 11, h3 5, h3_norm 5) | 1.12 (0.84–6.76) | 0.85 | **H2 (normalised) UNUSUALLY LOW → SPLIT**; Generator_base robust-low at h4 → not robust | **CORRECTION NEEDED** |
+| C105 H2 (Δ) | 4 / 4 cover | 1.07 (0.96–1.09) | 0.05 | none ("no difference resolved" in all 4 subsets both ways) | **CLEAN** |
+| C081 (K) | 10 / 14 exclude | — | — | — (superseded by C082) | ALREADY CORRECTED |
+| C138 (R_line) | 12 / 12 exclude | — | — | none (C138 §9 post-hoc check) | ALREADY CORRECTED |
+
+**What happened in C042.** Resampling 20 blocks with replacement duplicates blocks. Duplicated blocks repeat the same rare 3- and 4-grams, which makes plug-in h3 and h4 **lower**, so the published intervals sit below the point estimates. Examples: ZL3b h4 1.928 with published [1.829, 1.904] and half-sample [1.906, 1.950]; IT2a h4 1.924 with [1.824, 1.894] and [1.900, 1.947]; ZL3b h3 2.086 with [2.027, 2.085] and [2.060, 2.112]. A "robustly low" call needs the upper bound below the natural floor, so the downward bias made that call **too easy**:
+- **H1 (primary, raw): unchanged, UNUSUALLY LOW** (both transcriptions robustly low at k = 2 and 3, not at 4; the half-sample bounds agree).
+- **H2 (secondary, normalised): UNUSUALLY LOW → SPLIT.** IT2a's h4/log₂|A| is 0.4002 against a natural floor of 0.4009. Its published upper bound 0.3939 sat below its own estimate. The half-sample bound is 0.4073, above the floor. So IT2a is robustly low at k = 2, 3 only, ZL3b at k = 2, 3, 4, and the two disagree. The C042 sentence "normalising keeps h4 just under the natural floor" holds for the point values only. It is not resolved by the interval.
+- **Generator (does not decide H1):** Generator_base raw h4 1.838 vs the floor 1.874: published bound 1.829 (below its own estimate), half-sample 1.892, so it is **not** robustly low at h4. The C005-matched generator stays robustly low at k = 2, 3, 4. "Both generators stay robustly low at h4" becomes "one of the two".
+- C042's gates (FPR 0/40, power 40/40 at k = 2) are unchanged.
+
+**What happened in C041.** The same downward bias is present at h2: every one of the 182 intervals is shifted down, by a median 0.63 half-widths. But h2 has few, frequent bigrams, so every published interval still covers its estimate, and the Voynich gap is huge: h2 2.34 vs the natural floor 3.04. No decision moves. INTERVAL-ONLY: the published bounds are slightly low and should not be quoted as calibrated. Use the half-sample bounds in `analysis/C139_c041.json`.
+
+**C003 and C105 are clean** for different reasons. C003 draws 6,000 words from texts of 20,000–38,000 words, so few blocks repeat, and its gaps (0.48 vs ≤ 0.21) are wide. C105's Δ is built from Pearson correlations, which a duplicated run does not inflate.
+
+## 8. Corrections published with this cycle
+- **C042:** dated addendum at the end of [C042](C042-entropy-profile-hk.md) (H2 → SPLIT; h3/h4 interval values; the generator sentence), plus README row 42, CORRECTIONS.md and a VERDICTS.csv correction row.
+- **C041:** a short interval note at the end of [C041](C041-conditional-entropy-h2.md) (INTERVAL-ONLY, no verdict changed).
+- C003, C004, C005, C105: nothing to correct.
+
+## 9. Lesson and limits
+A bootstrap **with replacement** is unsafe for any plug-in statistic that counts distinct events: mutual information, conditional entropy at k ≥ 3, and type or rank statistics (C044 already showed this for Zipf). The bias grows with sparseness: it is negligible for C003's R, visible for h2, and verdict-changing for h4. Half-sampling without replacement passed the planted gate, at about 91 % coverage, not 95 %. Not audited: Kryptos's tools, the khipu and rongorongo expeditions, and the cycles excluded in §1. C003's D1 calibration was re-run on 50 of its 200 splits.
+
+Seeds 11947–11953 used; next free **11954**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

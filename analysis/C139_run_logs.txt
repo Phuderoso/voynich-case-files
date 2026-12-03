@@ -1,0 +1,200 @@
+===== controls.log (PT clock, 2026-12-02)
+P1 {'true_MI': 0.2339527684625629, 'target_T': 0.23387622675206812, 'T_mc_se': 0.00031335715303368116, 'units': 400, 'pairs_per_unit': 12, 'lam': 0.2, 'reps': 200, 'B': 100, 'cover_with_replacement': 147, 'cover_half_sample': 182, 'median_width_wr': 0.053190698394460625, 'median_width_hs': 0.05341448081996657} [23.3s]
+P2 {'true_MI': 2.3599756719708215e-17, 'target_T': -7.666373471588203e-05, 'T_mc_se': 0.00014104682910362362, 'units': 480, 'pairs_per_unit': 4, 'lam': 0.0, 'reps': 200, 'B': 100, 'cover_with_replacement': 0, 'cover_half_sample': 200, 'median_width_wr': 0.037373452857792616, 'median_width_hs': 0.0406737116758028} [36.8s]
+P3 {'true_entropy_rate': 2.8815476336336534, 'target_T': 2.8770020344404927, 'n': 50000, 'blocks': 20, 'reps': 200, 'B': 200, 'cover_with_replacement': 164, 'cover_half_sample': 183, 'median_width_wr': 0.02351297676545716, 'median_width_hs': 0.02353744803187907} [40.5s]
+wrote C139_controls.json [40.5s]
+exit 0
+===== c041.log (PT clock, 2026-12-02)
+Latin_Caesar {'h1': 4.0096, 'h2': 3.287, 'A': 25, 'h2_norm': 0.7078, 'n': 50000, 'null_mean': 3.918, 'null_sd': 0.0015, 'p_low': 0.005} 3.3 s
+Latin_Descartes {'h1': 4.0395, 'h2': 3.3518, 'A': 27, 'h2_norm': 0.7049, 'n': 50000, 'null_mean': 3.9303, 'null_sd': 0.0017, 'p_low': 0.005} 5.1 s
+Italian_Dante {'h1': 3.927, 'h2': 3.1054, 'A': 23, 'h2_norm': 0.6865, 'n': 50000, 'null_mean': 3.7375, 'null_sd': 0.002, 'p_low': 0.005} 7.0 s
+Italian_Machiavelli {'h1': 3.9152, 'h2': 3.0421, 'A': 25, 'h2_norm': 0.6551, 'n': 50000, 'null_mean': 3.7276, 'null_sd': 0.0021, 'p_low': 0.005} 8.8 s
+Spanish_Cervantes {'h1': 3.976, 'h2': 3.0486, 'A': 25, 'h2_norm': 0.6565, 'n': 50000, 'null_mean': 3.7703, 'null_sd': 0.002, 'p_low': 0.005} 10.7 s
+Hebrew_Genesis {'h1': 4.0576, 'h2': 3.4183, 'A': 28, 'h2_norm': 0.7111, 'n': 50000, 'null_mean': 3.8661, 'null_sd': 0.0013, 'p_low': 0.005} 12.5 s
+Hebrew_Exodus {'h1': 4.0804, 'h2': 3.437, 'A': 28, 'h2_norm': 0.7149, 'n': 50000, 'null_mean': 3.8883, 'null_sd': 0.0015, 'p_low': 0.005} 14.3 s
+gates {'fpr': '0/40', 'power': '40/40', 'ok': True, 'fpr_norm': '0/40', 'power_norm': '40/40', 'ok_norm': True, 'plant_h2_mean': 2.7740034965906433, 'caesar_symbols': 143901} 16.7 s
+Voynich_ZL3b {'h1': 3.8622, 'h2': 2.3385, 'A': 32, 'h2_norm': 0.4677, 'n': 50000, 'null_mean': 3.5583, 'null_sd': 0.0024, 'p_low': 0.005} 18.6 s
+Voynich_IT2a {'h1': 3.8616, 'h2': 2.3315, 'A': 28, 'h2_norm': 0.485, 'n': 50000, 'null_mean': 3.5647, 'null_sd': 0.0022, 'p_low': 0.005} 20.5 s
+Generator_base {'h1': 3.7291, 'h2': 2.1831, 'A': 25, 'h2_norm': 0.4701, 'n': 50000, 'null_mean': 3.4256, 'null_sd': 0.0022, 'p_low': 0.005} 22.3 s
+Generator_C005matched {'h1': 3.787, 'h2': 2.3907, 'A': 24, 'h2_norm': 0.5214, 'n': 50000, 'null_mean': 3.5682, 'null_sd': 0.0022, 'p_low': 0.005} 24.1 s
+{"H1": "UNUSUALLY LOW", "H2": "UNUSUALLY LOW", "per_text": {"Voynich_ZL3b": {"h2_vs_natural": "below", "h2_norm_vs_natural": "below", "robust_low": true, "robust_low_norm": true}, "Voynich_IT2a": {"h2_vs_natural": "below", "h2_norm_vs_natural": "below", "robust_low": true, "robust_low_norm": true}, "Generator_base": {"h2_vs_natural": "below", "h2_norm_vs_natural": "below", "robust_low": true, "robust_low_norm": true}, "Generator_C005matched": {"h2_vs_natural": "below", "h2_norm_vs_natural": "below", "robust_low": true, "robust_low_norm": true}}}
+runtime 24.4
+wrote C139_c041.json [24.5s]
+===== c105.log (PT clock, 2026-12-02)
+IT2a|A {'runs': 187, 'm': 93, 'delta': -0.02819570463273969, 'pub': [-0.1349753055330533, 0.10021188621231569], 'pub_reading': 'no difference resolved', 'sub': [-0.14248973077768873, 0.0812532633163765], 'sub_reading': 'no difference resolved'} [9.4s]
+wrote C139_c105.json [9.4s]
+IT2a|B {'runs': 242, 'm': 121, 'delta': -0.001222678737837983, 'pub': [-0.06663751087469565, 0.056227960497979484], 'pub_reading': 'no difference resolved', 'sub': [-0.057739965560876905, 0.05544672351839669], 'sub_reading': 'no difference resolved'} [31.5s]
+wrote C139_c105.json [31.5s]
+ZL3b|A {'runs': 200, 'm': 100, 'delta': -0.0026505674847562945, 'pub': [-0.11822793562148518, 0.10914315905200712], 'pub_reading': 'no difference resolved', 'sub': [-0.11934743470999976, 0.11646825080764817], 'sub_reading': 'no difference resolved'} [40.9s]
+wrote C139_c105.json [40.9s]
+ZL3b|B {'runs': 259, 'm': 129, 'delta': -0.010939317490532455, 'pub': [-0.07410108089832779, 0.05250230876720118], 'pub_reading': 'no difference resolved', 'sub': [-0.06782411965049603, 0.04922730490408092], 'sub_reading': 'no difference resolved'} [62.3s]
+wrote C139_c105.json [62.3s]
+wrote C139_c105.json [62.3s]
+exit 0
+===== c003.log (PT clock, 2026-12-02)
+V done [4.1s]
+V' done [7.4s]
+V_A done [10.3s]
+V_B done [13.7s]
+LA_caesar done [15.9s]
+LA_descartes done [17.8s]
+IT_dante done [19.3s]
+ES_quijote done [21.0s]
+HE done [22.7s]
+HEm done [24.5s]
+LAv done [25.7s]
+ITv done [26.6s]
+PLANT_caesar_finals done [28.9s]
+NEG_V_shuffled done [32.1s]
+wrote C139_c003.json [34.0s]
+G1 done [56.0s]
+wrote C139_c003.json [56.0s]
+wrote C139_c003.json [92.0s]
+exit 0
+===== c042.log (PT clock, 2026-12-02)
+Latin_Caesar {'A': 25, 'h1': 4.0096, 'h2': 3.287, 'h2_norm': 0.7078, 'h3': 2.5806, 'h3_norm': 0.5557, 'h4': 1.8743, 'h4_norm': 0.4036, 'n': 50000} 2.9 s
+Latin_Descartes {'A': 27, 'h1': 4.0395, 'h2': 3.3519, 'h2_norm': 0.7049, 'h3': 2.6224, 'h3_norm': 0.5515, 'h4': 1.906, 'h4_norm': 0.4009, 'n': 50000} 4.5 s
+Italian_Dante {'A': 23, 'h1': 3.927, 'h2': 3.1054, 'h2_norm': 0.6865, 'h3': 2.5965, 'h3_norm': 0.574, 'h4': 2.0592, 'h4_norm': 0.4552, 'n': 50000} 6.0 s
+Italian_Machiavelli {'A': 25, 'h1': 3.9152, 'h2': 3.042, 'h2_norm': 0.6551, 'h3': 2.4947, 'h3_norm': 0.5372, 'h4': 1.9603, 'h4_norm': 0.4221, 'n': 50000} 7.4 s
+Spanish_Cervantes {'A': 25, 'h1': 3.976, 'h2': 3.0486, 'h2_norm': 0.6565, 'h3': 2.5227, 'h3_norm': 0.5432, 'h4': 1.9206, 'h4_norm': 0.4136, 'n': 50000} 8.8 s
+Hebrew_Genesis {'A': 28, 'h1': 4.0576, 'h2': 3.4183, 'h2_norm': 0.7111, 'h3': 2.6061, 'h3_norm': 0.5421, 'h4': 1.9464, 'h4_norm': 0.4049, 'n': 50000} 10.3 s
+Hebrew_Exodus {'A': 28, 'h1': 4.0804, 'h2': 3.4369, 'h2_norm': 0.7149, 'h3': 2.6261, 'h3_norm': 0.5463, 'h4': 1.9382, 'h4_norm': 0.4032, 'n': 50000} 12.0 s
+natural_range {'h1': [3.9152, 4.0804], 'h2': [3.042, 3.4369], 'h2_norm': [0.6551, 0.7149], 'h3': [2.4947, 2.6261], 'h3_norm': [0.5372, 0.574], 'h4': [1.8743, 2.0592], 'h4_norm': [0.4009, 0.4552]}
+  gate 10/40 51.0 s
+  gate 20/40 89.7 s
+  gate 30/40 127.8 s
+  gate 40/40 166.3 s
+gates {'fpr_k2': '0/40', 'power_k2': '40/40', 'ok_k2': True, 'fpr_k3': '0/40', 'fpr_k3_note': 'descriptive size check; not a gate for H1', 'fpr_norm_k2': '0/40', 'power_norm_k2': '40/40', 'ok_norm': True, 'plant_h2_mean': 2.7800818520478154, 'caesar_symbols': 143901} 166.3 s
+Voynich_ZL3b {'A': 32, 'h1': 3.8622, 'h2': 2.3385, 'h2_norm': 0.4677, 'h3': 2.0858, 'h3_norm': 0.4172, 'h4': 1.9283, 'h4_norm': 0.3857, 'n': 50000} 167.5 s
+Voynich_IT2a {'A': 28, 'h1': 3.8616, 'h2': 2.3315, 'h2_norm': 0.485, 'h3': 2.08, 'h3_norm': 0.4327, 'h4': 1.9237, 'h4_norm': 0.4002, 'n': 50000} 168.5 s
+Generator_base {'A': 25, 'h1': 3.7291, 'h2': 2.1831, 'h2_norm': 0.4701, 'h3': 1.9663, 'h3_norm': 0.4234, 'h4': 1.8377, 'h4_norm': 0.3957, 'n': 50000} 169.2 s
+Generator_C005matched {'A': 24, 'h1': 3.8774, 'h2': 2.4279, 'h2_norm': 0.5295, 'h3': 1.9346, 'h3_norm': 0.4219, 'h4': 1.7311, 'h4_norm': 0.3776, 'n': 50000} 170.7 s
+{
+  "H1": "UNUSUALLY LOW",
+  "H2": "SPLIT",
+  "ZL_pattern": "UNUSUALLY LOW",
+  "IT2a_pattern": "UNUSUALLY LOW",
+  "ZL_ks_low": {
+    "2": true,
+    "3": true,
+    "4": false
+  },
+  "IT2a_ks_low": {
+    "2": true,
+    "3": true,
+    "4": false
+  },
+  "ZL_norm_pattern": "UNUSUALLY LOW",
+  "IT2a_norm_pattern": "UNUSUALLY LOW",
+  "per_text": {
+    "Voynich_ZL3b": {
+      "robust_low": {
+        "2": true,
+        "3": true,
+        "4": false
+      },
+      "robust_low_norm": {
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "profile": {
+        "h1": 3.8621550251302867,
+        "h2": 2.3384710534082185,
+        "h3": 2.0857831645705005,
+        "h4": 1.9282879770777193
+      },
+      "profile_norm": {
+        "h2_norm": 0.4676942106816437,
+        "h3_norm": 0.4171566329141001,
+        "h4_norm": 0.38565759541554384
+      }
+    },
+    "Voynich_IT2a": {
+      "robust_low": {
+        "2": true,
+        "3": true,
+        "4": false
+      },
+      "robust_low_norm": {
+        "2": true,
+        "3": true,
+        "4": false
+      },
+      "profile": {
+        "h1": 3.861599306421494,
+        "h2": 2.331453715195813,
+        "h3": 2.080037969678208,
+        "h4": 1.923682726513217
+      },
+      "profile_norm": {
+        "h2_norm": 0.48497640656786034,
+        "h3_norm": 0.432678261414476,
+        "h4_norm": 0.4001540884128976
+      }
+    },
+    "Generator_base": {
+      "robust_low": {
+        "2": true,
+        "3": true,
+        "4": false
+      },
+      "robust_low_norm": {
+        "2": true,
+        "3": true,
+        "4": false
+      },
+      "profile": {
+        "h1": 3.7291380553897837,
+        "h2": 2.1830910583327507,
+        "h3": 1.9662901067846335,
+        "h4": 1.8376942849658073
+      },
+      "profile_norm": {
+        "h2_norm": 0.47010307148177505,
+        "h3_norm": 0.42341752768188523,
+        "h4_norm": 0.39572592472010953
+      }
+    },
+    "Generator_C005matched": {
+      "robust_low": {
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "robust_low_norm": {
+        "2": true,
+        "3": true,
+        "4": true
+      },
+      "profile": {
+        "h1": 3.8773545562002463,
+        "h2": 2.427937916578542,
+        "h3": 1.9346121470115634,
+        "h4": 1.7310802685625362
+      },
+      "profile_norm": {
+        "h2_norm": 0.5295436802801895,
+        "h3_norm": 0.4219472125905661,
+        "h4_norm": 0.37755603634495577
+      }
+    }
+  },
+  "Generator_base_pattern": "UNUSUALLY LOW",
+  "Generator_base_ks_low": {
+    "2": true,
+    "3": true,
+    "4": false
+  },
+  "Generator_C005matched_pattern": "UNUSUALLY LOW",
+  "Generator_C005matched_ks_low": {
+    "2": true,
+    "3": true,
+    "4": true
+  }
+}
+runtime 171.0
+wrote C139_c042.json [171.0s]
+exit 0
+===== merge.log (PT clock, 2026-12-02)
+wrote C139_results.json [0.0s]

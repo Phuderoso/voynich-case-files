@@ -139,3 +139,10 @@ Every text reached N = 50,000 symbols, spaces included. Caesar's full stream is 
 **Code and numbers.** `tools/c041_conditional_entropy.py`, `analysis/C041_results.json`. Seed 4141.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+---
+
+## Interval note (2026-12-02, C139 audit): no verdict changes
+[C139](C139-bootstrap-audit.md) re-ran this cycle's frozen tool unchanged, and every published number reproduced exactly. It compared the block-bootstrap intervals, which draw blocks **with replacement**, with half-sampling **without replacement**. All 22 published intervals cover their own h2. No decision changes: verdicts, leave-one-out calls and gates are identical. However, all 182 intervals (texts and gate windows) sit lower than the half-sample ones, by a median 0.63 half-widths. Duplicated blocks bias plug-in entropy down. Example: ZL3b h2 2.339, published [2.303, 2.358], half-sample [2.310, 2.363]. Label: **INTERVAL-ONLY**. Do not quote the published bounds as calibrated; the half-sample bounds are in `analysis/C139_c041.json`.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

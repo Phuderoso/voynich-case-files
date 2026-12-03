@@ -132,3 +132,15 @@ IT2a top list is the same order. The drivers are the familiar rigid pairs: `n`/`
 **Code and numbers.** `tools/c042_entropy_profile.py`, `analysis/C042_results.json`. Seed 4242.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+---
+
+## Addendum (2026-12-02, C139 audit): the h3/h4 intervals were biased low, and H2 changes to SPLIT
+[C139](C139-bootstrap-audit.md) re-ran this cycle's frozen tool unchanged, and every published number reproduced exactly. It compared each block-bootstrap interval, which draws the 20 blocks **with replacement**, with a half-sampling interval **without replacement**. The half-sampling interval passed a planted-control gate (183/200 coverage on a Markov h2 control).
+- Duplicated blocks repeat rare 3- and 4-grams and pull plug-in h3/h4 down. **32 of the 66 published intervals exclude their own point estimate** (h4 11, h4_norm 11, h3 5, h3_norm 5). Examples: ZL3b h4 1.928, published [1.829, 1.904], half-sample [1.906, 1.950]; IT2a h4 1.924, [1.824, 1.894] → [1.900, 1.947]; ZL3b h3 2.086, [2.027, 2.085] → [2.060, 2.112].
+- **H1 (primary): unchanged, UNUSUALLY LOW** at k = 2 and 3 in both transcriptions, not at k = 4.
+- **H2 (secondary, normalised): corrected from UNUSUALLY LOW to SPLIT.** IT2a h4_norm is 0.4002 against the natural floor of 0.4009. The published upper bound, 0.3939, lay below the estimate; the half-sample bound is 0.4073. IT2a is robustly low at k = 2, 3 only, and ZL3b at k = 2, 3, 4. The sentence "normalising keeps h4 just under the natural floor" holds for point values only.
+- **Generator:** Generator_base is **not** robustly low at raw h4: 1.838 against the floor 1.874, with a half-sample bound of 1.892. The C005-matched generator is still robustly low at k = 2, 3, 4. Read "they stay robustly low at raw h4 too" as "the C005-matched generator does".
+- The gates (FPR 0/40, power 40/40) are unchanged. Numbers are in `analysis/C139_c042.json` and `analysis/C139_results.json`.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
