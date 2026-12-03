@@ -1,0 +1,14 @@
+---
+title: "Case files"
+listing:
+  contents: site-src/case-file
+  type: table
+  sort: "filename"
+  fields: [title]
+  sort-ui: false
+  filter-ui: true
+  page-size: 200
+---
+
+One pre-registered case per cycle (`case-file/`). Each file holds the pre-registration first and the results
+appended underneath; the files are shown unmodified.

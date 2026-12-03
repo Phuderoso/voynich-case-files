@@ -1,0 +1,13 @@
+---
+title: "Field journal"
+listing:
+  contents: site-src/journal
+  type: table
+  sort: "filename desc"
+  fields: [title]
+  sort-ui: false
+  filter-ui: true
+  page-size: 200
+---
+
+Short cycle notes (`journal/`), newest first, shown unmodified.
