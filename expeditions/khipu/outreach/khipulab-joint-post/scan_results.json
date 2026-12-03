@@ -1,0 +1,749 @@
+{
+ "inputs": {
+  "KH0097": {
+   "sha256": "99a1e7826ca5ef090c3d979e3fb2ed040ff3e73261475c6fdc2238a1aba042ca",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-06-27"
+  },
+  "KH0586": {
+   "sha256": "004c752067112c5bc5b3c3d617a0e5cb3a5a521d2e96fa537a686a23d3215a75",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2024-04-14"
+  },
+  "KH0049": {
+   "sha256": "bd6bf9e130895f3c77e355dfca1f3cb321d02b680f7eafbcaaea382834a6ac7e",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2023-11-06"
+  },
+  "KH0362": {
+   "sha256": "d702065c66cffe18ae1bfb9e25553efa6e24cbd1be75b728068f533c44fe1eae",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-11-14"
+  },
+  "KH0192": {
+   "sha256": "2b589f9538a4a90acece3299451302e3a365d60be19a9d465b64457cd67bca9e",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-10-25"
+  },
+  "KH0470": {
+   "sha256": "756346e498edec907fe54a6153b68d2675dd45ca11f6637aa74bdaea280049ba",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-12-24"
+  },
+  "KH0469": {
+   "sha256": "6f3dd5ee58d27cef2603e07a8d655bc9559ba583db37f36fb1a22c89c360c7ea",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-12-24"
+  },
+  "KH0140": {
+   "sha256": "ec4b2c5f3a58e149bd11bae5d1bad42107ee3290ba81a00fde05cda7e13fbd48",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-07-30"
+  },
+  "KH0132": {
+   "sha256": "c532fe6f348313fe23a20653c99ed801a986c526cf566cfa1be2a200d11e87b0",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-07-26"
+  },
+  "KH0456": {
+   "sha256": "834179644f434a40f1f073306f5f1ab80f9ee90d4f99f2f1f70a18a193c7c36f",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-12-22"
+  },
+  "KH0689": {
+   "sha256": "d22c12f82c346bdb706da2ced045f1dbdcb0a5ada611e03d5298d5f7aba5705d",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2026-01-11"
+  },
+  "KH0147": {
+   "sha256": "a225dc3779202d7c8faa33514444033e6722a3afd122d492feab3065859c62fa",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-10-05"
+  },
+  "KH0358": {
+   "sha256": "1b52de55c81497c02f4f35282028a0c86871b630cc83df035522d9ebd7996df7",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-11-13"
+  },
+  "KH0602": {
+   "sha256": "01c8cd423e1bf8cf6f02f40510d1a1d2e54e4c074f46d7f567ecc710a7171630",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2026-01-18"
+  },
+  "KH0143": {
+   "sha256": "e419ef63f7ff2430b1e4e50e285e2b33fa8714f4ef22cc3b729f64c4ea297880",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-08-27"
+  },
+  "KH0591": {
+   "sha256": "36389bdead72590204a9c7d13ce9572b2ed4c79989e016f70458883d01a75213",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2026-01-17"
+  },
+  "KH0377": {
+   "sha256": "25957ed8def615bb807ac326d16f6f1b73f0a05d95a006338d03c1adb54626f5",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2026-02-14"
+  },
+  "KH0590": {
+   "sha256": "6b5efb23f9d9374473b1fde2f4275638e78e8026adcc50952fd5cffa8628d957",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2026-06-23"
+  },
+  "KH0128": {
+   "sha256": "704b6ca932be37e156e784196dbede2c5ae54162be9cabfbf4a0731fdf047e60",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-07-25"
+  },
+  "KH0137": {
+   "sha256": "61d48e421791b95c216f2936143adc1e0ce393d93bc50d821ee11b8565cde9f6",
+   "excel_write_date": "2026-09-08",
+   "latest_changelog_date": "2025-07-27"
+  }
+ },
+ "rows": [
+  {
+   "row": 9,
+   "claim": "KH0140 (AS125) / KH0483 (UR247): double recording of one khipu, already merged into KH0140 in the KFG on 30 Jul 2025",
+   "kfg_kh0140_aliases": "AS125, UR247",
+   "kfg_kh0140_museum_number": "VA42610",
+   "kfg_kh0140_changelog_2025_07_30": [
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Khipu / Investigator",
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher; Gary Urton",
+     "data change",
+     "AS125 = UR247 ; this coalesces the data"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Khipu / Museum Number",
+     "VA42670",
+     "VA42610",
+     "data change",
+     "error in Aschers databook (1 mistaken for 7)"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Khipu / Original Name",
+     "AS125",
+     "AS125, UR247",
+     "data change",
+     "AS125 = UR247 ; this coalesces the data"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "PrimaryCord / Thickness",
+     "0",
+     "0.24",
+     "data change",
+     "from Urton UR247, not in Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "PrimaryCord / Fiber",
+     "<empty>",
+     "CN",
+     "data change",
+     "from Urton UR247, not in Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "PrimaryCord / Twist",
+     "U",
+     "S",
+     "data change",
+     "from Urton UR247, not in Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Cords / All / Twist",
+     "U",
+     "S",
+     "data change",
+     "from Urton UR247, not in Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Cords / All / Attachment",
+     "U",
+     "R",
+     "data change",
+     "from Urton UR247, not in Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Cords / All / KnotTwist",
+     "U",
+     "as per Urton",
+     "data change",
+     "from Urton UR247, not in Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Cords / Selected / Thickness",
+     "0",
+     "as per Urton",
+     "data change",
+     "from Urton UR247, not in Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Cords / p2 / notation",
+     "2S(10.0,U),2000;3S(19.0,U),300;7S(38.5,U),70;3L(46.5,U),3",
+     "2S(10.0,U),2000;3S(19.0,U),300;7S(28.5,U),70;3L(36.5,U),3",
+     "data change",
+     "Urton's knot location for last two knots make more sense, and match museum image; shift Aschers down by 10cm"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Cords / p2 / Length",
+     "62.5",
+     "52.5",
+     "data change",
+     "Urton's length make more sense, and match museum image; shift Aschers down by 10cm"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Cords / p3 / Termination",
+     "U",
+     "K",
+     "data change",
+     "from Urton, and checking museum image"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "Observation of differences between :",
+     "Aschers",
+     "Urton",
+     "no change made",
+     "this is an observation only"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "- PrimaryCord / Length",
+     "62",
+     "59.5",
+     "no change made",
+     "retain Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "- CordGroups",
+     "5.0cm group of 4 pendants (1-4) space of 1.5cm",
+     "5.0cm group of 4 pendants (1-4) space of 1.0cm",
+     "no change made",
+     "retain Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "- CordGroups",
+     "7.5cm group of 3 pendants (5-7) space of 1.5cm",
+     "7.0cm group of 3 pendants (5-7) space of 1.5cm",
+     "no change made",
+     "retain Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "- CordGroups",
+     "10.0cm group of 5 pendants (8-12) space of 1.5cm",
+     "9.5cm group of 5 pendants (8-12) space of 1.0cm",
+     "no change made",
+     "retain Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "- CordGroups",
+     "13.0cm group of 3 pendants (13-15) space of 47.5cm",
+     "12.0cm group of 3 pendants (13-15) space of 46.5cm",
+     "no change made",
+     "retain Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "- CordGroups",
+     "61.5cm 1 (16)",
+     "<empty>",
+     "no change made",
+     "Urton missed this cord"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "- Cords / Lengths",
+     "minor differences",
+     "",
+     "no change made",
+     "retain Aschers"
+    ],
+    [
+     "07/30/2025",
+     "Karen Thompson",
+     "- Cords / Knot positions",
+     "minor differences",
+     "",
+     "no change made",
+     "retain Aschers"
+    ]
+   ],
+   "okr_db_sha256": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db",
+   "okr_kh0140": {
+    "museum_num": "VA42670",
+    "investigator_num": "AS125"
+   },
+   "okr_kh0483": {
+    "museum_num": "VA 42610",
+    "investigator_num": "UR247"
+   },
+   "okr_identical": 14,
+   "okr_compared": 15,
+   "okr_diffs": [
+    [
+     13,
+     3130,
+     31111
+    ]
+   ],
+   "okr_extra_cords": [
+    [
+     16,
+     "only in KH0140",
+     0
+    ]
+   ],
+   "status": "reproduced",
+   "notes": [
+    "OKR cord 16 is only in KH0140 (value 0); not part of the 15 compared positions"
+   ]
+  },
+  {
+   "row": 10,
+   "a": "KH0132",
+   "b": "KH0456",
+   "claim": "KH0132 p2-p9 = KH0456 p7-p14, seven identical values; 935 vs 932",
+   "a_range": [
+    2,
+    9
+   ],
+   "b_range": [
+    7,
+    14
+   ],
+   "identical": 7,
+   "window": 8,
+   "rescan": {
+    "forward": {
+     "longest_run_le1_diff": {
+      "length": 8,
+      "identical": 7,
+      "a_start": "p2",
+      "b_start": "p7"
+     },
+     "best_window_8": {
+      "identical": 7,
+      "a_start": "p2",
+      "b_start": "p7"
+     }
+    },
+    "reverse": {
+     "longest_run_le1_diff": {
+      "length": 2,
+      "identical": 1,
+      "a_start": "p1",
+      "b_start": "p8"
+     },
+     "best_window_8": {
+      "identical": 1,
+      "a_start": "p1",
+      "b_start": "p20"
+     }
+    }
+   },
+   "declared_window_is_best_forward": true,
+   "reverse_reaches_declared": false,
+   "status": "reproduced",
+   "problems": [],
+   "notes": []
+  },
+  {
+   "row": 13,
+   "a": "KH0689",
+   "b": "KH0147",
+   "claim": "KH0689 p15-p23 = KH0147 p1-p9, 8 of 9 (KH0147 p7 broken)",
+   "a_range": [
+    15,
+    23
+   ],
+   "b_range": [
+    1,
+    9
+   ],
+   "identical": 8,
+   "window": 9,
+   "rescan": {
+    "forward": {
+     "longest_run_le1_diff": {
+      "length": 9,
+      "identical": 8,
+      "a_start": "p15",
+      "b_start": "p1"
+     },
+     "best_window_9": {
+      "identical": 8,
+      "a_start": "p15",
+      "b_start": "p1"
+     }
+    },
+    "reverse": {
+     "longest_run_le1_diff": {
+      "length": 3,
+      "identical": 2,
+      "a_start": "p18",
+      "b_start": "p7"
+     },
+     "best_window_9": {
+      "identical": 2,
+      "a_start": "p7",
+      "b_start": "p9"
+     }
+    }
+   },
+   "declared_window_is_best_forward": true,
+   "reverse_reaches_declared": false,
+   "status": "reproduced",
+   "problems": [],
+   "notes": []
+  },
+  {
+   "row": 16,
+   "a": "KH0358",
+   "b": "KH0602",
+   "claim": "KH0358 p104-p109 = KH0602 p22-p27: 16, 105, 55, 239, 31, 52",
+   "a_range": [
+    104,
+    109
+   ],
+   "b_range": [
+    22,
+    27
+   ],
+   "identical": 6,
+   "window": 6,
+   "rescan": {
+    "forward": {
+     "longest_run_le1_diff": {
+      "length": 7,
+      "identical": 6,
+      "a_start": "p103",
+      "b_start": "p21"
+     },
+     "best_window_6": {
+      "identical": 6,
+      "a_start": "p104",
+      "b_start": "p22"
+     }
+    },
+    "reverse": {
+     "longest_run_le1_diff": {
+      "length": 3,
+      "identical": 2,
+      "a_start": "p100",
+      "b_start": "p28"
+     },
+     "best_window_6": {
+      "identical": 3,
+      "a_start": "p100",
+      "b_start": "p28"
+     }
+    }
+   },
+   "declared_window_is_best_forward": true,
+   "reverse_reaches_declared": false,
+   "status": "reproduced",
+   "problems": [],
+   "notes": [
+    "p23 (KH0602) carries Alt_Value 15 (Value 105 is used)"
+   ]
+  },
+  {
+   "row": 17,
+   "a": "KH0143",
+   "b": "KH0591",
+   "claim": "KH0143 p163-p173 vs KH0591 p34-p44: 55, 226, 115, 124, 161 in the same places; 98 vs 196",
+   "a_range": [
+    163,
+    173
+   ],
+   "b_range": [
+    34,
+    44
+   ],
+   "identical": 5,
+   "window": 11,
+   "rescan": {
+    "forward": {
+     "longest_run_le1_diff": {
+      "length": 6,
+      "identical": 5,
+      "a_start": "p206",
+      "b_start": "p1"
+     },
+     "best_window_11": {
+      "identical": 5,
+      "a_start": "p161",
+      "b_start": "p32"
+     }
+    },
+    "reverse": {
+     "longest_run_le1_diff": {
+      "length": 5,
+      "identical": 4,
+      "a_start": "p183",
+      "b_start": "p6"
+     },
+     "best_window_11": {
+      "identical": 4,
+      "a_start": "p177",
+      "b_start": "p12"
+     }
+    }
+   },
+   "declared_window_is_best_forward": true,
+   "reverse_reaches_declared": false,
+   "status": "reproduced",
+   "problems": [],
+   "notes": [
+    "'98 vs 196': 98 is at KH0143 ['p166'], 196 at KH0591 ['p36']; in the declared alignment p166=98 faces p37=46; p36=196 faces p165=65 (so the two values are one cord apart, not face to face)"
+   ]
+  },
+  {
+   "row": 18,
+   "a": "KH0377",
+   "b": "KH0590",
+   "claim": "KH0377 p11-p18 = KH0590 p10-p17: 22, 24, 28, 12, 14, 14, 8, 1, and subsidiaries 5, 4, 2 on the same cords",
+   "a_range": [
+    11,
+    18
+   ],
+   "b_range": [
+    10,
+    17
+   ],
+   "identical": 8,
+   "window": 8,
+   "rescan": {
+    "forward": {
+     "longest_run_le1_diff": {
+      "length": 9,
+      "identical": 8,
+      "a_start": "p10",
+      "b_start": "p9"
+     },
+     "best_window_8": {
+      "identical": 8,
+      "a_start": "p11",
+      "b_start": "p10"
+     }
+    },
+    "reverse": {
+     "longest_run_le1_diff": {
+      "length": 3,
+      "identical": 2,
+      "a_start": "p14",
+      "b_start": "p16"
+     },
+     "best_window_8": {
+      "identical": 3,
+      "a_start": "p9",
+      "b_start": "p21"
+     }
+    }
+   },
+   "declared_window_is_best_forward": true,
+   "reverse_reaches_declared": false,
+   "status": "reproduced",
+   "problems": [],
+   "notes": [
+    "subsidiaries differ at p12/p11: A [4] vs B [4;1] (extra subsidiary not mentioned in the table)",
+    "p11 (KH0590) carries Alt_Value 25 (Value 24 is used)"
+   ]
+  },
+  {
+   "row": 19,
+   "a": "KH0128",
+   "b": "KH0137",
+   "claim": "KH0128 p40-p49 = KH0137 p41-p50: 40, 9, 57, 30, 56, 80, 21, 8, 22, 12",
+   "a_range": [
+    40,
+    49
+   ],
+   "b_range": [
+    41,
+    50
+   ],
+   "identical": 10,
+   "window": 10,
+   "rescan": {
+    "forward": {
+     "longest_run_le1_diff": {
+      "length": 11,
+      "identical": 10,
+      "a_start": "p39",
+      "b_start": "p40"
+     },
+     "best_window_10": {
+      "identical": 10,
+      "a_start": "p40",
+      "b_start": "p41"
+     }
+    },
+    "reverse": {
+     "longest_run_le1_diff": {
+      "length": 5,
+      "identical": 4,
+      "a_start": "p152",
+      "b_start": "p70"
+     },
+     "best_window_10": {
+      "identical": 4,
+      "a_start": "p152",
+      "b_start": "p70"
+     }
+    }
+   },
+   "declared_window_is_best_forward": true,
+   "reverse_reaches_declared": false,
+   "status": "reproduced",
+   "problems": [],
+   "notes": []
+  }
+ ],
+ "mismatches": [],
+ "notes": [
+  {
+   "row": 9,
+   "notes": [
+    "OKR cord 16 is only in KH0140 (value 0); not part of the 15 compared positions"
+   ]
+  },
+  {
+   "row": 16,
+   "notes": [
+    "p23 (KH0602) carries Alt_Value 15 (Value 105 is used)"
+   ]
+  },
+  {
+   "row": 17,
+   "notes": [
+    "'98 vs 196': 98 is at KH0143 ['p166'], 196 at KH0591 ['p36']; in the declared alignment p166=98 faces p37=46; p36=196 faces p165=65 (so the two values are one cord apart, not face to face)"
+   ]
+  },
+  {
+   "row": 18,
+   "notes": [
+    "subsidiaries differ at p12/p11: A [4] vs B [4;1] (extra subsidiary not mentioned in the table)",
+    "p11 (KH0590) carries Alt_Value 25 (Value 24 is used)"
+   ]
+  }
+ ],
+ "recounts_rows_1_4": [
+  {
+   "row": 1,
+   "check": "LCS of non-zero cord values, all cords in sheet order (KH0097 vs KH0586)",
+   "got": "122/162",
+   "expected": "122/162",
+   "status": "reproduced"
+  },
+  {
+   "row": 2,
+   "check": "LCS of non-zero cord values, all cords (KH0049 vs KH0362)",
+   "got": "99/160",
+   "expected": "99/160",
+   "status": "reproduced"
+  },
+  {
+   "row": 2,
+   "check": "KH0049 p83-p94 == KH0362 p47-p58 (12 values)",
+   "got": true,
+   "expected": true,
+   "status": "reproduced"
+  },
+  {
+   "row": 2,
+   "check": "KH0362 p39/p40 Value (Thompson 2025) and Alt_Value",
+   "got": "1510/1036 (alt 151/136)",
+   "expected": "1510/1036 (alt 151/136)",
+   "status": "reproduced"
+  },
+  {
+   "row": 3,
+   "check": "LCS of non-zero cord values, all cords (KH0192 vs KH0470)",
+   "got": "78/94",
+   "expected": "78/94",
+   "status": "reproduced"
+  },
+  {
+   "row": 4,
+   "check": "KH0469 pendant attachments",
+   "got": "125V",
+   "expected": "125V",
+   "status": "reproduced"
+  },
+  {
+   "row": 4,
+   "check": "KH0470 pendant attachments",
+   "got": "126R",
+   "expected": "126R",
+   "status": "reproduced"
+  },
+  {
+   "row": 4,
+   "check": "KH0469 and KH0470 ChangeLog 24 Dec 2025 splice entry present",
+   "got": true,
+   "expected": true,
+   "status": "reproduced"
+  },
+  {
+   "row": 4,
+   "check": "LCS non-zero pendants KH0470 (arm B) vs KH0192 p1-p94",
+   "got": 71,
+   "expected": 71,
+   "status": "reproduced"
+  },
+  {
+   "row": 4,
+   "check": "LCS non-zero pendants KH0470 (arm B) vs KH0192 p1-p104",
+   "got": 74,
+   "expected": 74,
+   "status": "reproduced"
+  },
+  {
+   "row": 4,
+   "check": "LCS non-zero pendants KH0469 (arm A) vs KH0192 p135-p215",
+   "got": 43,
+   "expected": 43,
+   "status": "reproduced"
+  }
+ ]
+}
