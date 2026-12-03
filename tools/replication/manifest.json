@@ -1,341 +1,355 @@
 {
- "schema": 1,
- "description": "Cycles that the replication runner re-runs from frozen, committed tools and compares with committed results. Tools hard-code their recorded seeds. Third-party inputs not committed are fetched from original URLs and sha256-checked; unavailable input => SKIPPED, never a failure.",
- "tolerance": {
-  "rtol": 1e-09,
-  "atol": 1e-12,
-  "note": "ints/strings/bools exact; floats within rtol/atol; started/finished timestamps ignored"
- },
- "tiers": {
-  "fast": "push to main: C134, C135, C137, C138 (measured 8 min on an 8-core box, third-party inputs fetched)",
-  "full": "weekly schedule and manual dispatch: adds C133 and C136 (measured 17 min sequentially on the same box, 4 cores of ubuntu-latest may take longer; the workflow timeout is 60 min)"
- },
- "inputs": {
-  "ZL3b": {
-   "path": "data/ZL3b-n.txt",
-   "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
-   "source": "https://www.voynich.nu/data/ZL3b-n.txt",
-   "in_repo": true
+  "schema": 1,
+  "description": "Cycles that the replication runner re-runs from frozen, committed tools and compares with committed results. Tools hard-code their recorded seeds. Third-party inputs not committed are fetched from original URLs and sha256-checked; unavailable input => SKIPPED, never a failure.",
+  "tolerance": {
+    "rtol": 1e-09,
+    "atol": 1e-12,
+    "note": "ints/strings/bools exact; floats within rtol/atol; started/finished timestamps ignored"
   },
-  "IT2a": {
-   "path": "data/IT2a-n.txt",
-   "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
-   "source": "https://www.voynich.nu/data/IT2a-n.txt",
-   "in_repo": true
+  "tiers": {
+    "fast": "push to main: C134, C135, C137, C138 (measured 8 min on an 8-core box, third-party inputs fetched)",
+    "full": "weekly schedule and manual dispatch: adds C133 and C136 (measured 17 min sequentially on the same box, 4 cores of ubuntu-latest may take longer; the workflow timeout is 60 min)"
   },
-  "RF1b": {
-   "path": "data/RF1b-e.txt",
-   "sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
-   "urls": [
-    "https://www.voynich.nu/data/RF1b-e.txt"
-   ],
-   "note": "third-party, not committed (high-ascii bytes); sha256 from data/MANIFEST.md, equal to the hash quoted in OSF registration bc5zr"
-  },
-  "pg218": {
-   "path": "data/corpora/pg218.txt",
-   "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
-   "urls": [
-    "https://www.gutenberg.org/cache/epub/218/pg218.txt",
-    "https://gutenberg.pglaf.org/cache/epub/218/pg218.txt"
-   ],
-   "note": "full sha256 recorded in analysis/C134_results.json"
-  },
-  "pg1012": {
-   "path": "data/corpora/pg1012.txt",
-   "sha256": "568035b4af7bda4f69f8ed5dea160f59bcf5b9371c7f2a62a97f94b826c0c1c6",
-   "urls": [
-    "https://www.gutenberg.org/cache/epub/1012/pg1012.txt",
-    "https://gutenberg.pglaf.org/cache/epub/1012/pg1012.txt"
-   ],
-   "note": "full sha256 recorded in analysis/C134_results.json"
-  }
- },
- "cycles": [
-  {
-   "id": "C133",
-   "tier": "full",
-   "title": "F-DIAL step 3: scribal hand as stratum",
-   "prereg_commit": "fe545aeb399835564b3e6f870407ebf206a3aeb0",
-   "results_commit": "602f132ea9ef632b1dd77f496d7babeb46cefc93",
-   "seeds": "11915-11918",
-   "est_minutes": 3,
-   "tool_sha256": {
-    "tools/c133_hand_stratum.py": "da797e7a3b65ce0ca04257c1a54a5d2b1009a31a8addbb000c7041c0eca01f92",
-    "tools/c131_intermediate_pages.py": "259472b33a4433647f8ac1680d4a3ea92ff475e2213931fa72ddace5fef1d3ea"
-   },
-   "inputs": [
-    "ZL3b",
-    "IT2a"
-   ],
-   "steps": [
-    [
-     "python3",
-     "tools/c133_hand_stratum.py",
-     "run"
-    ]
-   ],
-   "compare": [
-    {
-     "committed": "analysis/C133_results.json",
-     "fresh": "analysis/C133_results.json",
-     "ignore": [
-      "/started",
-      "/finished"
-     ],
-     "headline": [
-      "/verdict"
-     ]
+  "inputs": {
+    "ZL3b": {
+      "path": "data/ZL3b-n.txt",
+      "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+      "source": "https://www.voynich.nu/data/ZL3b-n.txt",
+      "in_repo": true
+    },
+    "IT2a": {
+      "path": "data/IT2a-n.txt",
+      "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+      "source": "https://www.voynich.nu/data/IT2a-n.txt",
+      "in_repo": true
+    },
+    "RF1b": {
+      "path": "data/RF1b-e.txt",
+      "sha256": "e7d3238e35743e06c63367a933909ec37b1e2de7ada3a1b449447eafa1918782",
+      "urls": [
+        "https://www.voynich.nu/data/RF1b-e.txt"
+      ],
+      "note": "third-party, not committed (high-ascii bytes); sha256 from data/MANIFEST.md, equal to the hash quoted in OSF registration bc5zr"
+    },
+    "pg218": {
+      "path": "data/corpora/pg218.txt",
+      "sha256": "84ac8411841a4d8f5f4a49b6a2cd1f466917c6a5af72916d5e0b2b1ecb2f659c",
+      "urls": [
+        "https://www.gutenberg.org/cache/epub/218/pg218.txt",
+        "https://gutenberg.pglaf.org/cache/epub/218/pg218.txt"
+      ],
+      "note": "full sha256 recorded in analysis/C134_results.json"
+    },
+    "pg1012": {
+      "path": "data/corpora/pg1012.txt",
+      "sha256": "568035b4af7bda4f69f8ed5dea160f59bcf5b9371c7f2a62a97f94b826c0c1c6",
+      "urls": [
+        "https://www.gutenberg.org/cache/epub/1012/pg1012.txt",
+        "https://gutenberg.pglaf.org/cache/epub/1012/pg1012.txt"
+      ],
+      "note": "full sha256 recorded in analysis/C134_results.json"
     }
-   ]
   },
-  {
-   "id": "C134",
-   "tier": "fast",
-   "title": "F-SPACE step 1: space propensity of uncertain spaces",
-   "prereg_commit": "bb397310ccef0a3d8784e125c43a2d31b81127a8",
-   "results_commit": "fdbadf151a8498334b79d10a463863fb7342cf80",
-   "seeds": "11920-11925",
-   "est_minutes": 1,
-   "tool_sha256": {
-    "tools/c134_space_propensity.py": "6c3e51879cc113b08dbd791b5d91a5fbfd012e2a5f853da8363fe7190da50b60"
-   },
-   "inputs": [
-    "ZL3b",
-    "IT2a",
-    "pg218",
-    "pg1012"
-   ],
-   "steps": [
-    [
-     "python3",
-     "tools/c134_space_propensity.py",
-     "run",
-     "out"
-    ]
-   ],
-   "compare": [
+  "cycles": [
     {
-     "committed": "analysis/C134_results.json",
-     "fresh": "out/C134_results.json",
-     "ignore": [
-      "/started",
-      "/finished"
-     ],
-     "headline": [
-      "/verdict"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "C135",
-   "tier": "fast",
-   "title": "F-SPACE step 2: seam-level consistency across strata",
-   "prereg_commit": "1c18e3a01424b00fc0ac17ba0b059e0f14dd21c1",
-   "results_commit": "1143900fa7c09e8b63a39fe0469e4e6b20ea1e3c",
-   "seeds": "11928-11932",
-   "est_minutes": 1,
-   "tool_sha256": {
-    "tools/c135_seam_consistency.py": "39c262f03c9dff3ba63f7d95e2eade637b3c7b90d1ca7762aaad0853102793c2",
-    "tools/c134_space_propensity.py": "6c3e51879cc113b08dbd791b5d91a5fbfd012e2a5f853da8363fe7190da50b60"
-   },
-   "inputs": [
-    "ZL3b",
-    "IT2a",
-    "pg218",
-    "pg1012"
-   ],
-   "steps": [
-    [
-     "python3",
-     "tools/c135_seam_consistency.py",
-     "run",
-     "out"
-    ]
-   ],
-   "compare": [
-    {
-     "committed": "analysis/C135_results.json",
-     "fresh": "out/C135_results.json",
-     "ignore": [
-      "/started",
-      "/finished"
-     ],
-     "headline": [
-      "/manuscript/T1/verdict",
-      "/manuscript/T2A/verdict",
-      "/manuscript/T2B/verdict",
-      "/manuscript/T3/verdict"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "C136",
-   "tier": "full",
-   "title": "F-SPACE step 3: vocabulary-conditioned seam drift",
-   "prereg_commit": "9e13e6abbf8f4cbe765f411db8012f6e27ae64e7",
-   "results_commit": "1e2de6e3af163cbac2d17ddcda4121b2756b81c6",
-   "seeds": "11934-11938",
-   "est_minutes": 8,
-   "tool_sha256": {
-    "tools/c136_vocab_seam.py": "43b89b478f8cc4338b93df50b7c40b2538d47418d9ddb5651bd0c8f0051a2d75",
-    "tools/c135_seam_consistency.py": "39c262f03c9dff3ba63f7d95e2eade637b3c7b90d1ca7762aaad0853102793c2"
-   },
-   "inputs": [
-    "ZL3b",
-    "IT2a",
-    "pg218",
-    "pg1012"
-   ],
-   "steps": [
-    [
-     "python3",
-     "tools/c136_vocab_seam.py",
-     "run",
-     "out"
-    ]
-   ],
-   "timeout_s": 2400,
-   "compare": [
-    {
-     "committed": "analysis/C136_results.json",
-     "fresh": "out/C136_results.json",
-     "ignore": [
-      "/started",
-      "/finished"
-     ],
-     "headline": [
-      "/manuscript/W1/verdict",
-      "/manuscript/W2A/verdict",
-      "/manuscript/W2B/verdict"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "C137",
-   "tier": "fast",
-   "title": "F-DIAL step 4: hand-5 excess on held-out lines",
-   "prereg_commit": "0bba3dae86552b51f3557bb142ea43d508323059",
-   "results_commit": "4a055d55ae833336dc8c2dec90e6cbc77ccd2686",
-   "seeds": "11940-11942",
-   "est_minutes": 0.1,
-   "tool_sha256": {
-    "tools/c137_heldout_hand5.py": "33c75f6822b30356ff647e202f4b1ac963242e8ad8ad7c301c81d9d85d863646"
-   },
-   "inputs": [
-    "ZL3b",
-    "IT2a"
-   ],
-   "steps": [
-    [
-     "python3",
-     "tools/c137_heldout_hand5.py",
-     "run"
-    ]
-   ],
-   "compare": [
-    {
-     "committed": "analysis/C137_results.json",
-     "fresh": "analysis/C137_results.json",
-     "headline": [
-      "/verdict"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "C138",
-   "tier": "fast",
-   "title": "F-REPL step 1: line reset of word-edge coupling (OSF bc5zr H1)",
-   "prereg_commit": "dff6ca82d532a84b26a49e79b123f4d8570fc203",
-   "results_commit": "807c6d2ba40a93e3bde935c37170f83678f0ddc7",
-   "seeds": "11943-11945 (11946 post-hoc, not replicated here)",
-   "est_minutes": 5,
-   "tool_sha256": {
-    "tools/c138_osf_line_reset.py": "d343853b67392f59b5520d8c0d3f677694a3fd7b6265ed5e2af117077a0cac5e"
-   },
-   "inputs": [
-    "ZL3b",
-    "IT2a",
-    "RF1b"
-   ],
-   "timeout_s": 2400,
-   "steps": [
-    [
-     "python3",
-     "tools/c138_osf_line_reset.py",
-     "run",
-     "ZL3b"
-    ],
-    [
-     "python3",
-     "tools/c138_osf_line_reset.py",
-     "run",
-     "IT2a"
-    ],
-    [
-     "python3",
-     "tools/c138_osf_line_reset.py",
-     "run",
-     "RF1b"
-    ],
-    [
-     "python3",
-     "tools/c138_osf_line_reset.py",
-     "merge"
-    ]
-   ],
-   "compare": [
-    {
-     "committed": "analysis/C138_results.json",
-     "fresh": "analysis/C138_results.json",
-     "headline": [
-      "/H1_overall"
-     ]
+      "id": "C133",
+      "tier": "full",
+      "title": "F-DIAL step 3: scribal hand as stratum",
+      "prereg_commit": "fe545aeb399835564b3e6f870407ebf206a3aeb0",
+      "results_commit": "602f132ea9ef632b1dd77f496d7babeb46cefc93",
+      "seeds": "11915-11918",
+      "est_minutes": 3,
+      "tool_sha256": {
+        "tools/c133_hand_stratum.py": "da797e7a3b65ce0ca04257c1a54a5d2b1009a31a8addbb000c7041c0eca01f92",
+        "tools/c131_intermediate_pages.py": "259472b33a4433647f8ac1680d4a3ea92ff475e2213931fa72ddace5fef1d3ea"
+      },
+      "inputs": [
+        "ZL3b",
+        "IT2a"
+      ],
+      "steps": [
+        [
+          "python3",
+          "tools/c133_hand_stratum.py",
+          "run"
+        ]
+      ],
+      "compare": [
+        {
+          "committed": "analysis/C133_results.json",
+          "fresh": "analysis/C133_results.json",
+          "ignore": [
+            "/started",
+            "/finished"
+          ],
+          "headline": [
+            "/verdict"
+          ]
+        }
+      ],
+      "env_stubs": [
+        "TSGEN"
+      ]
     },
     {
-     "committed": "analysis/C138_results_ZL3b.json",
-     "fresh": "analysis/C138_results_ZL3b.json"
+      "id": "C134",
+      "tier": "fast",
+      "title": "F-SPACE step 1: space propensity of uncertain spaces",
+      "prereg_commit": "bb397310ccef0a3d8784e125c43a2d31b81127a8",
+      "results_commit": "fdbadf151a8498334b79d10a463863fb7342cf80",
+      "seeds": "11920-11925",
+      "est_minutes": 1,
+      "tool_sha256": {
+        "tools/c134_space_propensity.py": "6c3e51879cc113b08dbd791b5d91a5fbfd012e2a5f853da8363fe7190da50b60"
+      },
+      "inputs": [
+        "ZL3b",
+        "IT2a",
+        "pg218",
+        "pg1012"
+      ],
+      "steps": [
+        [
+          "python3",
+          "tools/c134_space_propensity.py",
+          "run",
+          "out"
+        ]
+      ],
+      "compare": [
+        {
+          "committed": "analysis/C134_results.json",
+          "fresh": "out/C134_results.json",
+          "ignore": [
+            "/started",
+            "/finished"
+          ],
+          "headline": [
+            "/verdict"
+          ]
+        }
+      ]
     },
     {
-     "committed": "analysis/C138_results_IT2a.json",
-     "fresh": "analysis/C138_results_IT2a.json"
+      "id": "C135",
+      "tier": "fast",
+      "title": "F-SPACE step 2: seam-level consistency across strata",
+      "prereg_commit": "1c18e3a01424b00fc0ac17ba0b059e0f14dd21c1",
+      "results_commit": "1143900fa7c09e8b63a39fe0469e4e6b20ea1e3c",
+      "seeds": "11928-11932",
+      "est_minutes": 1,
+      "tool_sha256": {
+        "tools/c135_seam_consistency.py": "39c262f03c9dff3ba63f7d95e2eade637b3c7b90d1ca7762aaad0853102793c2",
+        "tools/c134_space_propensity.py": "6c3e51879cc113b08dbd791b5d91a5fbfd012e2a5f853da8363fe7190da50b60"
+      },
+      "inputs": [
+        "ZL3b",
+        "IT2a",
+        "pg218",
+        "pg1012"
+      ],
+      "steps": [
+        [
+          "python3",
+          "tools/c135_seam_consistency.py",
+          "run",
+          "out"
+        ]
+      ],
+      "compare": [
+        {
+          "committed": "analysis/C135_results.json",
+          "fresh": "out/C135_results.json",
+          "ignore": [
+            "/started",
+            "/finished"
+          ],
+          "headline": [
+            "/manuscript/T1/verdict",
+            "/manuscript/T2A/verdict",
+            "/manuscript/T2B/verdict",
+            "/manuscript/T3/verdict"
+          ]
+        }
+      ]
     },
     {
-     "committed": "analysis/C138_results_RF1b.json",
-     "fresh": "analysis/C138_results_RF1b.json"
+      "id": "C136",
+      "tier": "full",
+      "title": "F-SPACE step 3: vocabulary-conditioned seam drift",
+      "prereg_commit": "9e13e6abbf8f4cbe765f411db8012f6e27ae64e7",
+      "results_commit": "1e2de6e3af163cbac2d17ddcda4121b2756b81c6",
+      "seeds": "11934-11938",
+      "est_minutes": 8,
+      "tool_sha256": {
+        "tools/c136_vocab_seam.py": "43b89b478f8cc4338b93df50b7c40b2538d47418d9ddb5651bd0c8f0051a2d75",
+        "tools/c135_seam_consistency.py": "39c262f03c9dff3ba63f7d95e2eade637b3c7b90d1ca7762aaad0853102793c2"
+      },
+      "inputs": [
+        "ZL3b",
+        "IT2a",
+        "pg218",
+        "pg1012"
+      ],
+      "steps": [
+        [
+          "python3",
+          "tools/c136_vocab_seam.py",
+          "run",
+          "out"
+        ]
+      ],
+      "timeout_s": 2400,
+      "compare": [
+        {
+          "committed": "analysis/C136_results.json",
+          "fresh": "out/C136_results.json",
+          "ignore": [
+            "/started",
+            "/finished"
+          ],
+          "headline": [
+            "/manuscript/W1/verdict",
+            "/manuscript/W2A/verdict",
+            "/manuscript/W2B/verdict"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C137",
+      "tier": "fast",
+      "title": "F-DIAL step 4: hand-5 excess on held-out lines",
+      "prereg_commit": "0bba3dae86552b51f3557bb142ea43d508323059",
+      "results_commit": "4a055d55ae833336dc8c2dec90e6cbc77ccd2686",
+      "seeds": "11940-11942",
+      "est_minutes": 0.1,
+      "tool_sha256": {
+        "tools/c137_heldout_hand5.py": "33c75f6822b30356ff647e202f4b1ac963242e8ad8ad7c301c81d9d85d863646"
+      },
+      "inputs": [
+        "ZL3b",
+        "IT2a"
+      ],
+      "steps": [
+        [
+          "python3",
+          "tools/c137_heldout_hand5.py",
+          "run"
+        ]
+      ],
+      "compare": [
+        {
+          "committed": "analysis/C137_results.json",
+          "fresh": "analysis/C137_results.json",
+          "headline": [
+            "/verdict"
+          ]
+        }
+      ],
+      "env_stubs": [
+        "TSGEN"
+      ]
+    },
+    {
+      "id": "C138",
+      "tier": "fast",
+      "title": "F-REPL step 1: line reset of word-edge coupling (OSF bc5zr H1)",
+      "prereg_commit": "dff6ca82d532a84b26a49e79b123f4d8570fc203",
+      "results_commit": "807c6d2ba40a93e3bde935c37170f83678f0ddc7",
+      "seeds": "11943-11945 (11946 post-hoc, not replicated here)",
+      "est_minutes": 5,
+      "tool_sha256": {
+        "tools/c138_osf_line_reset.py": "d343853b67392f59b5520d8c0d3f677694a3fd7b6265ed5e2af117077a0cac5e"
+      },
+      "inputs": [
+        "ZL3b",
+        "IT2a",
+        "RF1b"
+      ],
+      "timeout_s": 2400,
+      "steps": [
+        [
+          "python3",
+          "tools/c138_osf_line_reset.py",
+          "run",
+          "ZL3b"
+        ],
+        [
+          "python3",
+          "tools/c138_osf_line_reset.py",
+          "run",
+          "IT2a"
+        ],
+        [
+          "python3",
+          "tools/c138_osf_line_reset.py",
+          "run",
+          "RF1b"
+        ],
+        [
+          "python3",
+          "tools/c138_osf_line_reset.py",
+          "merge"
+        ]
+      ],
+      "compare": [
+        {
+          "committed": "analysis/C138_results.json",
+          "fresh": "analysis/C138_results.json",
+          "headline": [
+            "/H1_overall"
+          ]
+        },
+        {
+          "committed": "analysis/C138_results_ZL3b.json",
+          "fresh": "analysis/C138_results_ZL3b.json"
+        },
+        {
+          "committed": "analysis/C138_results_IT2a.json",
+          "fresh": "analysis/C138_results_IT2a.json"
+        },
+        {
+          "committed": "analysis/C138_results_RF1b.json",
+          "fresh": "analysis/C138_results_RF1b.json"
+        }
+      ]
     }
-   ]
-  }
- ],
- "not_replicable": [
-  {
-   "id": "C001-C132",
-   "reason": "Not audited for CI yet. Scripts and committed results exist in tools/ and analysis/ for most of them, but runtime, input hashes (several only have prefix/suffix recorded) and output formats have not been checked one by one. Candidates for later: cheap, committed-input cycles. Nothing here is claimed as replicated by CI."
+  ],
+  "not_replicable": [
+    {
+      "id": "C001-C132",
+      "reason": "Not audited for CI yet. Scripts and committed results exist in tools/ and analysis/ for most of them, but runtime, input hashes (several only have prefix/suffix recorded) and output formats have not been checked one by one. Candidates for later: cheap, committed-input cycles. Nothing here is claimed as replicated by CI."
+    },
+    {
+      "id": "C134-posthoc, C135-posthoc, C138-posthoc",
+      "reason": "Labelled post-hoc descriptive scripts (tools/c134_posthoc_shape.py, c135_posthoc_top_seams.py, c138_posthoc_subsample.py); not part of the registered verdicts. Could be added; skipped to keep the budget."
+    },
+    {
+      "id": "C138 OSF H2/H3/H6",
+      "reason": "NOT TESTABLE in the original cycle (data or calibration not available); nothing to replicate."
+    },
+    {
+      "id": "gates_prefreeze (C134-C136)",
+      "reason": "Pre-freeze gate pricing outputs are re-derived inside each cycle run (gates run first); the separate prefreeze files are not compared."
+    }
+  ],
+  "measured": {
+    "2026-12-02, fresh clone, 8 cores, inputs fetched": {
+      "C133": "121 s",
+      "C134": "82 s",
+      "C135": "84 s",
+      "C136": "431 s",
+      "C137": "2 s",
+      "C138": "270 s"
+    }
   },
-  {
-   "id": "C134-posthoc, C135-posthoc, C138-posthoc",
-   "reason": "Labelled post-hoc descriptive scripts (tools/c134_posthoc_shape.py, c135_posthoc_top_seams.py, c138_posthoc_subsample.py); not part of the registered verdicts. Could be added; skipped to keep the budget."
-  },
-  {
-   "id": "C138 OSF H2/H3/H6",
-   "reason": "NOT TESTABLE in the original cycle (data or calibration not available); nothing to replicate."
-  },
-  {
-   "id": "gates_prefreeze (C134-C136)",
-   "reason": "Pre-freeze gate pricing outputs are re-derived inside each cycle run (gates run first); the separate prefreeze files are not compared."
+  "env_stubs": {
+    "TSGEN": {
+      "why": "tools/c004_generator_sweep.py reads $TSGEN/conf.properties at import time (it is pulled in via c131 -> c070 -> c004). C133 and C137 never call the generator (the Timm-Schinner java jar is not part of this repo), so an empty conf.properties is enough.",
+      "files": {
+        "conf.properties": ""
+      }
+    }
   }
- ],
- "measured": {
-  "2026-12-02, fresh clone, 8 cores, inputs fetched": {
-   "C133": "121 s",
-   "C134": "82 s",
-   "C135": "84 s",
-   "C136": "431 s",
-   "C137": "2 s",
-   "C138": "270 s"
-  }
- }
 }

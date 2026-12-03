@@ -127,9 +127,19 @@ def run_cycle(cyc, man, tmp_root):
             return res
         res['notes'].append(f'input {name}: {msg}')
     # 3. run
+    # Some frozen tools import a module that reads a local generator config at import time although the cycle
+    # never calls the generator. env_stubs gives them an empty stand-in directory (see manifest 'env_stubs').
+    env = dict(os.environ)
+    for name in cyc.get('env_stubs', []):
+        spec = man['env_stubs'][name]
+        d = os.path.join(work, '_stub_' + name)
+        os.makedirs(d, exist_ok=True)
+        for fn, content in spec['files'].items():
+            open(os.path.join(d, fn), 'w').write(content)
+        env[name] = d
     for step in cyc['steps']:
         try:
-            p = subprocess.run(step, cwd=work, capture_output=True, text=True, timeout=cyc.get('timeout_s', 1500))
+            p = subprocess.run(step, cwd=work, capture_output=True, text=True, env=env, timeout=cyc.get('timeout_s', 1500))
         except subprocess.TimeoutExpired:
             res['status'] = 'ERROR'
             res['diffs'].append(f'timeout running: {" ".join(step)}')
