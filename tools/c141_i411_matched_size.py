@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """C141 (I-411, with Kryptos): matched-size power gate for case 229 Part H (Hmax of the 27-cell running-key heuristic).
-FROZEN before any plant, calibration or FPR number. Pre-registered in case-file/C141-i411-matched-size.md.
+RE-FROZEN (amendment 1, after Kryptos's review) before any plant, calibration or FPR number. Pre-registered in case-file/C141-i411-matched-size.md.
 Pipeline reproduced EXACTLY from kryptos-case-files (commit 4607f14): tools/cycle243/rk243.c (Hmax = best 'H' line over the
 four scopes S1,S2,S3a,S3b, as tools/cycle244/h244.py), plant geometry as tools/cycle243/plant243.py.
 Stages (each resumable, each under timeout 600; checkpoints in $C141_WORK/out/):
@@ -23,8 +23,8 @@ sys.path.insert(0, WORK)
 N = 97
 PH36 = -4.88413                     # case 229/230 registered Part H bar (max of 36 pooled nulls)
 K4_HMAX = -5.25975                  # published (h244.txt; case 229 prints -5.2598)
-DELTA = 0.10                        # matched size: mean plant Hmax = PH36 + DELTA
-TARGET = PH36 + DELTA               # -4.78413
+SD_POOLED36 = 0.16037               # sd of the pooled 36 nulls (kryptos-case-files data/cycle244/h244.txt:28, pooled36); Kryptos review of C141
+TARGET = PH36 + 2 * SD_POOLED36     # AMENDMENT 1 (Kryptos review): TARGET = PH36 + 2 sd = -4.56339 (was PH36 + 0.1 = -4.78413)
 FLOOR = -5.6                        # rk243 prints only scores > -5.6: a missing H line is censored and set to FLOOR
 SEEDS = dict(cal=11959, gate=11960, neg=11961, pos=11962, fpr=11963)   # next free after C141: 11964
 N_CAL, N_GATE, N_NEG, N_POS = 200, 200, 200, 100
@@ -112,6 +112,16 @@ def shuffled_k4(tag, s, j):
     K4 = open(P('k4.txt')).read().strip(); L = list(K4); random.Random(f'{tag}:{s}:{j}').shuffle(L); return ''.join(L)
 
 
+def cfg_power(h):
+    """Descriptive (Kryptos review item 2): per-configuration power, scope by plant index mod 10 (S1: 0-3, S2: 4-6, S3: 7-9)."""
+    out = {}
+    for nm, lo, hi in (('S1', 0, 4), ('S2', 4, 7), ('S3', 7, 10)):
+        v = [x for i, x in enumerate(h) if lo <= i % 10 < hi]
+        out[nm] = dict(n=len(v), k_above_PH36=sum(x > PH36 for x in v), frac=sum(x > PH36 for x in v) / len(v) if v else None,
+                       mean=st.mean(v) if v else None)
+    return out
+
+
 def _plant_job(a): tag, idx, f = a; return hmax_of(make_plant(tag, idx, f))
 def _null_job(a): tag, s, j = a; return hmax_of(shuffled_k4(tag, s, j))
 
@@ -156,7 +166,7 @@ def eval_f(f):
     if key not in cache:
         v = pool_map(_plant_job, [(f'c141cal{SEEDS["cal"]}', i, f) for i in range(N_CAL)])
         cache[key] = dict(f=f, mean=st.mean(x[0] for x in v), sd=st.stdev(x[0] for x in v), censored=sum(x[1] for x in v),
-                          frac_above_PH36=sum(x[0] > PH36 for x in v) / N_CAL)
+                          frac_above_PH36=sum(x[0] > PH36 for x in v) / N_CAL, cfg=cfg_power([x[0] for x in v]))
         jsave('c141_cal_cache.json', cache)
     return cache[key]
 
@@ -168,8 +178,9 @@ def cal():
     The calibration sees only plant Hmax and TARGET; it never looks at gate plants, nulls-FPR or the pass fraction."""
     log = []; top = eval_f(1.0); bot = eval_f(0.0); log += [top, bot]
     res = dict(target=TARGET, evals=log)
+    print('evaluated f (censored count, fraction > PH36 = descriptive power curve):', [(round(e['f'], 6), round(e['mean'], 4), e['censored'], e['frac_above_PH36']) for e in log])
     if top['mean'] < TARGET - TOL_CAL:
-        res.update(status='CAL-UNREACHABLE', f=None); jsave('c141_cal.json', res); print(res['status'], top); return
+        res.update(status='CAL-UNREACHABLE', f=None, power_curve=sorted([dict(f=e['f'], mean=e['mean'], frac_above_PH36=e['frac_above_PH36'], censored=e['censored']) for e in log], key=lambda d: d['f'])); jsave('c141_cal.json', res); print(res['status'], top); return
     lo, hi = 0.0, 1.0
     if abs(top['mean'] - TARGET) <= TOL_CAL: pass
     else:
@@ -179,7 +190,8 @@ def cal():
             if e['mean'] < TARGET: lo = mid
             else: hi = mid
     best = sorted(log, key=lambda e: (round(abs(e['mean'] - TARGET), 9), -e['f']))[0]
-    res.update(f=best['f'], mean=best['mean'], dev=best['mean'] - TARGET, status='CAL-VALID' if abs(best['mean'] - TARGET) <= TOL_VALID else 'CAL-INVALID')
+    res.update(f=best['f'], mean=best['mean'], dev=best['mean'] - TARGET, status='CAL-VALID' if abs(best['mean'] - TARGET) <= TOL_VALID else 'CAL-INVALID',
+               power_curve=sorted([dict(f=e['f'], mean=e['mean'], frac_above_PH36=e['frac_above_PH36'], censored=e['censored']) for e in log], key=lambda d: d['f']))
     jsave('c141_cal.json', res); print(json.dumps(res, indent=1))
 
 
@@ -188,7 +200,7 @@ def gate():
     v = pool_map(_plant_job, [(f'c141gate{SEEDS["gate"]}', i, c['f']) for i in range(N_GATE)])
     h = [x[0] for x in v]; k = sum(x > PH36 for x in h)
     rep = dict(f=c['f'], k_above_PH36=k, n=N_GATE, frac=k / N_GATE, mean=st.mean(h), sd=st.stdev(h), censored=sum(x[1] for x in v),
-               mean_minus_target=st.mean(h) - TARGET, hmax=h)
+               mean_minus_target=st.mean(h) - TARGET, cfg=cfg_power(h), hmax=h)
     jsave('c141_gate.json', rep); print({a: b for a, b in rep.items() if a != 'hmax'})
 
 
@@ -196,7 +208,7 @@ def ctrl():
     out = {}
     for nm, f, n, sd in (('neg_f0', 0.0, N_NEG, SEEDS['neg']), ('pos_f1', 1.0, N_POS, SEEDS['pos'])):
         v = pool_map(_plant_job, [(f'c141{nm}{sd}', i, f) for i in range(n)]); h = [x[0] for x in v]
-        out[nm] = dict(f=f, n=n, k_above_PH36=sum(x > PH36 for x in h), mean=st.mean(h), sd=st.stdev(h), censored=sum(x[1] for x in v), hmax=h)
+        out[nm] = dict(f=f, n=n, k_above_PH36=sum(x > PH36 for x in h), mean=st.mean(h), sd=st.stdev(h), censored=sum(x[1] for x in v), cfg=cfg_power(h), hmax=h)
     jsave('c141_ctrl.json', out); print({a: {k: v for k, v in b.items() if k != 'hmax'} for a, b in out.items()})
 
 
@@ -222,14 +234,17 @@ def fpr():
 def final():
     c, g, ct, fp = (jload(n) for n in ('c141_cal.json', 'c141_gate.json', 'c141_ctrl.json', 'c141_fpr.json'))
     th = thresholds(); lines = []
-    if not c or c.get('f') is None: v = 'UNRESOLVED'; lines.append(f'calibration {c and c["status"]}: matched-size plants cannot be built')
-    elif c['status'] != 'CAL-VALID': v = 'UNRESOLVED'; lines.append('calibration invalid')
+    if not c or c.get('f') is None: v = 'UNRESOLVED'; lines.append(f'calibration {c and c["status"]}: matched-size plants cannot be built (a Part H limit: even f = 1 does not reach TARGET - 0.03)'); lines.append('power curve: ' + json.dumps(c and c.get('power_curve')))
+    elif c['status'] != 'CAL-VALID': v = 'UNRESOLVED'; lines.append('calibration invalid'); lines.append('power curve: ' + json.dumps(c.get('power_curve')))
     else:
         k = g['k_above_PH36']; pw = 'PASS' if k >= K_PASS else 'FAIL' if k <= th['power_fail_k_le'] else 'UNRESOLVED'
         x = fp['exceed']; pf = 'FAIL' if x > th['fpr_fail_x_gt'] else 'SUSPICIOUS-LOW' if x <= th['fpr_suspicious_low_x_le'] else 'PASS'
         nk = ct['neg_f0']['k_above_PH36']; blind = 'GATE-CAN-FAIL' if nk <= 0.10 * N_NEG else 'BLIND-SPOT'
         lowE = [nm for nm, E in (('fpr', th['expected_fpr_exceed']), ('neg', th['expected_neg_control_exceed'])) if E < 5]
-        lines += [f'power {k}/{N_GATE} -> {pw}', f'fpr {x}/{N_SIM} (expected {N_SIM/37:.2f}) -> {pf}', f'neg control f=0: {nk}/{N_NEG} -> {blind}', f'low-expected-count components: {lowE}']
+        lines += [f'power {k}/{N_GATE} (fraction above PH36 {k/N_GATE:.3f}; plant mean {g["mean"]:.5f}, sd {g["sd"]:.5f}, censored {g["censored"]}) -> {pw}',
+                  'per-configuration power (descriptive): ' + json.dumps(g['cfg']),
+                  'descriptive power curve over evaluated f (f, mean, fraction > PH36, censored): ' + json.dumps(c['power_curve']),
+                  f'fpr censored nulls: {fp["censored_nulls"]} of {fp["nulls_total"]}', f'fpr {x}/{N_SIM} (expected {N_SIM/37:.2f}) -> {pf}', f'neg control f=0: {nk}/{N_NEG} -> {blind}', f'low-expected-count components: {lowE}']
         if pw == 'FAIL' or pf == 'FAIL': v = 'FAIL'
         elif pw == 'PASS' and pf == 'PASS' and blind == 'GATE-CAN-FAIL' and not lowE: v = 'PASS'
         else: v = 'UNRESOLVED'

@@ -12,6 +12,6 @@
   "expected_fpr_exceed": 5.405405405405405,
   "expected_neg_control_exceed": 5.405405405405405
  },
- "TARGET": -4.78413,
+ "TARGET": -4.56339,
  "note": "only K4 (a published value) was scored; no plant, null or gate number computed"
 }
