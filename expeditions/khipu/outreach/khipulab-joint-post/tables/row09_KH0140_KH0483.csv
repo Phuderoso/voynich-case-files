@@ -1,0 +1,17 @@
+pos,okr_kh0140_AS125,okr_kh0483_UR247,okr_status,kfg_cord,kfg_kh0140_merged
+1,1517,1517,identical,p1,1517
+2,2373,2373,identical,p2,2373
+3,6291,6291,identical,p3,6291
+4,3495,3495,identical,p4,3495
+5,4213,4213,identical,p5,4213
+6,6323,6323,identical,p6,6323
+7,4122,4122,identical,p7,4122
+8,2220,2220,identical,p8,2220
+9,4377,4377,identical,p9,4377
+10,1292,1292,identical,p10,1292
+11,1162,1162,identical,p11,1162
+12,2393,2393,identical,p12,2393
+13,3130,31111,differs,p13,3130
+14,3332,3332,identical,p14,3332
+15,2122,2122,identical,p15,2122
+16,0,,only in KH0140,p16,0
