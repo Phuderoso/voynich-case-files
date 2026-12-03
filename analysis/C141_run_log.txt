@@ -1,0 +1,222 @@
+=== cal try 1 08:42:06
+evaluated f (censored count, fraction > PH36 = descriptive power curve): [(1.0, -4.1369, 0, 0.975), (0.0, -5.1834, 0, 0.065)]
+{
+ "target": -4.56339,
+ "evals": [
+  {
+   "f": 1.0,
+   "mean": -4.13691575,
+   "sd": 0.3294959826269114,
+   "censored": 0,
+   "frac_above_PH36": 0.975,
+   "cfg": {
+    "S1": {
+     "n": 80,
+     "k_above_PH36": 76,
+     "frac": 0.95,
+     "mean": -4.1652995
+    },
+    "S2": {
+     "n": 60,
+     "k_above_PH36": 59,
+     "frac": 0.9833333333333333,
+     "mean": -4.174217
+    },
+    "S3": {
+     "n": 60,
+     "k_above_PH36": 60,
+     "frac": 1.0,
+     "mean": -4.0617695
+    }
+   }
+  },
+  {
+   "f": 0.0,
+   "mean": -5.1833976,
+   "sd": 0.16801600747272674,
+   "censored": 0,
+   "frac_above_PH36": 0.065,
+   "cfg": {
+    "S1": {
+     "n": 80,
+     "k_above_PH36": 4,
+     "frac": 0.05,
+     "mean": -5.191409375
+    },
+    "S2": {
+     "n": 60,
+     "k_above_PH36": 5,
+     "frac": 0.08333333333333333,
+     "mean": -5.175657
+    },
+    "S3": {
+     "n": 60,
+     "k_above_PH36": 4,
+     "frac": 0.06666666666666667,
+     "mean": -5.180455833333333
+    }
+   }
+  },
+  {
+   "f": 0.5,
+   "mean": -5.2067533,
+   "sd": 0.1594753032536676,
+   "censored": 0,
+   "frac_above_PH36": 0.03,
+   "cfg": {
+    "S1": {
+     "n": 80,
+     "k_above_PH36": 1,
+     "frac": 0.0125,
+     "mean": -5.22047825
+    },
+    "S2": {
+     "n": 60,
+     "k_above_PH36": 3,
+     "frac": 0.05,
+     "mean": -5.206867166666667
+    },
+    "S3": {
+     "n": 60,
+     "k_above_PH36": 2,
+     "frac": 0.03333333333333333,
+     "mean": -5.1883395
+    }
+   }
+  },
+  {
+   "f": 0.75,
+   "mean": -5.1024096,
+   "sd": 0.26430155504810077,
+   "censored": 0,
+   "frac_above_PH36": 0.155,
+   "cfg": {
+    "S1": {
+     "n": 80,
+     "k_above_PH36": 15,
+     "frac": 0.1875,
+     "mean": -5.063794875
+    },
+    "S2": {
+     "n": 60,
+     "k_above_PH36": 10,
+     "frac": 0.16666666666666666,
+     "mean": -5.098051666666667
+    },
+    "S3": {
+     "n": 60,
+     "k_above_PH36": 6,
+     "frac": 0.1,
+     "mean": -5.158253833333333
+    }
+   }
+  },
+  {
+   "f": 0.875,
+   "mean": -4.8627141,
+   "sd": 0.4163825975963638,
+   "censored": 0,
+   "frac_above_PH36": 0.445,
+   "cfg": {
+    "S1": {
+     "n": 80,
+     "k_above_PH36": 30,
+     "frac": 0.375,
+     "mean": -4.899385875
+    },
+    "S2": {
+     "n": 60,
+     "k_above_PH36": 31,
+     "frac": 0.5166666666666667,
+     "mean": -4.825634333333333
+    },
+    "S3": {
+     "n": 60,
+     "k_above_PH36": 28,
+     "frac": 0.4666666666666667,
+     "mean": -4.850898166666667
+    }
+   }
+  },
+  {
+   "f": 0.9375,
+   "mean": -4.57115095,
+   "sd": 0.4708005286247715,
+   "censored": 0,
+   "frac_above_PH36": 0.71,
+   "cfg": {
+    "S1": {
+     "n": 80,
+     "k_above_PH36": 59,
+     "frac": 0.7375,
+     "mean": -4.53150425
+    },
+    "S2": {
+     "n": 60,
+     "k_above_PH36": 39,
+     "frac": 0.65,
+     "mean": -4.689357833333333
+    },
+    "S3": {
+     "n": 60,
+     "k_above_PH36": 44,
+     "frac": 0.7333333333333333,
+     "mean": -4.505806333333333
+    }
+   }
+  }
+ ],
+ "f": 0.9375,
+ "mean": -4.57115095,
+ "dev": -0.007760949999999767,
+ "status": "CAL-VALID",
+ "power_curve": [
+  {
+   "f": 0.0,
+   "mean": -5.1833976,
+   "frac_above_PH36": 0.065,
+   "censored": 0
+  },
+  {
+   "f": 0.5,
+   "mean": -5.2067533,
+   "frac_above_PH36": 0.03,
+   "censored": 0
+  },
+  {
+   "f": 0.75,
+   "mean": -5.1024096,
+   "frac_above_PH36": 0.155,
+   "censored": 0
+  },
+  {
+   "f": 0.875,
+   "mean": -4.8627141,
+   "frac_above_PH36": 0.445,
+   "censored": 0
+  },
+  {
+   "f": 0.9375,
+   "mean": -4.57115095,
+   "frac_above_PH36": 0.71,
+   "censored": 0
+  },
+  {
+   "f": 1.0,
+   "mean": -4.13691575,
+   "frac_above_PH36": 0.975,
+   "censored": 0
+  }
+ ]
+}
+=== gate try 1 08:45:18
+{'f': 0.9375, 'k_above_PH36': 126, 'n': 200, 'frac': 0.63, 'mean': -4.6558874, 'sd': 0.44828013288897245, 'censored': 0, 'mean_minus_target': -0.09249740000000006, 'cfg': {'S1': {'n': 80, 'k_above_PH36': 53, 'frac': 0.6625, 'mean': -4.62863525}, 'S2': {'n': 60, 'k_above_PH36': 38, 'frac': 0.6333333333333333, 'mean': -4.620941833333333}, 'S3': {'n': 60, 'k_above_PH36': 35, 'frac': 0.5833333333333334, 'mean': -4.727169166666667}}}
+=== ctrl try 1 08:45:51
+{'neg_f0': {'f': 0.0, 'n': 200, 'k_above_PH36': 2, 'mean': -5.2206875, 'sd': 0.15445289004406756, 'censored': 0, 'cfg': {'S1': {'n': 80, 'k_above_PH36': 2, 'frac': 0.025, 'mean': -5.218329625}, 'S2': {'n': 60, 'k_above_PH36': 0, 'frac': 0.0, 'mean': -5.2586405}, 'S3': {'n': 60, 'k_above_PH36': 0, 'frac': 0.0, 'mean': -5.185878333333333}}}, 'pos_f1': {'f': 1.0, 'n': 100, 'k_above_PH36': 99, 'mean': -4.1213393, 'sd': 0.3201468839383958, 'censored': 0, 'cfg': {'S1': {'n': 40, 'k_above_PH36': 40, 'frac': 1.0, 'mean': -4.10607475}, 'S2': {'n': 30, 'k_above_PH36': 30, 'frac': 1.0, 'mean': -4.073266333333334}, 'S3': {'n': 30, 'k_above_PH36': 29, 'frac': 0.9666666666666667, 'mean': -4.189765}}}}
+=== fpr try 1 08:46:48
+stage fpr rc=124 (timeout or error)
+=== fpr try 2 09:01:48
+{'n_sim': 200, 'exceed': 7, 'ties': 0, 'expected': 5.405405405405405, 'nulls_total': 7400, 'ph36_exceed': 300, 'ph36_rate': 0.04054054054054054, 'null_mean': -5.199309662162162, 'null_sd': 0.162176840455743, 'null_max': -4.27826, 'censored_nulls': 1}
+=== final try 1 09:05:36
+{'verdict': 'FAIL', 'detail': ['power 126/200 (fraction above PH36 0.630; plant mean -4.65589, sd 0.44828, censored 0) -> FAIL', 'per-configuration power (descriptive): {"S1": {"n": 80, "k_above_PH36": 53, "frac": 0.6625, "mean": -4.62863525}, "S2": {"n": 60, "k_above_PH36": 38, "frac": 0.6333333333333333, "mean": -4.620941833333333}, "S3": {"n": 60, "k_above_PH36": 35, "frac": 0.5833333333333334, "mean": -4.727169166666667}}', 'descriptive power curve over evaluated f (f, mean, fraction > PH36, censored): [{"f": 0.0, "mean": -5.1833976, "frac_above_PH36": 0.065, "censored": 0}, {"f": 0.5, "mean": -5.2067533, "frac_above_PH36": 0.03, "censored": 0}, {"f": 0.75, "mean": -5.1024096, "frac_above_PH36": 0.155, "censored": 0}, {"f": 0.875, "mean": -4.8627141, "frac_above_PH36": 0.445, "censored": 0}, {"f": 0.9375, "mean": -4.57115095, "frac_above_PH36": 0.71, "censored": 0}, {"f": 1.0, "mean": -4.13691575, "frac_above_PH36": 0.975, "censored": 0}]', 'fpr censored nulls: 1 of 7400', 'fpr 7/200 (expected 5.41) -> PASS', 'neg control f=0: 2/200 -> GATE-CAN-FAIL', 'low-expected-count components: []']}
+ALLDONE
