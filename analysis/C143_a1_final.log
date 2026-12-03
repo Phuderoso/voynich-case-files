@@ -1,0 +1,24 @@
+{
+ "verdict_A1": "SYMMETRIC",
+ "frozen_verdict": "NOT TESTABLE (G-FPR 8/40 > 4/40)",
+ "holm": {
+  "IT2a": 0.025197480251974803,
+  "ZL3b": 0.025197480251974803
+ },
+ "r_sym_bigram": {
+  "ZL3b": 0.2691955388604709,
+  "IT2a": 0.27279028662972327
+ },
+ "P": {
+  "ZL3b": 82,
+  "IT2a": 82
+ },
+ "gates": {
+  "G_POW_SLOT": true,
+  "G_PC_SLOT": true,
+  "G_POW_SYM": true,
+  "G_FPR": true,
+  "G_FPR_COL": true,
+  "G_WRONGSIGN": true
+ }
+} [0.0s]

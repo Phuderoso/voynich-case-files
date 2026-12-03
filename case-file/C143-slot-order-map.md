@@ -57,4 +57,40 @@ Tool sha256 `ba29d7dc…15ff0` (prereg commit 25e85e5). Logs: [gates](../analysi
 **Seeds.** A1 toys [11977, level, rep]; real re-pairing 11978 (ZL3b), 11979 (IT2a). Next free **11980**.
 **What A1 can and cannot fix.** The frozen real value (+0.54) points to SYMMETRIC, so an A1 SYMMETRIC is not a blind result; it is reported beside the frozen NOT TESTABLE, and the gates decide whether A1 can be read at all.
 
+
+## 9. Results under Amendment 1 (A1 tool sha256 `16ff00d8…09dc`, amendment commit e891f95 + JSON fix 13238ba)
+Logs: [A1 gates](../analysis/C143_a1_gates.log), [A1 real](../analysis/C143_a1_real.log), [A1 final](../analysis/C143_a1_final.log); JSON `C143_a1_gates.json`, `C143_a1_real.json` (every pair with O and E), `C143_results.json`. Run time: gates 114 s, real 0.4 s.
+
+**Gates (all pass).**
+| toy family | n | significant negative (p ≤ 0.025) | significant positive | rejections at p ≤ 0.05 | median r | bar |
+|---|---|---|---|---|---|---|
+| slot50 (realistic) | 40 | **40** | 0 | 40 | −0.858 | ≥ 36 neg |
+| slot10 (gross) | 40 | **40** | 0 | 40 | −0.967 | ≥ 38 neg |
+| sym50 | 40 | 0 | **40** | 40 | +0.937 | ≥ 36 pos |
+| neutral | 1,000 | 12 | 16 | **46** | −0.001 (97.5 % +0.174, max +0.385) | ≤ 70 |
+| neutralcol | 1,000 | 10 | 27 | **66** | +0.001 (97.5 % +0.203, max +0.347) | ≤ 70 |
+
+Wrong sign 0/80. Caveat: neutralcol rejects 6.6 % at 0.05 and its positive tail is about twice the nominal 2.5 % (27/1000), so the re-pair null is mildly liberal on the positive side; the bar was met, but not by much.
+
+**Real (A1).**
+| transcription | pairs P | r_sym | re-pair null (mean, 95 %) | p (two-sided) | Holm |
+|---|---|---|---|---|---|
+| ZL3b | 82 | **+0.269** | −0.006 (−0.219…+0.208) | 0.0136 | 0.0252 |
+| IT2a | 82 | **+0.273** | −0.005 (−0.221…+0.213) | 0.0126 | 0.0252 |
+
+**Verdict (A1): SYMMETRIC** (both Holm p ≤ 0.05, r_sym > 0), printed beside the **frozen NOT TESTABLE**. Strength: modest. Both real values lie above the 97.5 % point of both neutral toy families (+0.17, +0.20) but below their maxima (+0.39, +0.35), and the frozen run had already shown a positive value, so this is not a blind result. Read it as: *pairwise, Voynichese glyphs that shun one order of contact tend to shun the other order too, more than they show the "one way sought, the other way shunned" pattern of a strict linear order.*
+
+**Descriptive (no p; ZL3b, IT2a identical except where noted).** Thresholds: O/E ≤ 0.5 shunned, ≥ 0.8 not shunned.
+- **Both-shunned pairs: 33 (IT2a 32).** They include every pair of plain gallows (**k~t, k~p, t~p**), the two benches (**ch~sh**), the bench–`a` pairs (a~ch, a~sh), `d` against every gallows and against `r`, `s`, `i` (d~k, d~t, d~p, d~r, d~s, d~i), `e` against `a`, `i`, `l`, `r`, and `i` against gallows, benches, `l`, `s`.
+- **Ordered pairs (A < B: A→B not shunned, B→A shunned): 33 (31)**, e.g. ch < e, sh < e, k/t < e, e < d, e < y, e < o, k/t < ch/sh, l < ch/sh, o < d, o < k, a < i, i < r, r < y.
+- **Both-sought: 8 (9)**, e.g. a+r, a+l, o+r, o+s, o+t, y+d.
+- **3-cycles among ordered relations: 3** (e<o<k<e, ch<o<k<ch, k<sh<o<k), all through `o`, which stands both before and after gallows.
+- Raw extremes (ZL3b, O vs E): ai 6,749 vs 939 / ia 3 vs 806; ed 5,108 vs 1,327 / de 130 vs 1,685; che 5,079 vs 1,366 / ech 172 vs 653; ea 473 vs 1,785 / ae 8 vs 2,039; el 8 vs 1,203 / le 53 vs 610.
+
+**What this means.** The order relations are real and strong (C142's `e` row is part of them), but a strict one-glyph-per-slot linear order is not the dominant pattern of the pairwise map: about as many pairs shun contact in *both* orders. *Post hoc reading, not a test:* the both-shunned pairs gather inside the classes that slot grammars put in one slot (the three plain gallows, the two benches, the final-group glyphs d/r/s). That is what a slot grammar *with several alternatives per slot* predicts, since two alternatives of one slot cannot stand side by side. The frozen toy design gave each glyph its own slot, so SLOT ORDER in the sense of §4 meant "strict linear order", and that sense is the one not supported. A grammar with multi-member slots is not excluded and fits the descriptive picture; testing it needs the classes fixed in advance (next step). The 3 cycles through `o` mark where one linear order fails.
+
+**Not claimed.** No meaning, no language, no claim that the slots are phonetic. No natural-language comparator was run.
+
+Seeds used 11972–11979; next free **11980**.
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
