@@ -332,6 +332,10 @@
     {
       "id": "gates_prefreeze (C134-C136)",
       "reason": "Pre-freeze gate pricing outputs are re-derived inside each cycle run (gates run first); the separate prefreeze files are not compared."
+    },
+    {
+      "id": "C139",
+      "reason": "Audit cycle: re-runs the frozen mains of C041 and C042 in scratch copies, which need the uncommitted Timm-Schinner sample (data/corpora/ts_generated_text.txt) and, for the C005-matched text, the Timm-Schinner java generator ($TSGEN); neither is available on the runner (env_stubs gives an empty TSGEN). Run locally: python3 tools/c139_mi_bootstrap_audit.py controls|published|c041|c003|c105|c042|merge (seeds 11947-11953; about 7 min on 8 cores); outputs and sha256 in analysis/C139_SHA256SUMS."
     }
   ],
   "measured": {

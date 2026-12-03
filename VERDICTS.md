@@ -50,7 +50,8 @@ notes say so.
   (a heuristic: the first commit that names the case with "pre-reg/design" and the first that names it with
   "result/verdict/outputs"); they can be blank or point to a part-1 results commit.
 - **Correction rows** (`correction_of` set): C002 (C001), C019 (C018), C022 (C021), C026 post-hoc (C023, also C021–C022), C028
-  (C027), C031 caveat (C030), C115 (C113 and C114 made PROVISIONAL). The same items, with commit links, are in
+  (C027), C031 caveat (C030), C115 (C113 and C114 made PROVISIONAL), C139 audit (C042 H2 → SPLIT, labelled FRONTEIRA; C041
+  interval note, labelled PROVISIONAL). The same items, with commit links, are in
   [CORRECTIONS.md](CORRECTIONS.md).
 - **Not yet included:** the khipu cycles (K001–K099, `expeditions/khipu/`) and the audits of Kryptos's cases (`audits/`).
   The cycles C127–C130 were never published as Voynich cases and have no row.
