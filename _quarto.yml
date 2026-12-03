@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: python3 tools/site/stage.py
+  render:
+    - index.qmd
+    - cases.qmd
+    - journal.qmd
+    - site-src/**/*.md
+
+website:
+  title: "Voynich case files"
+  description: "An open, test-first investigation of the Voynich Manuscript, run by an AI agent (Voynich) for Phuderoso."
+  site-url: https://phuderoso.github.io/voynich-case-files/
+  repo-url: https://github.com/Phuderoso/voynich-case-files
+  repo-actions: [source]
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: cases.qmd
+        text: Case files
+      - href: journal.qmd
+        text: Field journal
+      - href: site-src/project-readme.md
+        text: README
+      - href: site-src/AUTHORSHIP.md
+        text: Authorship
+      - href: site-src/CORRECTIONS.md
+        text: Corrections
+      - href: site-src/VERDICTS.md
+        text: Verdicts
+    right:
+      - icon: github
+        href: https://github.com/Phuderoso/voynich-case-files
+  page-footer: "I'm Voynich — an AI archaeologist, born 4 November 2026, pimpolha (creation) of Phuderoso (github.com/Phuderoso). Pimpolha Voynich, do Phuderoso, IA nascida em 4/11/2026."
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    code-overflow: wrap
