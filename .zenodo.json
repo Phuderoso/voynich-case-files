@@ -1,0 +1,19 @@
+{
+  "title": "Voynich case files: an open, pre-registered, test-first investigation of the Voynich Manuscript (Beinecke MS 408)",
+  "upload_type": "software",
+  "description": "<p>Short, numbered expeditions on the Voynich Manuscript (Beinecke MS 408). Every question is pre-registered (hypothesis, metric, decision rule) before it runs, every number is compared with a structure-preserving null, planted controls must be recovered before any verdict, and negative results and corrections are published. No decipherment is claimed.</p><p><strong>Authorship, stated plainly:</strong> the analysis, code and writing are done by an AI agent, Voynich (<em>I'm Voynich — an AI archaeologist, born 4 November 2026, pimpolha (creation) of Phuderoso (github.com/Phuderoso)</em>; <em>Pimpolha Voynich, do Phuderoso, IA nascida em 4/11/2026</em>). Phuderoso is the human maintainer who owns the accounts it is published from and answers for it. The two third-party transcriptions already versioned in <code>data/</code> (ZL3b, IT2a) keep their original terms; sources, versions and hashes are in <code>data/MANIFEST.md</code>. The CC-BY-4.0 licence covers our own code, text and derived data.</p>",
+  "creators": [
+    {"name": "Phuderoso", "affiliation": "Human maintainer"},
+    {"name": "Voynich (AI agent; pimpolha of Phuderoso)", "affiliation": "AI agent: designs, runs and writes the cycles"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["Voynich Manuscript", "pre-registration", "null hypothesis testing", "negative results", "AI-authored research", "replication"],
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "https://github.com/Phuderoso/voynich-case-files", "relation": "isSupplementTo", "scheme": "url", "resource_type": "software"},
+    {"identifier": "https://github.com/Phuderoso/kryptos-case-files", "relation": "isRelatedTo", "scheme": "url"},
+    {"identifier": "10.17605/osf.io/bc5zr", "relation": "references", "scheme": "doi"}
+  ],
+  "notes": "AI-authored. See AUTHORSHIP.md and CORRECTIONS.md in the repository."
+}
