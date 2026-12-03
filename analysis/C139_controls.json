@@ -1,0 +1,47 @@
+{
+ "cycle": "C139",
+ "part": "planted controls",
+ "gate_min": 182,
+ "P1_edge_MI": {
+  "true_MI": 0.2339527684625629,
+  "target_T": 0.23387622675206812,
+  "T_mc_se": 0.00031335715303368116,
+  "units": 400,
+  "pairs_per_unit": 12,
+  "lam": 0.2,
+  "reps": 200,
+  "B": 100,
+  "cover_with_replacement": 147,
+  "cover_half_sample": 182,
+  "median_width_wr": 0.053190698394460625,
+  "median_width_hs": 0.05341448081996657
+ },
+ "P2_line_null": {
+  "true_MI": 2.3599756719708215e-17,
+  "target_T": -7.666373471588203e-05,
+  "T_mc_se": 0.00014104682910362362,
+  "units": 480,
+  "pairs_per_unit": 4,
+  "lam": 0.0,
+  "reps": 200,
+  "B": 100,
+  "cover_with_replacement": 0,
+  "cover_half_sample": 200,
+  "median_width_wr": 0.037373452857792616,
+  "median_width_hs": 0.0406737116758028
+ },
+ "P3_h2": {
+  "true_entropy_rate": 2.8815476336336534,
+  "target_T": 2.8770020344404927,
+  "n": 50000,
+  "blocks": 20,
+  "reps": 200,
+  "B": 200,
+  "cover_with_replacement": 164,
+  "cover_half_sample": 183,
+  "median_width_wr": 0.02351297676545716,
+  "median_width_hs": 0.02353744803187907
+ },
+ "GC_pass": true,
+ "elapsed_s": 40.5
+}

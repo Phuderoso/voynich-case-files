@@ -1,0 +1,693 @@
+{
+ "cycle": "C139",
+ "GC_pass": true,
+ "cycles": {
+  "C081": {
+   "label": "ALREADY CORRECTED (checked from published numbers)",
+   "intervals": 14,
+   "exclude_own": 10,
+   "excluded": [
+    {
+     "path": "/results/Latin_Caesar",
+     "est": "K",
+     "value": 0.18738718584009786,
+     "ci": [
+      0.1897828129219586,
+      0.20969226199463775
+     ],
+     "covers": false
+    },
+    {
+     "path": "/results/Italian_Dante",
+     "est": "K",
+     "value": 0.19888761160386143,
+     "ci": [
+      0.20153066418417878,
+      0.22429717404345348
+     ],
+     "covers": false
+    },
+    {
+     "path": "/results/Finnish_Kalevala",
+     "est": "K",
+     "value": 0.08331042587016645,
+     "ci": [
+      0.086662884552285,
+      0.10885926157776137
+     ],
+     "covers": false
+    },
+    {
+     "path": "/results/Hebrew_Genesis",
+     "est": "K",
+     "value": 0.15179574309266664,
+     "ci": [
+      0.15863016393299637,
+      0.18444347186869095
+     ],
+     "covers": false
+    },
+    {
+     "path": "/results/Hebrew_Exodus",
+     "est": "K",
+     "value": 0.16474275037909936,
+     "ci": [
+      0.16874216108290901,
+      0.19867293663314764
+     ],
+     "covers": false
+    },
+    {
+     "path": "/results/Voynich_ZL3b",
+     "est": "K",
+     "value": 0.10660262469511095,
+     "ci": [
+      0.10864369321161865,
+      0.13840190588811496
+     ],
+     "covers": false
+    },
+    {
+     "path": "/results/Voynich_IT2a",
+     "est": "K",
+     "value": 0.10345992862024676,
+     "ci": [
+      0.10494247976282707,
+      0.13632437734303962
+     ],
+     "covers": false
+    },
+    {
+     "path": "/results/CONTROL_Caesar_decoupled",
+     "est": "K",
+     "value": -0.000870610157907122,
+     "ci": [
+      0.0064003033201357265,
+      0.023800674737408625
+     ],
+     "covers": false
+    },
+    {
+     "path": "/verdict/Voynich_ZL3b",
+     "est": "K",
+     "value": 0.10660262469511095,
+     "ci": [
+      0.10864369321161865,
+      0.13840190588811496
+     ],
+     "covers": false
+    },
+    {
+     "path": "/verdict/Voynich_IT2a",
+     "est": "K",
+     "value": 0.10345992862024676,
+     "ci": [
+      0.10494247976282707,
+      0.13632437734303962
+     ],
+     "covers": false
+    }
+   ]
+  },
+  "C138": {
+   "label": "ALREADY CORRECTED (checked from published numbers)",
+   "intervals": 12,
+   "exclude_own": 12,
+   "excluded": [
+    {
+     "path": "/ZL3b/real",
+     "est": "R_line",
+     "value": 0.006519734927989373,
+     "ci": [
+      0.1137488245779319,
+      0.28755779801177744
+     ],
+     "covers": false
+    },
+    {
+     "path": "/ZL3b/H4/2",
+     "est": "R_line",
+     "value": 0.05443790315305462,
+     "ci": [
+      0.18039096388181844,
+      0.47408318510942465
+     ],
+     "covers": false
+    },
+    {
+     "path": "/ZL3b/H4/3",
+     "est": "R_line",
+     "value": -0.05909348034248862,
+     "ci": [
+      0.13133464165333505,
+      0.4642381361255478
+     ],
+     "covers": false
+    },
+    {
+     "path": "/ZL3b/H5",
+     "est": "R_line",
+     "value": 0.019406980121213162,
+     "ci": [
+      0.09443222720795674,
+      0.25965413456447645
+     ],
+     "covers": false
+    },
+    {
+     "path": "/IT2a/real",
+     "est": "R_line",
+     "value": 0.024621175921348312,
+     "ci": [
+      0.11710754205609596,
+      0.2739561413164779
+     ],
+     "covers": false
+    },
+    {
+     "path": "/IT2a/H4/2",
+     "est": "R_line",
+     "value": 0.02327248043971316,
+     "ci": [
+      0.16269591005837414,
+      0.4297095740828972
+     ],
+     "covers": false
+    },
+    {
+     "path": "/IT2a/H4/3",
+     "est": "R_line",
+     "value": -0.03013840504829696,
+     "ci": [
+      0.10807755143216669,
+      0.4499401488436836
+     ],
+     "covers": false
+    },
+    {
+     "path": "/IT2a/H5",
+     "est": "R_line",
+     "value": 0.04611927315107504,
+     "ci": [
+      0.10530008392049958,
+      0.25167832546388863
+     ],
+     "covers": false
+    },
+    {
+     "path": "/RF1b/real",
+     "est": "R_line",
+     "value": 0.011974448990989855,
+     "ci": [
+      0.12096132290684218,
+      0.29895490211033354
+     ],
+     "covers": false
+    },
+    {
+     "path": "/RF1b/H4/2",
+     "est": "R_line",
+     "value": 0.02588111259976368,
+     "ci": [
+      0.175192886583858,
+      0.47956705685917933
+     ],
+     "covers": false
+    },
+    {
+     "path": "/RF1b/H4/3",
+     "est": "R_line",
+     "value": -0.028690769719397755,
+     "ci": [
+      0.14835862564035004,
+      0.46973484496510637
+     ],
+     "covers": false
+    },
+    {
+     "path": "/RF1b/H5",
+     "est": "R_line",
+     "value": 0.023995056695082374,
+     "ci": [
+      0.09068645275307617,
+      0.26363598268358257
+     ],
+     "covers": false
+    }
+   ]
+  },
+  "C041": {
+   "reproduced": true,
+   "cov_fail": 0,
+   "cov_checked": 22,
+   "excluded": [],
+   "decision_flips": 0,
+   "flips": [],
+   "decision_diffs": [],
+   "width_ratio_median": 1.0394110022189076,
+   "width_ratio_range": [
+    0.8042416152612307,
+    1.3022542791765734
+   ],
+   "abs_shift_median": 0.6265625039475651,
+   "intervals_compared": 182,
+   "label": "INTERVAL-ONLY"
+  },
+  "C042": {
+   "reproduced": true,
+   "cov_fail": 32,
+   "cov_checked": 66,
+   "excluded": [
+    {
+     "path": "/texts/Latin_Caesar",
+     "est": "h3",
+     "value": 2.5805938474369157,
+     "ci": [
+      2.516518355959929,
+      2.570677999018624
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Latin_Caesar",
+     "est": "h4",
+     "value": 1.8742790283521256,
+     "ci": [
+      1.7258941597043516,
+      1.8318749072698577
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Latin_Caesar",
+     "est": "h3_norm",
+     "value": 0.5557006379997529,
+     "ci": [
+      0.541902731936668,
+      0.5535653762661692
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Latin_Caesar",
+     "est": "h4_norm",
+     "value": 0.4036040203999185,
+     "ci": [
+      0.3716510781502206,
+      0.3944727899419992
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Latin_Descartes",
+     "est": "h4",
+     "value": 1.9060426231031453,
+     "ci": [
+      1.7392977929367583,
+      1.853031068229808
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Latin_Descartes",
+     "est": "h4_norm",
+     "value": 0.400859667497054,
+     "ci": [
+      0.3657915759616563,
+      0.38971081174616246
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Italian_Dante",
+     "est": "h3",
+     "value": 2.596494247482462,
+     "ci": [
+      2.539056725458254,
+      2.5851369266245996
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Italian_Dante",
+     "est": "h4",
+     "value": 2.0591741913268677,
+     "ci": [
+      1.9111880429860053,
+      2.0103784210869557
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Italian_Dante",
+     "est": "h3_norm",
+     "value": 0.5739932983576752,
+     "ci": [
+      0.5612958880906842,
+      0.5714825952948698
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Italian_Dante",
+     "est": "h4_norm",
+     "value": 0.45521078551154803,
+     "ci": [
+      0.4224962676651173,
+      0.4444237617647914
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Italian_Machiavelli",
+     "est": "h4",
+     "value": 1.9603234218310543,
+     "ci": [
+      1.8207453273731389,
+      1.9253698080978596
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Italian_Machiavelli",
+     "est": "h4_norm",
+     "value": 0.4221326720124274,
+     "ci": [
+      0.3920761653606384,
+      0.41460582098500776
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Spanish_Cervantes",
+     "est": "h4",
+     "value": 1.9206279445671885,
+     "ci": [
+      1.718063708219123,
+      1.888183870567388
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Spanish_Cervantes",
+     "est": "h4_norm",
+     "value": 0.4135847162528862,
+     "ci": [
+      0.3699648822033111,
+      0.4065982651928299
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Hebrew_Genesis",
+     "est": "h3",
+     "value": 2.6060898065478257,
+     "ci": [
+      2.4706241725487588,
+      2.5773920880948435
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Hebrew_Genesis",
+     "est": "h4",
+     "value": 1.9464451284456068,
+     "ci": [
+      1.7195293382076835,
+      1.8849108597746111
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Hebrew_Genesis",
+     "est": "h3_norm",
+     "value": 0.5421047226178983,
+     "ci": [
+      0.5139258932625892,
+      0.5361351782596675
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Hebrew_Genesis",
+     "est": "h4_norm",
+     "value": 0.4048890002930147,
+     "ci": [
+      0.35768720348022587,
+      0.3920889741520993
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Hebrew_Exodus",
+     "est": "h3",
+     "value": 2.6261402942874863,
+     "ci": [
+      2.4595256054267005,
+      2.614631002703262
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Hebrew_Exodus",
+     "est": "h4",
+     "value": 1.9382165062523953,
+     "ci": [
+      1.697644035707816,
+      1.8720715121136693
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Hebrew_Exodus",
+     "est": "h3_norm",
+     "value": 0.5462755167582817,
+     "ci": [
+      0.5116172292879085,
+      0.5438814160998476
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Hebrew_Exodus",
+     "est": "h4_norm",
+     "value": 0.40317732675806184,
+     "ci": [
+      0.3531347410856872,
+      0.3894182024139797
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Voynich_ZL3b",
+     "est": "h3",
+     "value": 2.0857831645705005,
+     "ci": [
+      2.0270696428873474,
+      2.084996978783499
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Voynich_ZL3b",
+     "est": "h4",
+     "value": 1.9282879770777193,
+     "ci": [
+      1.828946950068207,
+      1.9039957459923227
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Voynich_ZL3b",
+     "est": "h3_norm",
+     "value": 0.4171566329141001,
+     "ci": [
+      0.4054139285774695,
+      0.4169993957566998
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Voynich_ZL3b",
+     "est": "h4_norm",
+     "value": 0.38565759541554384,
+     "ci": [
+      0.3657893900136414,
+      0.3807991491984645
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Voynich_IT2a",
+     "est": "h4",
+     "value": 1.923682726513217,
+     "ci": [
+      1.824158239800347,
+      1.8937929609518243
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Voynich_IT2a",
+     "est": "h4_norm",
+     "value": 0.4001540884128976,
+     "ci": [
+      0.3794515423503589,
+      0.39393658085499933
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Generator_base",
+     "est": "h4",
+     "value": 1.8376942849658073,
+     "ci": [
+      1.7253150153700678,
+      1.829066923146118
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Generator_base",
+     "est": "h4_norm",
+     "value": 0.39572592472010953,
+     "ci": [
+      0.371526366205962,
+      0.39386812347323075
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Generator_C005matched",
+     "est": "h4",
+     "value": 1.7310802685625362,
+     "ci": [
+      1.6464146545585174,
+      1.7285572732901002
+     ],
+     "covers": false
+    },
+    {
+     "path": "/texts/Generator_C005matched",
+     "est": "h4_norm",
+     "value": 0.37755603634495577,
+     "ci": [
+      0.35909010254708895,
+      0.3770057602473783
+     ],
+     "covers": false
+    }
+   ],
+   "decision_flips": 3,
+   "flips": [
+    {
+     "h": 0.4001540884128976,
+     "pub_hi": 0.39393658085499933,
+     "sub_hi": 0.4050044603984844,
+     "nat_min": 0.400859667497054,
+     "published": true,
+     "half_sample": false
+    },
+    {
+     "h": 1.8376942849658073,
+     "pub_hi": 1.829066923146118,
+     "sub_hi": 1.8915913908780058,
+     "nat_min": 1.8742790283521256,
+     "published": true,
+     "half_sample": false
+    },
+    {
+     "h": 0.39572592472010953,
+     "pub_hi": 0.39386812347323075,
+     "sub_hi": 0.4073320347523009,
+     "nat_min": 0.400859667497054,
+     "published": true,
+     "half_sample": false
+    }
+   ],
+   "decision_diffs": [
+    "/verdicts/per_text/Generator_base/robust_low/4",
+    "/verdicts/per_text/Generator_base/robust_low_norm/4",
+    "/verdicts/per_text/Voynich_IT2a/robust_low_norm/4",
+    "/verdicts/Generator_base_ks_low/4",
+    "/verdicts/H2"
+   ],
+   "width_ratio_median": 1.1170663990272713,
+   "width_ratio_range": [
+    0.8390442959479426,
+    6.75865285289162
+   ],
+   "abs_shift_median": 0.8483930339517963,
+   "intervals_compared": 153,
+   "label": "CORRECTION NEEDED"
+  },
+  "C003": {
+   "cov_fail": 0,
+   "cov_checked": 15,
+   "excluded": [],
+   "D1_published": {
+    "V": true,
+    "V'": true
+   },
+   "D1_half": {
+    "V": true,
+    "V'": true
+   },
+   "plant_published": true,
+   "plant_half": true,
+   "D2_reproduces_published": false,
+   "D2_reproduces_half": false,
+   "calibration_reduced": {
+    "splits": 50,
+    "false_positives": 0
+   },
+   "calibration_ok": true,
+   "width_ratio_median": 0.9676925609773169,
+   "width_ratio_range": [
+    0.8046469066692967,
+    1.2521798458533364
+   ],
+   "abs_shift_median": 0.06370268739554368,
+   "intervals_compared": 25,
+   "label": "CLEAN"
+  },
+  "C105": {
+   "cov_fail": 0,
+   "cov_checked": 4,
+   "excluded": [],
+   "readings": {
+    "IT2a|A": [
+     "no difference resolved",
+     "no difference resolved"
+    ],
+    "IT2a|B": [
+     "no difference resolved",
+     "no difference resolved"
+    ],
+    "ZL3b|A": [
+     "no difference resolved",
+     "no difference resolved"
+    ],
+    "ZL3b|B": [
+     "no difference resolved",
+     "no difference resolved"
+    ]
+   },
+   "width_ratio_median": 1.0663768567940637,
+   "width_ratio_range": [
+    0.964189867923253,
+    1.0855116654805825
+   ],
+   "abs_shift_median": 0.049011352566310125,
+   "intervals_compared": 4,
+   "label": "CLEAN"
+  }
+ },
+ "known_positive_C138": {
+  "H1_intervals": 3,
+  "exclude_own": 3
+ },
+ "COV_procedure_ok": true,
+ "elapsed_s": 0.0
+}

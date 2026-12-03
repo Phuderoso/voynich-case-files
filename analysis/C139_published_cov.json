@@ -1,0 +1,1198 @@
+{
+ "cycle": "C139",
+ "part": "published-number coverage",
+ "C041_results.json": [
+  {
+   "path": "/texts/Latin_Caesar",
+   "est": "h2",
+   "value": 3.286976689836705,
+   "ci": [
+    3.2685938488750708,
+    3.2923809276616653
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Caesar",
+   "est": "h2_norm",
+   "value": 0.7078119036231736,
+   "ci": [
+    0.7037010695455714,
+    0.7092640042229568
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Descartes",
+   "est": "h2",
+   "value": 3.3518493660937594,
+   "ci": [
+    3.2854813007906296,
+    3.400458912587417
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Descartes",
+   "est": "h2_norm",
+   "value": 0.7049271648527272,
+   "ci": [
+    0.6905156357845877,
+    0.7151078723323719
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Dante",
+   "est": "h2",
+   "value": 3.1053601384855756,
+   "ci": [
+    3.085543054249363,
+    3.111797699246847
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Dante",
+   "est": "h2_norm",
+   "value": 0.6864855988824301,
+   "ci": [
+    0.6819666869739563,
+    0.6880859704436812
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Machiavelli",
+   "est": "h2",
+   "value": 3.042069580520602,
+   "ci": [
+    3.0095315305566146,
+    3.0685635794736217
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Machiavelli",
+   "est": "h2_norm",
+   "value": 0.6550740281791918,
+   "ci": [
+    0.6479058750271554,
+    0.6601187219907693
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Spanish_Cervantes",
+   "est": "h2",
+   "value": 3.048589291702625,
+   "ci": [
+    2.9978715362959347,
+    3.0764991080548927
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Spanish_Cervantes",
+   "est": "h2_norm",
+   "value": 0.6564779715649449,
+   "ci": [
+    0.6464389435036241,
+    0.6624107590767594
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Hebrew_Genesis",
+   "est": "h2",
+   "value": 3.418342431367325,
+   "ci": [
+    3.3685328994689048,
+    3.424197467283494
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Hebrew_Genesis",
+   "est": "h2_norm",
+   "value": 0.7110651255814153,
+   "ci": [
+    0.7007717760522891,
+    0.7127080481288035
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Hebrew_Exodus",
+   "est": "h2",
+   "value": 3.43695976498923,
+   "ci": [
+    3.3687598736711237,
+    3.4607812459251743
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Hebrew_Exodus",
+   "est": "h2_norm",
+   "value": 0.7149378027445853,
+   "ci": [
+    0.7005612993937423,
+    0.7202717371479643
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_ZL3b",
+   "est": "h2",
+   "value": 2.3384731663515996,
+   "ci": [
+    2.3025962731506957,
+    2.3580993876686382
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_ZL3b",
+   "est": "h2_norm",
+   "value": 0.4676946332703199,
+   "ci": [
+    0.4605558447155745,
+    0.4707768753580179
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_IT2a",
+   "est": "h2",
+   "value": 2.33146912328528,
+   "ci": [
+    2.3011057431483017,
+    2.3483634607801607
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_IT2a",
+   "est": "h2_norm",
+   "value": 0.4849796116753918,
+   "ci": [
+    0.4781123235411567,
+    0.4881648732789298
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_base",
+   "est": "h2",
+   "value": 2.1830972473855486,
+   "ci": [
+    2.0924831100115293,
+    2.2378013660550726
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_base",
+   "est": "h2_norm",
+   "value": 0.47010440422175337,
+   "ci": [
+    0.45298248256784235,
+    0.48310162237260573
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_C005matched",
+   "est": "h2",
+   "value": 2.3906544259491405,
+   "ci": [
+    2.356928554762403,
+    2.4175380785464884
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_C005matched",
+   "est": "h2_norm",
+   "value": 0.5214119909537147,
+   "ci": [
+    0.5131788862903056,
+    0.526869913098219
+   ],
+   "covers": true
+  }
+ ],
+ "C042_results.json": [
+  {
+   "path": "/texts/Latin_Caesar",
+   "est": "h2",
+   "value": 3.2869687010143274,
+   "ci": [
+    3.2662409921186377,
+    3.292933999564756
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Caesar",
+   "est": "h3",
+   "value": 2.5805938474369157,
+   "ci": [
+    2.516518355959929,
+    2.570677999018624
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Latin_Caesar",
+   "est": "h4",
+   "value": 1.8742790283521256,
+   "ci": [
+    1.7258941597043516,
+    1.8318749072698577
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Latin_Caesar",
+   "est": "h2_norm",
+   "value": 0.7078101833239112,
+   "ci": [
+    0.7033467141619397,
+    0.7090947404477006
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Caesar",
+   "est": "h3_norm",
+   "value": 0.5557006379997529,
+   "ci": [
+    0.541902731936668,
+    0.5535653762661692
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Latin_Caesar",
+   "est": "h4_norm",
+   "value": 0.4036040203999185,
+   "ci": [
+    0.3716510781502206,
+    0.3944727899419992
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Latin_Descartes",
+   "est": "h2",
+   "value": 3.351860603324271,
+   "ci": [
+    3.2839697823250678,
+    3.3965883116701288
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Descartes",
+   "est": "h3",
+   "value": 2.622430478700731,
+   "ci": [
+    2.491645144554149,
+    2.6519790911418393
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Descartes",
+   "est": "h4",
+   "value": 1.9060426231031453,
+   "ci": [
+    1.7392977929367583,
+    1.853031068229808
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Latin_Descartes",
+   "est": "h2_norm",
+   "value": 0.704929528153753,
+   "ci": [
+    0.6906514151661559,
+    0.7143362088219091
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Descartes",
+   "est": "h3_norm",
+   "value": 0.5515231385616438,
+   "ci": [
+    0.524017685680356,
+    0.5577375048169262
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Latin_Descartes",
+   "est": "h4_norm",
+   "value": 0.400859667497054,
+   "ci": [
+    0.3657915759616563,
+    0.38971081174616246
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Italian_Dante",
+   "est": "h2",
+   "value": 3.1053670261140853,
+   "ci": [
+    3.0855918068282326,
+    3.113200762566373
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Dante",
+   "est": "h3",
+   "value": 2.596494247482462,
+   "ci": [
+    2.539056725458254,
+    2.5851369266245996
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Italian_Dante",
+   "est": "h4",
+   "value": 2.0591741913268677,
+   "ci": [
+    1.9111880429860053,
+    2.0103784210869557
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Italian_Dante",
+   "est": "h2_norm",
+   "value": 0.6864871214941632,
+   "ci": [
+    0.6821155179927734,
+    0.6882188843236297
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Dante",
+   "est": "h3_norm",
+   "value": 0.5739932983576752,
+   "ci": [
+    0.5612958880906842,
+    0.5714825952948698
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Italian_Dante",
+   "est": "h4_norm",
+   "value": 0.45521078551154803,
+   "ci": [
+    0.4224962676651173,
+    0.4444237617647914
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Italian_Machiavelli",
+   "est": "h2",
+   "value": 3.042044143802722,
+   "ci": [
+    3.0060959253576525,
+    3.065231766239914
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Machiavelli",
+   "est": "h3",
+   "value": 2.4947072147183604,
+   "ci": [
+    2.4185751334694676,
+    2.5032159633376145
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Machiavelli",
+   "est": "h4",
+   "value": 1.9603234218310543,
+   "ci": [
+    1.8207453273731389,
+    1.9253698080978596
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Italian_Machiavelli",
+   "est": "h2_norm",
+   "value": 0.6550685506801391,
+   "ci": [
+    0.6473275231857427,
+    0.6600617333907168
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Machiavelli",
+   "est": "h3_norm",
+   "value": 0.5372059583178823,
+   "ci": [
+    0.5208118069622638,
+    0.5390382176023084
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Italian_Machiavelli",
+   "est": "h4_norm",
+   "value": 0.4221326720124274,
+   "ci": [
+    0.3920761653606384,
+    0.41460582098500776
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Spanish_Cervantes",
+   "est": "h2",
+   "value": 3.0485809112170124,
+   "ci": [
+    2.9872435446778587,
+    3.069108502869218
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Spanish_Cervantes",
+   "est": "h3",
+   "value": 2.522733779296196,
+   "ci": [
+    2.390449819159785,
+    2.53475490423204
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Spanish_Cervantes",
+   "est": "h4",
+   "value": 1.9206279445671885,
+   "ci": [
+    1.718063708219123,
+    1.888183870567388
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Spanish_Cervantes",
+   "est": "h2_norm",
+   "value": 0.6564761669255956,
+   "ci": [
+    0.6432678839744113,
+    0.6608965431847497
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Spanish_Cervantes",
+   "est": "h3_norm",
+   "value": 0.5432411505013843,
+   "ci": [
+    0.5147553501814506,
+    0.545829758857154
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Spanish_Cervantes",
+   "est": "h4_norm",
+   "value": 0.4135847162528862,
+   "ci": [
+    0.3699648822033111,
+    0.4065982651928299
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Hebrew_Genesis",
+   "est": "h2",
+   "value": 3.4183322026990464,
+   "ci": [
+    3.370534168832343,
+    3.426654295047725
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Hebrew_Genesis",
+   "est": "h3",
+   "value": 2.6060898065478257,
+   "ci": [
+    2.4706241725487588,
+    2.5773920880948435
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Hebrew_Genesis",
+   "est": "h4",
+   "value": 1.9464451284456068,
+   "ci": [
+    1.7195293382076835,
+    1.8849108597746111
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Hebrew_Genesis",
+   "est": "h2_norm",
+   "value": 0.7110629978690985,
+   "ci": [
+    0.7011203090845881,
+    0.7127941145608357
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Hebrew_Genesis",
+   "est": "h3_norm",
+   "value": 0.5421047226178983,
+   "ci": [
+    0.5139258932625892,
+    0.5361351782596675
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Hebrew_Genesis",
+   "est": "h4_norm",
+   "value": 0.4048890002930147,
+   "ci": [
+    0.35768720348022587,
+    0.3920889741520993
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Hebrew_Exodus",
+   "est": "h2",
+   "value": 3.4369479348765095,
+   "ci": [
+    3.374698121459683,
+    3.4601133625788565
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Hebrew_Exodus",
+   "est": "h3",
+   "value": 2.6261402942874863,
+   "ci": [
+    2.4595256054267005,
+    2.614631002703262
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Hebrew_Exodus",
+   "est": "h4",
+   "value": 1.9382165062523953,
+   "ci": [
+    1.697644035707816,
+    1.8720715121136693
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Hebrew_Exodus",
+   "est": "h2_norm",
+   "value": 0.7149353419084472,
+   "ci": [
+    0.7019864720151083,
+    0.7197540890319551
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Hebrew_Exodus",
+   "est": "h3_norm",
+   "value": 0.5462755167582817,
+   "ci": [
+    0.5116172292879085,
+    0.5438814160998476
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Hebrew_Exodus",
+   "est": "h4_norm",
+   "value": 0.40317732675806184,
+   "ci": [
+    0.3531347410856872,
+    0.3894182024139797
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Voynich_ZL3b",
+   "est": "h2",
+   "value": 2.3384710534082185,
+   "ci": [
+    2.2990577717877785,
+    2.3561846578332766
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_ZL3b",
+   "est": "h3",
+   "value": 2.0857831645705005,
+   "ci": [
+    2.0270696428873474,
+    2.084996978783499
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Voynich_ZL3b",
+   "est": "h4",
+   "value": 1.9282879770777193,
+   "ci": [
+    1.828946950068207,
+    1.9039957459923227
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Voynich_ZL3b",
+   "est": "h2_norm",
+   "value": 0.4676942106816437,
+   "ci": [
+    0.4598115543575557,
+    0.4712369315666553
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_ZL3b",
+   "est": "h3_norm",
+   "value": 0.4171566329141001,
+   "ci": [
+    0.4054139285774695,
+    0.4169993957566998
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Voynich_ZL3b",
+   "est": "h4_norm",
+   "value": 0.38565759541554384,
+   "ci": [
+    0.3657893900136414,
+    0.3807991491984645
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Voynich_IT2a",
+   "est": "h2",
+   "value": 2.331453715195813,
+   "ci": [
+    2.296887929479808,
+    2.3493197822142746
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_IT2a",
+   "est": "h3",
+   "value": 2.080037969678208,
+   "ci": [
+    2.0252644593411184,
+    2.0814774030156777
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_IT2a",
+   "est": "h4",
+   "value": 1.923682726513217,
+   "ci": [
+    1.824158239800347,
+    1.8937929609518243
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Voynich_IT2a",
+   "est": "h2_norm",
+   "value": 0.48497640656786034,
+   "ci": [
+    0.4777862185587732,
+    0.4886928093107672
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_IT2a",
+   "est": "h3_norm",
+   "value": 0.432678261414476,
+   "ci": [
+    0.42128457169837624,
+    0.43297768456105196
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Voynich_IT2a",
+   "est": "h4_norm",
+   "value": 0.4001540884128976,
+   "ci": [
+    0.3794515423503589,
+    0.39393658085499933
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Generator_base",
+   "est": "h2",
+   "value": 2.1830910583327507,
+   "ci": [
+    2.1030086102940464,
+    2.2348653230373423
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_base",
+   "est": "h3",
+   "value": 1.9662901067846335,
+   "ci": [
+    1.8737285808673725,
+    1.9959818250987091
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_base",
+   "est": "h4",
+   "value": 1.8376942849658073,
+   "ci": [
+    1.7253150153700678,
+    1.829066923146118
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Generator_base",
+   "est": "h2_norm",
+   "value": 0.47010307148177505,
+   "ci": [
+    0.45285825494007476,
+    0.48125205254165215
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_base",
+   "est": "h3_norm",
+   "value": 0.42341752768188523,
+   "ci": [
+    0.40348548798585165,
+    0.42981129120528067
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_base",
+   "est": "h4_norm",
+   "value": 0.39572592472010953,
+   "ci": [
+    0.371526366205962,
+    0.39386812347323075
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Generator_C005matched",
+   "est": "h2",
+   "value": 2.427937916578542,
+   "ci": [
+    2.3817311292299856,
+    2.468355471590974
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_C005matched",
+   "est": "h3",
+   "value": 1.9346121470115634,
+   "ci": [
+    1.8673845403647813,
+    1.966970847120444
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_C005matched",
+   "est": "h4",
+   "value": 1.7310802685625362,
+   "ci": [
+    1.6464146545585174,
+    1.7285572732901002
+   ],
+   "covers": false
+  },
+  {
+   "path": "/texts/Generator_C005matched",
+   "est": "h2_norm",
+   "value": 0.5295436802801895,
+   "ci": [
+    0.5194657816406066,
+    0.5383589224999623
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_C005matched",
+   "est": "h3_norm",
+   "value": 0.4219472125905661,
+   "ci": [
+    0.4072845830409879,
+    0.42900478396738567
+   ],
+   "covers": true
+  },
+  {
+   "path": "/texts/Generator_C005matched",
+   "est": "h4_norm",
+   "value": 0.37755603634495577,
+   "ci": [
+    0.35909010254708895,
+    0.3770057602473783
+   ],
+   "covers": false
+  }
+ ],
+ "C081_results.json": [
+  {
+   "path": "/results/Latin_Caesar",
+   "est": "K",
+   "value": 0.18738718584009786,
+   "ci": [
+    0.1897828129219586,
+    0.20969226199463775
+   ],
+   "covers": false
+  },
+  {
+   "path": "/results/Latin_Descartes",
+   "est": "K",
+   "value": 0.23624977865805366,
+   "ci": [
+    0.23609466103138152,
+    0.26613585832908304
+   ],
+   "covers": true
+  },
+  {
+   "path": "/results/Italian_Dante",
+   "est": "K",
+   "value": 0.19888761160386143,
+   "ci": [
+    0.20153066418417878,
+    0.22429717404345348
+   ],
+   "covers": false
+  },
+  {
+   "path": "/results/Italian_Machiavelli",
+   "est": "K",
+   "value": 0.2613098477064585,
+   "ci": [
+    0.25278267715325003,
+    0.2944943909446755
+   ],
+   "covers": true
+  },
+  {
+   "path": "/results/Spanish_Cervantes",
+   "est": "K",
+   "value": 0.2757813065103839,
+   "ci": [
+    0.2734308915549298,
+    0.31466907825826684
+   ],
+   "covers": true
+  },
+  {
+   "path": "/results/Finnish_Kalevala",
+   "est": "K",
+   "value": 0.08331042587016645,
+   "ci": [
+    0.086662884552285,
+    0.10885926157776137
+   ],
+   "covers": false
+  },
+  {
+   "path": "/results/Finnish_Kivi",
+   "est": "K",
+   "value": 0.1444006123788161,
+   "ci": [
+    0.14354264309297884,
+    0.1692515066085482
+   ],
+   "covers": true
+  },
+  {
+   "path": "/results/Hebrew_Genesis",
+   "est": "K",
+   "value": 0.15179574309266664,
+   "ci": [
+    0.15863016393299637,
+    0.18444347186869095
+   ],
+   "covers": false
+  },
+  {
+   "path": "/results/Hebrew_Exodus",
+   "est": "K",
+   "value": 0.16474275037909936,
+   "ci": [
+    0.16874216108290901,
+    0.19867293663314764
+   ],
+   "covers": false
+  },
+  {
+   "path": "/results/Voynich_ZL3b",
+   "est": "K",
+   "value": 0.10660262469511095,
+   "ci": [
+    0.10864369321161865,
+    0.13840190588811496
+   ],
+   "covers": false
+  },
+  {
+   "path": "/results/Voynich_IT2a",
+   "est": "K",
+   "value": 0.10345992862024676,
+   "ci": [
+    0.10494247976282707,
+    0.13632437734303962
+   ],
+   "covers": false
+  },
+  {
+   "path": "/results/CONTROL_Caesar_decoupled",
+   "est": "K",
+   "value": -0.000870610157907122,
+   "ci": [
+    0.0064003033201357265,
+    0.023800674737408625
+   ],
+   "covers": false
+  },
+  {
+   "path": "/verdict/Voynich_ZL3b",
+   "est": "K",
+   "value": 0.10660262469511095,
+   "ci": [
+    0.10864369321161865,
+    0.13840190588811496
+   ],
+   "covers": false
+  },
+  {
+   "path": "/verdict/Voynich_IT2a",
+   "est": "K",
+   "value": 0.10345992862024676,
+   "ci": [
+    0.10494247976282707,
+    0.13632437734303962
+   ],
+   "covers": false
+  }
+ ],
+ "C105_results.json": [
+  {
+   "path": "/H2/IT2a|A",
+   "est": "delta",
+   "value": -0.02819570463273969,
+   "ci": [
+    -0.1349753055330533,
+    0.10021188621231569
+   ],
+   "covers": true
+  },
+  {
+   "path": "/H2/IT2a|B",
+   "est": "delta",
+   "value": -0.001222678737837983,
+   "ci": [
+    -0.06663751087469565,
+    0.056227960497979484
+   ],
+   "covers": true
+  },
+  {
+   "path": "/H2/ZL3b|A",
+   "est": "delta",
+   "value": -0.0026505674847562945,
+   "ci": [
+    -0.11822793562148518,
+    0.10914315905200712
+   ],
+   "covers": true
+  },
+  {
+   "path": "/H2/ZL3b|B",
+   "est": "delta",
+   "value": -0.010939317490532455,
+   "ci": [
+    -0.07410108089832779,
+    0.05250230876720118
+   ],
+   "covers": true
+  }
+ ],
+ "C138_results_ZL3b.json": [
+  {
+   "path": "/ZL3b/real",
+   "est": "R_line",
+   "value": 0.006519734927989373,
+   "ci": [
+    0.1137488245779319,
+    0.28755779801177744
+   ],
+   "covers": false
+  },
+  {
+   "path": "/ZL3b/H4/2",
+   "est": "R_line",
+   "value": 0.05443790315305462,
+   "ci": [
+    0.18039096388181844,
+    0.47408318510942465
+   ],
+   "covers": false
+  },
+  {
+   "path": "/ZL3b/H4/3",
+   "est": "R_line",
+   "value": -0.05909348034248862,
+   "ci": [
+    0.13133464165333505,
+    0.4642381361255478
+   ],
+   "covers": false
+  },
+  {
+   "path": "/ZL3b/H5",
+   "est": "R_line",
+   "value": 0.019406980121213162,
+   "ci": [
+    0.09443222720795674,
+    0.25965413456447645
+   ],
+   "covers": false
+  }
+ ],
+ "C138_results_IT2a.json": [
+  {
+   "path": "/IT2a/real",
+   "est": "R_line",
+   "value": 0.024621175921348312,
+   "ci": [
+    0.11710754205609596,
+    0.2739561413164779
+   ],
+   "covers": false
+  },
+  {
+   "path": "/IT2a/H4/2",
+   "est": "R_line",
+   "value": 0.02327248043971316,
+   "ci": [
+    0.16269591005837414,
+    0.4297095740828972
+   ],
+   "covers": false
+  },
+  {
+   "path": "/IT2a/H4/3",
+   "est": "R_line",
+   "value": -0.03013840504829696,
+   "ci": [
+    0.10807755143216669,
+    0.4499401488436836
+   ],
+   "covers": false
+  },
+  {
+   "path": "/IT2a/H5",
+   "est": "R_line",
+   "value": 0.04611927315107504,
+   "ci": [
+    0.10530008392049958,
+    0.25167832546388863
+   ],
+   "covers": false
+  }
+ ],
+ "C138_results_RF1b.json": [
+  {
+   "path": "/RF1b/real",
+   "est": "R_line",
+   "value": 0.011974448990989855,
+   "ci": [
+    0.12096132290684218,
+    0.29895490211033354
+   ],
+   "covers": false
+  },
+  {
+   "path": "/RF1b/H4/2",
+   "est": "R_line",
+   "value": 0.02588111259976368,
+   "ci": [
+    0.175192886583858,
+    0.47956705685917933
+   ],
+   "covers": false
+  },
+  {
+   "path": "/RF1b/H4/3",
+   "est": "R_line",
+   "value": -0.028690769719397755,
+   "ci": [
+    0.14835862564035004,
+    0.46973484496510637
+   ],
+   "covers": false
+  },
+  {
+   "path": "/RF1b/H5",
+   "est": "R_line",
+   "value": 0.023995056695082374,
+   "ci": [
+    0.09068645275307617,
+    0.26363598268358257
+   ],
+   "covers": false
+  }
+ ]
+}
