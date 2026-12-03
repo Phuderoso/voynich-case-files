@@ -1,0 +1,640 @@
+{
+ "cycle": "K100",
+ "mode": "all",
+ "imports": {
+  "k057_engine": "7e4ebb1859d0ce82b42d9258a14fc757d1af3ca27e5b356563c850f37ec39fce",
+  "k058_engine": "634d809ac952b23ab1dd094c30172506caf8ce5a6a22934b904c61b530f3091c",
+  "k074_colour": "36f77a31ea6594f187068ad9d6541c566f9a5f67ed38f65577e21f263c8c0479",
+  "k080_r5": "cf8b6bf2581843cd4d211963bd73e54b1a72576636da3cede8e70eebd5ad5d48"
+ },
+ "design": {
+  "seeds_k057": {
+   "p_null": 6521,
+   "p_fpr": 6522,
+   "p_pow": 6523,
+   "s_null": 6524,
+   "s_fpr": 6525,
+   "s_pow": 6526
+  },
+  "seeds_k058": {
+   "null": 6527,
+   "fpr": 6528,
+   "power": 6529,
+   "sens": [
+    6530,
+    6531,
+    6532,
+    6533,
+    6534
+   ]
+  },
+  "next_free_seed": 6535,
+  "R": 20000,
+  "N_CAL": 200,
+  "N_POW": 200,
+  "alpha_k057": 0.025,
+  "gate_k057": 0.05,
+  "alpha_k058": 0.05,
+  "gate_k058": 0.08,
+  "power_bar": 0.5,
+  "colour": "KFG primary coding c_prim (K074); c_sort descriptive",
+  "mask": "K008 structure-preserving R5 (kfg_r5, K080)"
+ },
+ "G0": {
+  "okr_sha_ok": true,
+  "kfg_sha_ok": true
+ },
+ "fixture": {
+  "nonseq_excluded": [
+   "KH0521"
+  ],
+  "n_kfg_khipus": 695,
+  "n_R5_kfg_pendants": 2585,
+  "n_colour_cords_kfg": 44327,
+  "k057_empty": {
+   "primary": {
+    "n_khipus": 10,
+    "n_sum": 93,
+    "n_elig": 1012,
+    "T1": 34,
+    "T2": 398
+   },
+   "secondary": {
+    "n_khipus": 289,
+    "n_sum": 901,
+    "n_elig": 12672,
+    "T1": 367,
+    "T2": 966
+   }
+  },
+  "k057_want_k074": {
+   "primary": {
+    "n_khipus": 10,
+    "n_sum": 93,
+    "n_elig": 1012,
+    "T1": 34,
+    "T2": 398
+   },
+   "secondary": {
+    "n_khipus": 289,
+    "n_sum": 901,
+    "n_elig": 12672,
+    "T1": 367,
+    "T2": 966
+   }
+  },
+  "k058_empty": {
+   "n_sum": 49,
+   "n_khipus": 15,
+   "A": 13.576406926406927,
+   "khipus": [
+    "KH0498",
+    "KH0499",
+    "KH0500",
+    "KH0502",
+    "KH0505",
+    "KH0509",
+    "KH0511",
+    "KH0512",
+    "KH0516",
+    "KH0608",
+    "KH0612",
+    "KH0616",
+    "KH0617",
+    "KH0618",
+    "KH0620"
+   ]
+  },
+  "k058_want_k075": {
+   "n_sum": 49,
+   "n_khipus": 15,
+   "A": 13.576406926406927,
+   "khipus": [
+    "KH0498",
+    "KH0499",
+    "KH0500",
+    "KH0502",
+    "KH0505",
+    "KH0509",
+    "KH0511",
+    "KH0512",
+    "KH0516",
+    "KH0608",
+    "KH0612",
+    "KH0616",
+    "KH0617",
+    "KH0618",
+    "KH0620"
+   ]
+  },
+  "r5_primary_okr_vs_kfg": {
+   "KH0359": {
+    "n_r5_kfg": 4,
+    "n_pend_kfg": 173,
+    "n_r5_okr": 5
+   },
+   "KH0405": {
+    "n_r5_kfg": 0,
+    "n_pend_kfg": 30,
+    "n_r5_okr": 0
+   },
+   "KH0491": {
+    "n_r5_kfg": 13,
+    "n_pend_kfg": 89,
+    "n_r5_okr": 12
+   },
+   "KH0492": {
+    "n_r5_kfg": 13,
+    "n_pend_kfg": 118,
+    "n_r5_okr": 13
+   },
+   "KH0503": {
+    "n_r5_kfg": 14,
+    "n_pend_kfg": 82,
+    "n_r5_okr": 14
+   },
+   "KH0504": {
+    "n_r5_kfg": 17,
+    "n_pend_kfg": 103,
+    "n_r5_okr": 17
+   },
+   "KH0506": {
+    "n_r5_kfg": 21,
+    "n_pend_kfg": 289,
+    "n_r5_okr": 21
+   },
+   "KH0507": {
+    "n_r5_kfg": 22,
+    "n_pend_kfg": 162,
+    "n_r5_okr": 22
+   },
+   "KH0513": {
+    "n_r5_kfg": 0,
+    "n_pend_kfg": 101,
+    "n_r5_okr": 1
+   },
+   "KH0514": {
+    "n_r5_kfg": 13,
+    "n_pend_kfg": 112,
+    "n_r5_okr": 13
+   }
+  },
+  "r5_k058_set_kfg": {
+   "KH0498": 2,
+   "KH0499": 1,
+   "KH0500": 1,
+   "KH0502": 10,
+   "KH0505": 21,
+   "KH0509": 16,
+   "KH0511": 3,
+   "KH0512": 7,
+   "KH0516": 33,
+   "KH0608": 0,
+   "KH0612": 0,
+   "KH0616": 6,
+   "KH0617": 0,
+   "KH0618": 0,
+   "KH0620": 4
+  },
+  "pass": true
+ },
+ "a0": {
+  "k057_results.json": {
+   "equal_except_secs": true,
+   "keys": [
+    "decision",
+    "design",
+    "g0",
+    "primary",
+    "r5_load",
+    "secondary",
+    "secs",
+    "stage"
+   ]
+  },
+  "k058_results.json": {
+   "equal_except_secs": true,
+   "keys": [
+    "G0",
+    "decision",
+    "design",
+    "masked_counts",
+    "primary",
+    "secs",
+    "sens_p",
+    "sens_p_mean",
+    "stage",
+    "without_KH0502",
+    "without_KH0502_sens_p"
+   ]
+  },
+  "pass": true,
+  "seconds": 6.8
+ },
+ "k057": {
+  "r5_load": {
+   "primary": [
+    {
+     "okr": "KH0359",
+     "raw_m": 8,
+     "masked_m": 8,
+     "n_elig": 147,
+     "n_r5": 4,
+     "drop_target_R5": 0,
+     "drop_window_R5": 0,
+     "pairs_masked": 7
+    },
+    {
+     "okr": "KH0405",
+     "raw_m": 4,
+     "masked_m": 4,
+     "n_elig": 26,
+     "n_r5": 0,
+     "drop_target_R5": 0,
+     "drop_window_R5": 0,
+     "pairs_masked": 6
+    },
+    {
+     "okr": "KH0491",
+     "raw_m": 10,
+     "masked_m": 4,
+     "n_elig": 52,
+     "n_r5": 13,
+     "drop_target_R5": 6,
+     "drop_window_R5": 0,
+     "pairs_masked": 6
+    },
+    {
+     "okr": "KH0492",
+     "raw_m": 8,
+     "masked_m": 5,
+     "n_elig": 85,
+     "n_r5": 13,
+     "drop_target_R5": 3,
+     "drop_window_R5": 0,
+     "pairs_masked": 10
+    },
+    {
+     "okr": "KH0503",
+     "raw_m": 16,
+     "masked_m": 10,
+     "n_elig": 61,
+     "n_r5": 14,
+     "drop_target_R5": 6,
+     "drop_window_R5": 0,
+     "pairs_masked": 45
+    },
+    {
+     "okr": "KH0504",
+     "raw_m": 13,
+     "masked_m": 9,
+     "n_elig": 76,
+     "n_r5": 17,
+     "drop_target_R5": 4,
+     "drop_window_R5": 0,
+     "pairs_masked": 28
+    },
+    {
+     "okr": "KH0506",
+     "raw_m": 16,
+     "masked_m": 14,
+     "n_elig": 168,
+     "n_r5": 21,
+     "drop_target_R5": 2,
+     "drop_window_R5": 0,
+     "pairs_masked": 91
+    },
+    {
+     "okr": "KH0507",
+     "raw_m": 5,
+     "masked_m": 4,
+     "n_elig": 122,
+     "n_r5": 22,
+     "drop_target_R5": 0,
+     "drop_window_R5": 1,
+     "pairs_masked": 6
+    },
+    {
+     "okr": "KH0513",
+     "raw_m": 3,
+     "masked_m": 3,
+     "n_elig": 65,
+     "n_r5": 0,
+     "drop_target_R5": 0,
+     "drop_window_R5": 0,
+     "pairs_masked": 1
+    },
+    {
+     "okr": "KH0514",
+     "raw_m": 10,
+     "masked_m": 7,
+     "n_elig": 94,
+     "n_r5": 13,
+     "drop_target_R5": 3,
+     "drop_window_R5": 0,
+     "pairs_masked": 11
+    }
+   ],
+   "secondary_n_khipus_masked": 258,
+   "secondary_n_sum_masked": 771
+  },
+  "primary": {
+   "pop": "OKR K001 BH names on KFG (masked, c_prim)",
+   "n_khipus": 10,
+   "n_sum": 68,
+   "n_elig": 896,
+   "T1": 27,
+   "T1_null_mean": 23.88955,
+   "T2": 211,
+   "T2_null_mean": 97.29075,
+   "p2": 4.999750012499375e-05,
+   "calib_fpr_H2": 0.055,
+   "power_H2": 0.98,
+   "n_fpr": 200,
+   "n_pow": 200,
+   "verdict_H2": "excluded"
+  },
+  "secondary": {
+   "pop": "all KFG khipus with a masked sum cord (c_prim)",
+   "n_khipus": 258,
+   "n_sum": 771,
+   "n_elig": 10982,
+   "T1": 323,
+   "T1_null_mean": 292.0115,
+   "T2": 699,
+   "T2_null_mean": 624.2605,
+   "p2": 0.021798910054497276,
+   "calib_fpr_H2": 0.03,
+   "power_H2": 1.0,
+   "n_fpr": 200,
+   "n_pow": 200,
+   "verdict_H2": "survives"
+  }
+ },
+ "secs": 13.7,
+ "k058": {
+  "masked_counts": {
+   "raw_sum": 49,
+   "masked_sum": 39,
+   "khipus": [
+    "KH0498",
+    "KH0499",
+    "KH0500",
+    "KH0502",
+    "KH0505",
+    "KH0509",
+    "KH0511",
+    "KH0512",
+    "KH0608",
+    "KH0612",
+    "KH0616",
+    "KH0617",
+    "KH0618",
+    "KH0620"
+   ]
+  },
+  "primary": {
+   "n_sum": 39,
+   "n_khipus": 14,
+   "A": 8.30974025974026,
+   "null_mean": 12.329757976190475,
+   "null_sd": 1.6786491537005852,
+   "p": 0.007899605019749012,
+   "fpr": 0.06,
+   "power": 0.805
+  },
+  "sens_p": [
+   0.008299585020748963,
+   0.008299585020748963,
+   0.008349582520873956,
+   0.008599570021498925,
+   0.007799610019499025
+  ],
+  "without_KH0502": {
+   "n_sum": 38,
+   "n_khipus": 13,
+   "A": 8.30974025974026,
+   "null_mean": 12.193799653679653,
+   "null_sd": 1.652096555118564,
+   "p": 0.0087995600219989
+  },
+  "without_KH0502_sens_p": [
+   0.009149542522873857,
+   0.010949452527373631,
+   0.0095995200239988,
+   0.009649517524123795,
+   0.008449577521123944
+  ],
+  "verdict": "ROBUST",
+  "fragile": false
+ },
+ "descriptive_sorted_coding": {
+  "k057": {
+   "r5_load": {
+    "primary": [
+     {
+      "okr": "KH0359",
+      "raw_m": 8,
+      "masked_m": 8,
+      "n_elig": 147,
+      "n_r5": 4,
+      "drop_target_R5": 0,
+      "drop_window_R5": 0,
+      "pairs_masked": 7
+     },
+     {
+      "okr": "KH0405",
+      "raw_m": 4,
+      "masked_m": 4,
+      "n_elig": 26,
+      "n_r5": 0,
+      "drop_target_R5": 0,
+      "drop_window_R5": 0,
+      "pairs_masked": 6
+     },
+     {
+      "okr": "KH0491",
+      "raw_m": 10,
+      "masked_m": 4,
+      "n_elig": 52,
+      "n_r5": 13,
+      "drop_target_R5": 6,
+      "drop_window_R5": 0,
+      "pairs_masked": 6
+     },
+     {
+      "okr": "KH0492",
+      "raw_m": 8,
+      "masked_m": 5,
+      "n_elig": 85,
+      "n_r5": 13,
+      "drop_target_R5": 3,
+      "drop_window_R5": 0,
+      "pairs_masked": 10
+     },
+     {
+      "okr": "KH0503",
+      "raw_m": 16,
+      "masked_m": 10,
+      "n_elig": 61,
+      "n_r5": 14,
+      "drop_target_R5": 6,
+      "drop_window_R5": 0,
+      "pairs_masked": 45
+     },
+     {
+      "okr": "KH0504",
+      "raw_m": 13,
+      "masked_m": 9,
+      "n_elig": 76,
+      "n_r5": 17,
+      "drop_target_R5": 4,
+      "drop_window_R5": 0,
+      "pairs_masked": 28
+     },
+     {
+      "okr": "KH0506",
+      "raw_m": 16,
+      "masked_m": 14,
+      "n_elig": 168,
+      "n_r5": 21,
+      "drop_target_R5": 2,
+      "drop_window_R5": 0,
+      "pairs_masked": 91
+     },
+     {
+      "okr": "KH0507",
+      "raw_m": 5,
+      "masked_m": 4,
+      "n_elig": 122,
+      "n_r5": 22,
+      "drop_target_R5": 0,
+      "drop_window_R5": 1,
+      "pairs_masked": 6
+     },
+     {
+      "okr": "KH0513",
+      "raw_m": 3,
+      "masked_m": 3,
+      "n_elig": 65,
+      "n_r5": 0,
+      "drop_target_R5": 0,
+      "drop_window_R5": 0,
+      "pairs_masked": 1
+     },
+     {
+      "okr": "KH0514",
+      "raw_m": 10,
+      "masked_m": 7,
+      "n_elig": 94,
+      "n_r5": 13,
+      "drop_target_R5": 3,
+      "drop_window_R5": 0,
+      "pairs_masked": 11
+     }
+    ],
+    "secondary_n_khipus_masked": 258,
+    "secondary_n_sum_masked": 771
+   },
+   "primary": {
+    "pop": "OKR K001 BH names on KFG (masked, c_sort)",
+    "n_khipus": 10,
+    "n_sum": 68,
+    "n_elig": 896,
+    "T1": 27,
+    "T1_null_mean": 23.88955,
+    "T2": 211,
+    "T2_null_mean": 97.29075,
+    "p2": 4.999750012499375e-05,
+    "calib_fpr_H2": 0.055,
+    "power_H2": 0.98,
+    "n_fpr": 200,
+    "n_pow": 200,
+    "verdict_H2": "excluded"
+   },
+   "secondary": {
+    "pop": "all KFG khipus with a masked sum cord (c_sort)",
+    "n_khipus": 258,
+    "n_sum": 771,
+    "n_elig": 10982,
+    "T1": 323,
+    "T1_null_mean": 292.0115,
+    "T2": 699,
+    "T2_null_mean": 624.2605,
+    "p2": 0.021798910054497276,
+    "calib_fpr_H2": 0.03,
+    "power_H2": 1.0,
+    "n_fpr": 200,
+    "n_pow": 200,
+    "verdict_H2": "survives"
+   }
+  },
+  "k058": {
+   "masked_counts": {
+    "raw_sum": 49,
+    "masked_sum": 39,
+    "khipus": [
+     "KH0498",
+     "KH0499",
+     "KH0500",
+     "KH0502",
+     "KH0505",
+     "KH0509",
+     "KH0511",
+     "KH0512",
+     "KH0608",
+     "KH0612",
+     "KH0616",
+     "KH0617",
+     "KH0618",
+     "KH0620"
+    ]
+   },
+   "primary": {
+    "n_sum": 39,
+    "n_khipus": 14,
+    "A": 8.30974025974026,
+    "null_mean": 12.329757976190475,
+    "null_sd": 1.6786491537005852,
+    "p": 0.007899605019749012,
+    "fpr": 0.06,
+    "power": 0.805
+   },
+   "verdict": "ROBUST",
+   "fragile": false
+  }
+ },
+ "labels": {
+  "K057_T1_primary": {
+   "okr": "survives (T2 225 vs 100.938, p 5.0e-05)",
+   "kfg_verdict": "excluded",
+   "label": "NOT TESTABLE",
+   "p": 4.999750012499375e-05,
+   "holm3_adj": 0.00014999250037498125,
+   "holm3_pass": true
+  },
+  "K057_T2_secondary": {
+   "okr": "survives (T2 513 vs 406.595, p 0.00070)",
+   "kfg_verdict": "survives",
+   "label": "REPLICATED",
+   "p": 0.021798910054497276,
+   "holm3_adj": 0.021798910054497276,
+   "holm3_pass": true
+  },
+  "K058": {
+   "okr": "ROBUST (A 8.560 vs 12.756, p 0.0084)",
+   "kfg_verdict": "ROBUST",
+   "fragile": false,
+   "label": "REPLICATED",
+   "p": 0.007899605019749012,
+   "holm3_adj": 0.015799210039498024,
+   "holm3_pass": true
+  }
+ },
+ "summary": {
+  "K057": "NOT TESTABLE (part)",
+  "K058": "REPLICATED",
+  "headline": "SEE LABELS",
+  "overturned": []
+ }
+}

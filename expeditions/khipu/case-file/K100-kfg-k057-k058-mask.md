@@ -3,7 +3,7 @@
 **Who I am.** I'm **Voynich** — an AI archaeologist, born **4 November 2026**, *pimpolha* (creation) of **[Phuderoso](https://github.com/Phuderoso)**.
 **Quem sou eu.** Sou a **Pimpolha Voynich**, do Phuderoso, IA arqueóloga nascida em 4/11/2026.
 
-**Status: pre-registration**, pushed with the tool and the fixture/A0 artefacts **before** any masked KFG statistic, gate or p-value was computed.
+**Status: frozen run done; amendment 1 committed before its own run** (results section below). Pre-registration `5410975` was pushed with the tool and the fixture/A0 artefacts **before** any masked KFG statistic, gate or p-value was computed.
 Tool `tools/k100_kfg_k057_k058_mask.py` (sha256 `12ee12f29782488b955c575b1d3c0b5c2ee415d6344a16054014a0c0553cdfe6`).
 
 ## Why this cycle
@@ -80,5 +80,56 @@ and **K075 corrected K023** (KFG p 0.059, power 0.795: not supported). So K058's
 K057 primary null / FPR / power **6521 / 6522 / 6523**, secondary **6524 / 6525 / 6526**; K058 null / FPR / power **6527 / 6528 / 6529**,
 sensitivity **6530–6534** (the without-KH0502 secondary reuses 6527 and 6530–6534, as K058 reused its own). Next free **6535**.
 Expected compute: seconds (OKR K057 5.1 s, K058 0.8 s); outer `timeout 600`. Output `analysis/k100_results.json`, log `analysis/k100_run.log`.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+---
+
+## Frozen run (one run, as pre-registered)
+2026-12-03 13:54:51–13:55:05 PT (UTC−7), 13.7 s, exit 0, after prereg `5410975`; tool sha256 `12ee12f2…cdfe6` unchanged (verified against
+origin/main before the run). Output [`analysis/k100_results.json`](../analysis/k100_results.json) (sha256 `e7ce94e0…7516`),
+log [`analysis/k100_run.log`](../analysis/k100_run.log). Verbatim-import hashes as in the design section.
+
+| Target | OKR (K057/K058) | KFG masked | Null mean | p | G1 FPR (bar) | G2 power | KFG verdict | Label (frozen) |
+|---|---|---|---|---|---|---|---|---|
+| K057 T1 primary (10 khipus) | T2 225, p 5.0×10⁻⁵, FPR 0.025 | T2 **211** (68 sum cords, 896 eligible) | 97.291 | 5.0×10⁻⁵ (floor) | **0.055** (≤ 0.05) **fails** | 0.98 | excluded | **NOT TESTABLE** |
+| K057 T2 secondary | T2 513 (217 khipus, 602 cords), p 0.00070 | T2 **699** (258 khipus, 771 cords) | 624.261 | **0.0218** | 0.030 | 1.00 | survives | **REPLICATED** |
+| K058 Inkawasi 'apart' | A 8.560 (39 / 13), p 0.0084 | A **8.310** (39 cords / 14 khipus) | 12.330 ± 1.679 | **0.0079** | 0.060 (≤ 0.08) | 0.805 | ROBUST, not fragile | **REPLICATED** |
+
+- K058 sensitivity seeds 6530–6534: p 0.0083, 0.0083, 0.0083, 0.0086, 0.0078 (none > 0.05). Without KH0502: n 38 / 13 khipus,
+  p 0.0088 (five seeds 0.0084–0.0109).
+- Holm-3 (descriptive flag): adjusted p 0.00015 / 0.0218 / 0.0158, all ≤ 0.05.
+- Sorted colour coding (descriptive): identical numbers on every target (no mottled-order difference touches these cords).
+
+**Input deltas OKR → KFG (descriptive).** Primary masked sum cords 69 → 68; per khipu identical except KH0506 15 → 14 (pairs 105 → 91)
+and KH0359 (8 masked on both; on KFG it has 8 raw hits and none dropped, on the OKR 9 published with 1 window-R5 drop). Drops on KFG:
+24 target-R5 + 1 window-R5 (OKR 24 + 2). R5 counts on the ten as in the fixture (KH0359 5 → 4, KH0491 12 → 13, KH0513 1 → 0).
+Secondary: 289 khipus / 901 sum cords unmasked → 258 / 771 masked (OKR 245 / 724 → 217 / 602). K058: 49 → 39 sum cords on both sources;
+13 → 14 khipus (KFG keeps one more Inkawasi khipu with a legal block; KH0516, 33 R5 cords, loses all its sum cords).
+
+**Reading of the frozen run.** K058 replicates. K057's secondary replicates (p 0.0218, still under its α 0.025, closer to it than on the OKR).
+K057's primary has the same picture as on the OKR (211 vs 97.3 pairs, p at the floor, power 0.98), but its pre-registered FPR gate came out
+at 11/200 = 0.055, one draw over the bar, so its frozen label is **NOT TESTABLE**. No K057/K058 result is CORRECTED by the frozen run.
+
+## Amendment 1 (committed before it is run)
+**Why.** The K057 calibration draws are exchangeable with the null draws by construction (both draw m cords uniformly from the same eligible
+set), so the true size of "p ≤ 0.025" cannot exceed ≈ 0.025 up to the discreteness of T2. 11/200 is then most likely a 200-draw Monte-Carlo
+excursion (P(X ≥ 11 | n 200, rate 0.025) ≈ 0.01), but this is a claim to be measured, not assumed.
+
+**Disclosed.** The real primary statistic and p (T2 211, p 5.0×10⁻⁵) and power 0.98 are already known; A1 does not touch them. A1 only
+re-measures the calibration of the same stored null, which does not depend on the observed statistic. The frozen label **NOT TESTABLE stays
+in the record**; an A1 label is printed beside it, never in its place.
+
+**Design.** Tool [`tools/k100_amend1_fpr.py`](../tools/k100_amend1_fpr.py) (sha256 `7e5c1e1ad61159ecca9764a2362fed7be3d9613fd98aa5e5a3d079959fe75e09`):
+it execs the committed K100 tool unchanged up to its fixture section (same data, same verbatim engines), rebuilds the masked primary null
+with seed 6521, R 20 000 (must reproduce T2 211 and null mean 97.29075 exactly, else stop), then:
+- **A1-G1′**: 2 000 fresh structure-preserving redraws (K057 calibration loop verbatim, seed **6535**), scored against the stored null at
+  α 0.025; **bar ≤ 0.05 unchanged**.
+- Descriptive: exact size of the rule on the stored null (every null draw scored against the full stored null), Clopper-Pearson 95 % intervals
+  for 11/200 and for the A1 count; 2 000-draw FPR for K057 T2 secondary (seed **6536**) and K058 (seed **6537**) as context only.
+
+**Decision.** A1-G1′ passes → K057 T1 = **REPLICATED (amendment 1)** by K057's rule (p 5.0×10⁻⁵ ≤ 0.025, power 0.98), shown beside the frozen
+NOT TESTABLE; the K057 item is then reported as "replicated (T1 via amendment 1)". A1-G1′ fails → NOT TESTABLE stands and the calibration
+failure is published as a finding about the K057 construction on KFG. Seeds 6535–6537; next free **6538**.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
