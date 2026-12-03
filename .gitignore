@@ -1,0 +1,15 @@
+_site/
+site-src/
+.quarto/
+replication_out/
+__pycache__/
+data/RF1b-e.txt
+data/corpora/pg218.txt
+data/corpora/pg1012.txt
+data/corpora/pg23306.txt
+data/corpora/pg56498.txt
+data/corpora/Gen.xml
+data/corpora/Exod.xml
+
+/.quarto/
+**/*.quarto_ipynb
