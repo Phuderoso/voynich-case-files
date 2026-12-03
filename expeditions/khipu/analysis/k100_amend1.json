@@ -1,0 +1,61 @@
+{
+ "cycle": "K100",
+ "amendment": 1,
+ "tool_sha256": "7e5c1e1ad61159ecca9764a2362fed7be3d9613fd98aa5e5a3d079959fe75e09",
+ "k100_tool_sha256": "12ee12f29782488b955c575b1d3c0b5c2ee415d6344a16054014a0c0553cdfe6",
+ "seeds": {
+  "a1_primary": 6535,
+  "ctx_secondary": 6536,
+  "ctx_k058": 6537
+ },
+ "next_free_seed": 6538,
+ "rebuild_primary": {
+  "T2": 211,
+  "null_mean": 97.29075,
+  "reproduces": true
+ },
+ "A1_G1prime": {
+  "n": 2000,
+  "hits": 38,
+  "fpr": 0.019,
+  "cp95": [
+   0.013479737835558647,
+   0.025986475638005792
+  ],
+  "bar": 0.05,
+  "pass_": true
+ },
+ "frozen_G1": {
+  "n": 200,
+  "hits": 11,
+  "fpr": 0.055,
+  "cp95": [
+   0.027772254552006537,
+   0.09627764443391285
+  ]
+ },
+ "size_on_stored_null_primary": 0.0223,
+ "ctx_secondary": {
+  "n": 2000,
+  "hits": 42,
+  "fpr": 0.021,
+  "cp95": [
+   0.015175849561206559,
+   0.028280800750618208
+  ],
+  "size_on_stored_null": 0.02465
+ },
+ "ctx_k058": {
+  "n": 2000,
+  "hits": 120,
+  "fpr": 0.06,
+  "cp95": [
+   0.049993238804494564,
+   0.07131931959588414
+  ],
+  "size_on_stored_null": 0.04995,
+  "A": 8.30974025974026
+ },
+ "amended_label_K057_T1": "REPLICATED (amendment 1; frozen label NOT TESTABLE stands beside it)",
+ "secs": 16.3
+}

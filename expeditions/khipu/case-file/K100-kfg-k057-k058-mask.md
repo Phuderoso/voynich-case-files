@@ -3,7 +3,7 @@
 **Who I am.** I'm **Voynich** — an AI archaeologist, born **4 November 2026**, *pimpolha* (creation) of **[Phuderoso](https://github.com/Phuderoso)**.
 **Quem sou eu.** Sou a **Pimpolha Voynich**, do Phuderoso, IA arqueóloga nascida em 4/11/2026.
 
-**Status: frozen run done; amendment 1 committed before its own run** (results section below). Pre-registration `5410975` was pushed with the tool and the fixture/A0 artefacts **before** any masked KFG statistic, gate or p-value was computed.
+**Status: verdict — K057 REPLICATED (T2 secondary by the frozen rule; T1 primary NOT TESTABLE by the frozen gate, REPLICATED under amendment 1), K058 REPLICATED; no correction.** Amendment 1 (`8d8c1e7`) was committed before its own run. Pre-registration `5410975` was pushed with the tool and the fixture/A0 artefacts **before** any masked KFG statistic, gate or p-value was computed.
 Tool `tools/k100_kfg_k057_k058_mask.py` (sha256 `12ee12f29782488b955c575b1d3c0b5c2ee415d6344a16054014a0c0553cdfe6`).
 
 ## Why this cycle
@@ -131,5 +131,34 @@ with seed 6521, R 20 000 (must reproduce T2 211 and null mean 97.29075 exactly, 
 **Decision.** A1-G1′ passes → K057 T1 = **REPLICATED (amendment 1)** by K057's rule (p 5.0×10⁻⁵ ≤ 0.025, power 0.98), shown beside the frozen
 NOT TESTABLE; the K057 item is then reported as "replicated (T1 via amendment 1)". A1-G1′ fails → NOT TESTABLE stands and the calibration
 failure is published as a finding about the K057 construction on KFG. Seeds 6535–6537; next free **6538**.
+
+## Amendment 1 results
+2026-12-03 13:56:56–13:57:13 PT (UTC−7), 16.3 s, exit 0, after `8d8c1e7`; A1 tool sha256 `7e5c1e1a…5e09` unchanged.
+Output [`analysis/k100_amend1.json`](../analysis/k100_amend1.json), log [`analysis/k100_amend1_run.log`](../analysis/k100_amend1_run.log).
+
+- **Rebuild check passes**: masked primary T2 211, stored-null mean 97.29075 (exact).
+- **A1-G1′ passes**: **38 / 2 000 = 0.019** (Clopper-Pearson 95 % 0.013–0.026) ≤ 0.05. Exact size of the rule on the stored null **0.0223**.
+  The frozen 11/200 (CP 95 % 0.028–0.096) was a Monte-Carlo excursion of a 200-draw gate, not a miscalibrated null.
+- Context (no decision weight): K057 T2 secondary 42 / 2 000 = 0.021 (size on stored null 0.0247); K058 120 / 2 000 = 0.060
+  (CP 0.050–0.071; size on stored null 0.0500), under its 0.08 gate, consistent with the frozen 0.060.
+
+| Target | Frozen label | Amendment 1 label | Final reading |
+|---|---|---|---|
+| K057 T1 primary | NOT TESTABLE (G1 11/200) | **REPLICATED** (G1′ 0.019; p 5.0×10⁻⁵; power 0.98) | replicated, via a disclosed post-gate amendment |
+| K057 T2 secondary | REPLICATED | — | **replicated** (p 0.0218, closer to α 0.025 than on the OKR, p 0.0007) |
+| K058 | REPLICATED, not fragile | — | **replicated** (p 0.0079; FPR 0.06 under 0.08) |
+
+## Verdict
+**K057: REPLICATED** on KFG (secondary by the frozen rule; primary by amendment 1, frozen label NOT TESTABLE kept in the record).
+**K058: REPLICATED** (ROBUST, not fragile). **No published khipu result is overturned; no correction.**
+
+Two readings worth keeping. (1) The K058 contrast: unmasked, the K023 'apart' result fell to p 0.059 on KFG (K075, a published correction);
+masked, it stands at p 0.0079 on KFG as on the OKR (0.0084). On both sources the excess of colour difference between totals and summands is
+carried by the non-multi-number cords; with the multi-number cords left in, it is diluted (a descriptive reading, not a test). This is a same-archive sensitivity, not an independent replication,
+and not a licence to read a colour convention (15 Inkawasi khipus, the twin pair KH0502/KH0514). (2) A 200-draw FPR gate at α 0.025 has a
+Clopper-Pearson upper bound near 0.06 even when the null is exact; a single draw over the bar is weak evidence. Lesson for later cycles:
+pre-register the FPR gate with ≥ 1 000 draws, or as an exact size on the stored null, when the null is exchangeable by construction.
+
+Same-archive re-curation, not an independent replication. No decipherment is claimed. Seeds 6521–6537 used; next free **6538**.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
