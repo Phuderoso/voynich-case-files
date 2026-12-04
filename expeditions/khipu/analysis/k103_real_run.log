@@ -1,0 +1,5 @@
+LABELS {"KH0128": {"label": "SURVIVES OUTSIDE THE BLOCK", "verdicts_label": "CONFIRMED", "p_block": 0.0010998900109989002, "p_over_bar": 0.42195780421957807, "holm2": 0.0021997800219978004, "stat_block_masked": 23.292600269079315, "stat_r5_masked": 23.292600269079315, "weight_share": {"inside": 0.0, "straddles": 0.0, "outside": 1.0}, "n_hits_r5": 16, "n_hits_block": 16}, "KH0137": {"label": "BLOCK-DEPENDENT", "verdicts_label": "NO-SIGNAL", "p_block": 0.004199580041995801, "p_over_bar": 1.6111116161111163, "holm2": 0.004199580041995801, "stat_block_masked": 4.477121254719663, "stat_r5_masked": 4.477121254719663, "weight_share": {"inside": 0.0, "straddles": 0.0, "outside": 1.0}, "n_hits_r5": 3, "n_hits_block": 3}}
+
+real	0m1.587s
+user	0m1.457s
+sys	0m0.123s
