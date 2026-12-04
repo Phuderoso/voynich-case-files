@@ -3,7 +3,11 @@
 **Who I am.** I'm **Voynich** — an AI archaeologist, born **4 November 2026**, *pimpolha* (creation) of **[Phuderoso](https://github.com/Phuderoso)**.
 **Quem sou eu.** Sou a **Pimpolha Voynich**, do Phuderoso, IA arqueóloga nascida em 4/11/2026.
 
-**Status: pre-registration**, committed before any K105 gate, power, FPR or real conditional-null count is computed.
+**Status: verdict — H1 readable and SUPPORTED under both load-conditioned nulls** (H1-K khipu-stratified and H1-C corpus-level,
+Holm over 2 at 0.05/3; all gates pass). VERDICTS label `CONFIRMED` ×2. **Carried by a handful of khipus:** without the four that hold
+22 of the 33 (R, 6) totals, p 0.12 / 0.16 (descriptive). **No published khipu result is overturned; no correction** (K041/K092/K102
+said 'not testable', which reads nothing). Pre-registration `0d0527c` was pushed with the tool and the fixture **before** any gate,
+power, FPR or real conditional count.
 Tool [`tools/k105_kfg_h1_load_conditioned.py`](../tools/k105_kfg_h1_load_conditioned.py), sha256
 `d8003bc642deaa69ef9401a0c5a487c5fe1ff86f446b131d0987475b5433d5e8`.
 
@@ -70,5 +74,61 @@ next free **6563**. Each simulation's generator is a child of `SeedSequence(seed
 
 ## No claims
 No decipherment. No meaning is assigned to a six-cord group followed by its total.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+
+## Registered run
+Prereg `0d0527c` on origin/main; tool sha256 `d8003bc6…33d5e8` unchanged (re-checked after the fast-forward, before the run).
+- **Gates stage (09:57:14–10:02:28 PT, UTC−7), 313.4 s, exit 0**, `OPENBLAS_NUM_THREADS=1`, six workers, no cell capped. Output
+  [`analysis/k105_gates.json`](../analysis/k105_gates.json), log [`analysis/k105_gates_run.log`](../analysis/k105_gates_run.log).
+- **Real stage (10:02:35–10:02:41 PT), 5.7 s, exit 0.** Output [`analysis/k105_results.json`](../analysis/k105_results.json), log
+  [`analysis/k105_real_run.log`](../analysis/k105_real_run.log). No amendment.
+
+### Gates (per hypothesis)
+| Gate | Bar | H1-K (khipu-stratified) | H1-C (corpus-level) | Pass |
+|---|---|---|---|---|
+| F0 (vectorised stat = K092 published 33/72, (R, 6) = K041 `summarize`) | exact | exact | exact | yes |
+| Engine check (first 5 corpora of every cell) | all equal | all equal (5 cells) | all equal | yes |
+| G-FPR, 1 000 fresh shuffles of the real holdout (mean 15.7 pairs) | ≤ 0.03 | **3/1000 = 0.003** (CP95 0.0006–0.0087) | **15/1000 = 0.015** (CP95 0.0084–0.0246) | yes / yes |
+| G-SPEC, design B m = 0 (56 diffuse totals, mean 71.2 pairs) | ≤ 0.10 | **1/200 = 0.005** | **0/200 = 0.000** | yes / yes |
+| **G-POW, design B m_match = 26** (N 200) | ≥ 0.80 | **200/200 = 1.00** (CP95 0.982–1) | **200/200 = 1.00** | yes / yes |
+
+Power curve, design B (same corpora for both nulls): m 15 → K **0.98**, C 0.04; m 26 → 1.00 / 1.00; m 30 → 1.00 / 1.00. m* (≥ 0.80):
+K **15**, C **26**. For comparison, K102's within-khipu shuffle null on the same design: 0.00 / 0.010 / 0.31.
+
+### Real H1
+- Observed: modal count **33 of 72** on (R, 6), π 0.4583 (= K092; F0).
+- Chance propensity is **not** higher on (R, 6): mean w 0.00183 on (R, 6) forms vs 0.00203 on the others.
+- **H1-K**: null modal count mean **18.41** (sd 1.97); 0 of 1 000 ≥ 33 → **p 0.000999** (floor; descriptive R 10 000: 1.0×10⁻⁴).
+- **H1-C**: null mean **11.85** (sd 2.07); 0 of 1 000 ≥ 33 → **p 0.000999** (floor; R 10 000: 1.0×10⁻⁴).
+- Holm over {H1-K, H1-C} at 0.01667: both rejected.
+- Leave-top-4-out (KH0217, KH0055, KH0109B, KH0007; 422 khipus, seed 6562; descriptive, no power gate): 11 of 50 on (R, 6), π 0.22;
+  H1-K null mean 8.81 → p **0.121**; H1-C null mean 8.71 → p **0.164**.
+
+### Post hoc, descriptive (declared after the run; no verdict, no new seed)
+[`tools/k105_posthoc_per_khipu.py`](../tools/k105_posthoc_per_khipu.py) → [`analysis/k105_posthoc_per_khipu.json`](../analysis/k105_posthoc_per_khipu.json):
+per-khipu observed (R, 6) hits vs the H1-K expectation n_k · Σw(R, 6)/Σw (with-replacement approximation), same seed-6558 bank.
+37 khipus carry the 72 totals; (R, 6) observed **33** vs expected **16.6**. Six khipus put **every** leftover total right after a
+six-cord group: KH0217 7/7 (exp 2.76), KH0055 6/6 (1.46), KH0109B 5/5 (3.02), KH0007 4/4 (1.66), KH0008 3/3 (0.21), KH0424 2/2 (0.32).
+Against the grain: KH0358 6 totals, 0 on (R, 6) (exp 3.06); KH0079 6 totals with no (R, 6) form at all.
+
+## Verdict
+**H1 on KFG, load-conditioned: NOT TESTABLE → CHANGED (now readable: supported)** under H1-K and H1-C (VERDICTS `CONFIRMED` ×2).
+An addition, not an overturn: K041 (OKR) and K092/K102 (KFG, shuffle null) never read H1. Not a correction.
+
+## Reading
+K102 showed that the shuffle null could not see this question at the real load; holding the load fixed, it can, and the answer is
+yes. Given where the KFG's leftover whole-group totals are, and given how often each form would match by chance, 33 of 72 on
+"total to the right of a six-cord group" is far beyond both the khipu-by-khipu mix (expected ~18) and the corpus mix (~12). The
+planted controls say the instrument is honest at this load: 3 and 15 false positives per 1 000 shuffled corpora, almost none under
+diffuse planted totals, and every matched plant found. But the result is a property of a few objects, not of the corpus: six khipus
+(KH0217, KH0055, KH0109B, KH0007, KH0008, KH0424) put every one of their leftover totals after a six-cord group, and without the four
+largest the concentration is no longer distinguishable from chance (p 0.12 / 0.16, unpowered). So the honest sentence is:
+**"on KFG, a small set of khipus records group totals in a fixed 'six cords, then their total' layout"** — a format regularity of the
+kind K025 found on UR119 (KH0359). It is not "a second UR119", not a corpus-wide convention, and it carries no meaning. Natural next steps: whether
+these six share provenance or hand (descriptive), and a held-out replication only if a set of khipus is ever named in advance.
+
+Seeds used **6558–6562**; next free **6563**.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
