@@ -1,0 +1,31 @@
+{
+ "odd": {
+  "pages": 134,
+  "quires": [
+   "A",
+   "C",
+   "E",
+   "G",
+   "I",
+   "K",
+   "M",
+   "O",
+   "Q",
+   "S"
+  ]
+ },
+ "even": {
+  "pages": 93,
+  "quires": [
+   "B",
+   "D",
+   "F",
+   "H",
+   "J",
+   "L",
+   "N",
+   "T"
+  ]
+ },
+ "no_valid_quire_pages": []
+}
