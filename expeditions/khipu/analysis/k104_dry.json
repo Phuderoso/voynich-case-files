@@ -1,0 +1,181 @@
+{
+ "design": {
+  "seed": 6554,
+  "seed_okr": 6555,
+  "seed_boot": 6556,
+  "seed_rep": 6557,
+  "NNULL": 60,
+  "NHELD": 10,
+  "NPLANT": 10,
+  "NBOOT": 200,
+  "HELD_MAX": 16,
+  "POW_MIN": 0.5,
+  "R2": 10000,
+  "group_min": 3,
+  "elig_nonzero": 10,
+  "alpha2": 0.01
+ },
+ "A0_okr_rebuild": {
+  "leaders": 2763,
+  "distinct": 606,
+  "n_elig": 433,
+  "published": {
+   "KH0491/KH0503": 138.47866960153075,
+   "KH0097/KH0586": 131.86137050639894,
+   "KH0502/KH0514": 123.42935065958645,
+   "KH0192/KH0470": 94.7444015466121,
+   "KH0192/KH0469": 80.7684253882482
+  },
+  "reproduced": {
+   "KH0491/KH0503": 138.47866960153075,
+   "KH0097/KH0586": 131.86137050639894,
+   "KH0502/KH0514": 123.42935065958645,
+   "KH0192/KH0470": 94.7444015466121,
+   "KH0192/KH0469": 80.7684253882482
+  },
+  "pass": true
+ },
+ "sec": 2.9,
+ "gates": {
+  "G0_xlsx_mismatch": [],
+  "G1_partition_rate": 0.9986,
+  "G1_bad": [
+   "KH0521"
+  ],
+  "n_R5_masked": 2588
+ },
+ "named_presence": {
+  "KH0097": "ok",
+  "KH0586": "ok",
+  "KH0192": "ok",
+  "KH0470": "ok",
+  "KH0469": "ok",
+  "KH0502": "ok",
+  "KH0514": "ok",
+  "KH0491": "ok",
+  "KH0503": "ok"
+ },
+ "dry": {
+  "stage1": {
+   "steps": [
+    {
+     "T": 75.40147399902344,
+     "new": 0,
+     "ci95": [
+      73.71337127685547,
+      83.08149719238281
+     ],
+     "new_pairs": []
+    }
+   ],
+   "T_single_step": 75.40147399902344,
+   "T_final": 75.40147399902344,
+   "heldout_with_discovery": 1,
+   "heldout_n": 10,
+   "heldout_rate": 0.1,
+   "heldout_cp95": [
+    0.0025285785444617848,
+    0.4450161170281954
+   ],
+   "calibrated": true,
+   "plants10_stepdown": 3,
+   "plants10_single": 3,
+   "power10": 0.3,
+   "power10_cp95": [
+    0.06673951117773447,
+    0.6524528500599973
+   ],
+   "plants5_stepdown": 0,
+   "plants5_single": 0,
+   "power5": 0.0,
+   "plants15_stepdown": 9,
+   "power15": 0.9,
+   "plants": 10,
+   "n_disc": 0,
+   "top12": [
+    {
+     "pair": "KH0323/KH0436",
+     "W": 73.713,
+     "rejected": false
+    },
+    {
+     "pair": "KH0097/KH0586",
+     "W": 72.923,
+     "rejected": false
+    },
+    {
+     "pair": "KH0034/KH0436",
+     "W": 69.915,
+     "rejected": false
+    },
+    {
+     "pair": "KH0502/KH0514",
+     "W": 62.97,
+     "rejected": false
+    },
+    {
+     "pair": "KH0034/KH0323",
+     "W": 62.373,
+     "rejected": false
+    },
+    {
+     "pair": "KH0123/KH0446",
+     "W": 57.239,
+     "rejected": false
+    },
+    {
+     "pair": "KH0034/KH0670",
+     "W": 56.648,
+     "rejected": false
+    },
+    {
+     "pair": "KH0269/KH0692",
+     "W": 56.567,
+     "rejected": false
+    },
+    {
+     "pair": "KH0491/KH0503",
+     "W": 52.574,
+     "rejected": false
+    },
+    {
+     "pair": "KH0034/KH0068",
+     "W": 51.968,
+     "rejected": false
+    },
+    {
+     "pair": "KH0068/KH0323",
+     "W": 51.032,
+     "rejected": false
+    },
+    {
+     "pair": "KH0068/KH0436",
+     "W": 51.032,
+     "rejected": false
+    }
+   ],
+   "nullmax_all_mean": 74.33314514160156,
+   "F0": {
+    "real_same": true,
+    "held0_same": true,
+    "held1_same": true,
+    "held2_same": true,
+    "held3_same": true,
+    "held4_same": true,
+    "pass": true
+   }
+  },
+  "rep_steps": [
+   {
+    "T": 75.93275451660156,
+    "new": 0,
+    "ci95": [
+     73.71337127685547,
+     82.69993591308594
+    ],
+    "new_idx": []
+   }
+  ],
+  "note": "NULL base corpus, not the real data; tests the code path only"
+ }
+}
