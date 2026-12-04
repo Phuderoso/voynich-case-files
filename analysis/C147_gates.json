@@ -1,0 +1,250 @@
+{
+ "ZL3b|allmT": {
+  "counts": {
+   "n_P": 559,
+   "n_F": 235,
+   "n_ke": 2102,
+   "n_te": 795,
+   "pages": 162,
+   "blocks": 244,
+   "mixed_blocks": 106,
+   "tokens_in_mixed": 531,
+   "informative_frac": 0.6688
+  },
+  "fpr_page": {
+   "n": 1000,
+   "rej05_Dtail": 52,
+   "cp95_Dtail": [
+    0.0391,
+    0.0676
+   ],
+   "rej05_anti_tail": 52,
+   "cp95_anti": [
+    0.0391,
+    0.0676
+   ],
+   "rej0125_Dtail": 18
+  },
+  "calibration": {
+   "phi_c145": 0.8626708984375,
+   "gain_c145": 0.035584105091548565,
+   "reached_c145": true,
+   "phi_odd": 0.2701416015625,
+   "gain_odd": 0.012443458993225279,
+   "reached_odd": true,
+   "reach_tol": 0.95
+  },
+  "c145": {
+   "phi": 0.8626708984375,
+   "n": 200,
+   "rej05": 199,
+   "rej0125": 198,
+   "anti_rej05": 0
+  },
+  "odd": {
+   "phi": 0.2701416015625,
+   "n": 200,
+   "rej05": 95,
+   "rej0125": 41,
+   "anti_rej05": 0
+  },
+  "forward": {
+   "phi": 0.8626708984375,
+   "n": 200,
+   "rej05": 0,
+   "rej0125": 0,
+   "anti_rej05": 200
+  },
+  "gates": {
+   "G_FPR_PAGE": true,
+   "G_POW": true,
+   "G_DIR": true
+  }
+ },
+ "ZL3b|evenmT": {
+  "counts": {
+   "n_P": 237,
+   "n_F": 94,
+   "n_ke": 507,
+   "n_te": 255,
+   "pages": 52,
+   "blocks": 74,
+   "mixed_blocks": 39,
+   "tokens_in_mixed": 261,
+   "informative_frac": 0.7885
+  },
+  "fpr_page": {
+   "n": 1000,
+   "rej05_Dtail": 51,
+   "cp95_Dtail": [
+    0.0382,
+    0.0665
+   ],
+   "rej05_anti_tail": 57,
+   "cp95_anti": [
+    0.0435,
+    0.0732
+   ],
+   "rej0125_Dtail": 9
+  },
+  "calibration": {
+   "phi_c145": 1.0,
+   "gain_c145": 0.009396970905554638,
+   "reached_c145": false,
+   "phi_odd": 1.0,
+   "gain_odd": 0.009396970905554638,
+   "reached_odd": false,
+   "reach_tol": 0.95
+  },
+  "c145": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 94,
+   "rej0125": 52,
+   "anti_rej05": 0
+  },
+  "odd": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 96,
+   "rej0125": 57,
+   "anti_rej05": 0
+  },
+  "forward": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 0,
+   "rej0125": 0,
+   "anti_rej05": 98
+  },
+  "gates": {
+   "G_FPR_PAGE": true,
+   "G_POW": false,
+   "G_DIR": true
+  }
+ },
+ "IT2a|allmT": {
+  "counts": {
+   "n_P": 552,
+   "n_F": 242,
+   "n_ke": 2079,
+   "n_te": 786,
+   "pages": 162,
+   "blocks": 243,
+   "mixed_blocks": 105,
+   "tokens_in_mixed": 549,
+   "informative_frac": 0.6914
+  },
+  "fpr_page": {
+   "n": 1000,
+   "rej05_Dtail": 48,
+   "cp95_Dtail": [
+    0.0356,
+    0.0631
+   ],
+   "rej05_anti_tail": 52,
+   "cp95_anti": [
+    0.0391,
+    0.0676
+   ],
+   "rej0125_Dtail": 6
+  },
+  "calibration": {
+   "phi_c145": 0.8763427734375,
+   "gain_c145": 0.035616171803297826,
+   "reached_c145": true,
+   "phi_odd": 0.2608642578125,
+   "gain_odd": 0.012412971653005585,
+   "reached_odd": true,
+   "reach_tol": 0.95
+  },
+  "c145": {
+   "phi": 0.8763427734375,
+   "n": 200,
+   "rej05": 200,
+   "rej0125": 200,
+   "anti_rej05": 0
+  },
+  "odd": {
+   "phi": 0.2608642578125,
+   "n": 200,
+   "rej05": 110,
+   "rej0125": 56,
+   "anti_rej05": 0
+  },
+  "forward": {
+   "phi": 0.8763427734375,
+   "n": 200,
+   "rej05": 0,
+   "rej0125": 0,
+   "anti_rej05": 200
+  },
+  "gates": {
+   "G_FPR_PAGE": true,
+   "G_POW": true,
+   "G_DIR": true
+  }
+ },
+ "IT2a|evenmT": {
+  "counts": {
+   "n_P": 231,
+   "n_F": 95,
+   "n_ke": 487,
+   "n_te": 250,
+   "pages": 52,
+   "blocks": 71,
+   "mixed_blocks": 37,
+   "tokens_in_mixed": 260,
+   "informative_frac": 0.7975
+  },
+  "fpr_page": {
+   "n": 1000,
+   "rej05_Dtail": 50,
+   "cp95_Dtail": [
+    0.0373,
+    0.0654
+   ],
+   "rej05_anti_tail": 52,
+   "cp95_anti": [
+    0.0391,
+    0.0676
+   ],
+   "rej0125_Dtail": 8
+  },
+  "calibration": {
+   "phi_c145": 1.0,
+   "gain_c145": 0.016538786208183377,
+   "reached_c145": false,
+   "phi_odd": 0.6300048828125,
+   "gain_odd": 0.012283987059979764,
+   "reached_odd": true,
+   "reach_tol": 0.95
+  },
+  "c145": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 138,
+   "rej0125": 93,
+   "anti_rej05": 0
+  },
+  "odd": {
+   "phi": 0.6300048828125,
+   "n": 200,
+   "rej05": 72,
+   "rej0125": 32,
+   "anti_rej05": 0
+  },
+  "forward": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 0,
+   "rej0125": 0,
+   "anti_rej05": 133
+  },
+  "gates": {
+   "G_FPR_PAGE": true,
+   "G_POW": false,
+   "G_DIR": true
+  }
+ }
+}
