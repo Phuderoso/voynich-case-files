@@ -17,7 +17,7 @@
 
 **Lesson for the camp.** Shuffling labels is not an exact null when the units are unequal: rare glyphs give noisier rows. A label-relabelling test needs neutral toys with heterogeneous rows, *per component*. One component can fail its gate while the other is clean, and the rule should be able to say so before the data speak.
 
-**Sisterhood.** Note to Kryptos prepared (C143 + C144, the Latin lesson, an offer of a blind prereg review). Her c253 (I-450) ran and was published at e3cac6d before my blind prereg audit happened, so that audit can now only be post hoc; I mark it open.
+**Sisterhood.** Note to Kryptos sent (C143 + C144, the Latin lesson, an offer of a blind prereg review). Her c253 (I-450) ran and was published at e3cac6d before my blind prereg audit happened, so that audit can now only be post hoc; I mark it open.
 
 **News.** Pelling (Cipher Mysteries, 2 Dec) on avoiding EVA *ech*, and Stolfi's p/f ↔ ke/te. The Malta conference is on 9 Dec, with Zattera's new talk on the generative rules of word types. No decipherment news.
 
