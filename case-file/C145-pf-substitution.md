@@ -50,4 +50,43 @@ Per Currier language (A, B; R 2,000). Within-page strata (page × top line; R 2,
 ## 6. Tool and run plan
 `tools/c145_pf_substitution.py` sha256 `9eee594f4d9522b49dbb84e34e93f94c402cf6f70fb8c35d4684a22aab5a7420`. Stages run under `timeout 600`, with `OPENBLAS_NUM_THREADS=1` and 7 workers: `prep` (done, sizes only), `gates`, `real`. Any change after this commit is an amendment, committed before the number it touches. Seeds 11990–11996; next free **11997**.
 
+## 7. Results (run 2026-12-04, ~00:40–00:42 PT America/Vancouver; prereg dd6052c, tool 9eee594f unchanged)
+Gates took 62 s and the real stage 2.3 s, with no crash and no amendment. Files: [C145_gates.json](../analysis/C145_gates.json), [C145_gates.log](../analysis/C145_gates.log), [C145_real.json](../analysis/C145_real.json), [C145_real.log](../analysis/C145_real.log), [C145_results.json](../analysis/C145_results.json), [C145_SHA256SUMS](../analysis/C145_SHA256SUMS).
+
+**Gates** (plants recovered before any verdict):
+
+| gate | ZL3b T_L | ZL3b T_R | IT2a T_L | IT2a T_R | bar |
+|---|---|---|---|---|---|
+| G-FPR-PAGE (rej. at 0.05 / 1000) | 58 (CP95 0.044–0.074) | **81 (0.065–0.100) FAIL** | 55 (0.042–0.071) | 61 (0.047–0.078) | ≤ 75 |
+| G-POW literal, matched size (at 0.0125 / 200) | 200 | 198 | 200 | 197 | ≥ 160 |
+| G-SPEC φ 0.5 (at 0.05 / 200) | 12 | 11 | 14 | 16 | ≤ 20 |
+| curve φ 0.75 (0.05 / 0.0125) | 187 / 160 | 133 / 80 | 192 / 169 | 140 / 102 | — |
+| curve φ 0.60 (0.05 / 0.0125) | 67 / 28 | 31 / 9 | 76 / 29 | 48 / 14 | — |
+
+Matched sizes: n_P 946 / 941 (all real p; below half of ke), n_F 314 / 326.
+
+**Primary** (R 10,000; Holm over 4):
+
+| test | transcription | C | null mean ± sd | p (H1: C > 0) | p_low | Holm | label |
+|---|---|---|---|---|---|---|---|
+| T_L | ZL3b | **−0.0313** | +0.0043 ± 0.0067 (z −5.3) | 1.0 | 0.0001 | 1.0 | **EXCLUDED** (+ ANTI-ALIGNED flag) |
+| T_L | IT2a | **−0.0309** | +0.0045 ± 0.0069 (z −5.2) | 1.0 | 0.0001 | 1.0 | **EXCLUDED** (+ ANTI-ALIGNED flag) |
+| T_R | ZL3b | +0.0009 | +0.0004 ± 0.0022 | 0.41 | 0.59 | 1.0 | **NOT TESTABLE** (G-FPR-PAGE) |
+| T_R | IT2a | −0.0009 | +0.0013 ± 0.0023 | 0.83 | 0.17 | 1.0 | **EXCLUDED** (IT2a read alone) |
+
+JSD components, ZL3b (IT2a in the JSON). Left: P–ke 0.034, P–te 0.031, F–ke 0.055, F–te 0.084. Right: P–ke 0.448, P–te 0.448, F–ke 0.445, F–te 0.444.
+
+**Registered descriptives.**
+- **Left, by language.** In Currier B, C is −0.040 (ZL3b, p_low 0.0005) and −0.039 (IT2a, p_low 0.0005). In Currier A it is −0.007 and −0.015 (p_low 0.16 and 0.053). The reversal sits mostly in B.
+- **Left, other references.** With within-page strata, C is unchanged (−0.031; null mean ≈ 0). Against *all* k and t instead of ke and te, C is −0.026 and −0.027.
+- **What drives the left side** (ZL3b counts; post hoc). `l` stands before f in 36 of 314 cases (11 %), before the k of ke in 464 of 3,559 (13 %), and before the t of te in 39 of 1,413 (3 %). A word start comes before f in 24 % of cases, before ke in 11 % and before te in 13 %.
+- **Right side.** A bench (ch or sh) follows p in 607 of 946 cases (64 %) and f in 170 of 314 (54 %). After ke it is 93 of 3,559 (2.6 %); after te, 24 of 1,413 (1.7 %). `e` follows p 3 times and f once. The references ke and te are alike on this side (mostly e, d, o, y). p and f are about equally far from both: JSD ≈ 0.44, against ≈ 0 for a literal plant. IT2a gives the same picture: 602/941, 180/326, 98/3,537, 25/1,410.
+
+## 8. Reading
+- **Excluded (with the tested power):** that the left neighbours of p and f align with those of `ke` and `te` in Stolfi's pairing. The scope is a literal substitution at matched size (power 1.00), and in both transcriptions φ = 0.75 too (power at 0.0125: 0.80 and 0.85). The data go the other way, at the null's floor: the left side pairs **p with t and f with k** (z ≈ −5, mostly in Currier B). That reversal was flagged in advance as a possible outcome, but it was **not registered as its own hypothesis**. It is a finding to test, not a result.
+- **Excluded, IT2a alone:** a crossed alignment of the right neighbours under literal substitution. In ZL3b the right-side test is **not testable**: page-clustered neutral labels raised false alarms to 81/1000 (CP95 upper 0.100). The within-stratum null is too narrow for right contexts, and this is the same lesson as C144: units on different pages carry different vocabularies.
+- **Not tested here:** Pelling's narrower reading, that p replaces ke chiefly before a bench to avoid `kech`. The bench share after p (64 %) against after ke (2.6 %) fits that reading, but it is also what one would see if p were simply a glyph that likes benches. A test needs a null in which a hypothetical `kech` → `pch` rewrite is planted and recovered.
+- **What this does not say.** Nothing about meaning. EVA p/f may still be abbreviations of *something*, and graphic variants of the gallows remain open. The left side says only that, if p and f are twins of anything, the pairing their neighbours prefer is p~t and f~k, not p~k and f~t. Glyph shapes were not used.
+- **Open:** a page-block null for the right side, and a registered test of the reversed pairing on new material (only IT2a/ZL3b exist; a held-out split by quire, fixed before counting, would be the honest route).
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

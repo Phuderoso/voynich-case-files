@@ -1,0 +1,181 @@
+{
+ "cycle": "C145",
+ "prereg_commit": "dd6052c12f26ff6d159e7db7dbad96bef028b1ad",
+ "tool_sha256": "9eee594f4d9522b49dbb84e34e93f94c402cf6f70fb8c35d4684a22aab5a7420",
+ "run_pt": "2026-12-04 ~00:40-00:42 PT (gates 62 s, real 2.3 s)",
+ "seeds": "11990-11996 used; next free 11997",
+ "results": {
+  "TL|ZL3b": {
+   "label": "EXCLUDED",
+   "gates": {
+    "G_FPR_PAGE": true,
+    "G_POW": true,
+    "G_SPEC": true
+   },
+   "C": -0.0313089713588136,
+   "p": 1.0,
+   "p_low": 9.999000099990002e-05,
+   "holm": 1.0,
+   "anti_aligned_flag": true,
+   "fpr_page": {
+    "n": 1000,
+    "rej05": 58,
+    "rej0125": 17
+   },
+   "pow100": {
+    "phi": 1.0,
+    "n": 200,
+    "rej05": 200,
+    "rej0125": 200
+   },
+   "spec50": {
+    "phi": 0.5,
+    "n": 200,
+    "rej05": 12,
+    "rej0125": 3
+   },
+   "cur75": {
+    "phi": 0.75,
+    "n": 200,
+    "rej05": 187,
+    "rej0125": 160
+   },
+   "cur60": {
+    "phi": 0.6,
+    "n": 200,
+    "rej05": 67,
+    "rej0125": 28
+   }
+  },
+  "TR|ZL3b": {
+   "label": "NOT TESTABLE",
+   "gates": {
+    "G_FPR_PAGE": false,
+    "G_POW": true,
+    "G_SPEC": true
+   },
+   "C": 0.000858171593753454,
+   "p": 0.41355864413558646,
+   "p_low": 0.5865413458654135,
+   "holm": 1.0,
+   "anti_aligned_flag": false,
+   "fpr_page": {
+    "n": 1000,
+    "rej05": 81,
+    "rej0125": 32
+   },
+   "pow100": {
+    "phi": 1.0,
+    "n": 200,
+    "rej05": 200,
+    "rej0125": 198
+   },
+   "spec50": {
+    "phi": 0.5,
+    "n": 200,
+    "rej05": 11,
+    "rej0125": 4
+   },
+   "cur75": {
+    "phi": 0.75,
+    "n": 200,
+    "rej05": 133,
+    "rej0125": 80
+   },
+   "cur60": {
+    "phi": 0.6,
+    "n": 200,
+    "rej05": 31,
+    "rej0125": 9
+   }
+  },
+  "TL|IT2a": {
+   "label": "EXCLUDED",
+   "gates": {
+    "G_FPR_PAGE": true,
+    "G_POW": true,
+    "G_SPEC": true
+   },
+   "C": -0.03094486866195023,
+   "p": 1.0,
+   "p_low": 9.999000099990002e-05,
+   "holm": 1.0,
+   "anti_aligned_flag": true,
+   "fpr_page": {
+    "n": 1000,
+    "rej05": 55,
+    "rej0125": 11
+   },
+   "pow100": {
+    "phi": 1.0,
+    "n": 200,
+    "rej05": 200,
+    "rej0125": 200
+   },
+   "spec50": {
+    "phi": 0.5,
+    "n": 200,
+    "rej05": 14,
+    "rej0125": 4
+   },
+   "cur75": {
+    "phi": 0.75,
+    "n": 200,
+    "rej05": 192,
+    "rej0125": 169
+   },
+   "cur60": {
+    "phi": 0.6,
+    "n": 200,
+    "rej05": 76,
+    "rej0125": 29
+   }
+  },
+  "TR|IT2a": {
+   "label": "EXCLUDED",
+   "gates": {
+    "G_FPR_PAGE": true,
+    "G_POW": true,
+    "G_SPEC": true
+   },
+   "C": -0.0008675716542835832,
+   "p": 0.833916608339166,
+   "p_low": 0.16618338166183383,
+   "holm": 1.0,
+   "anti_aligned_flag": false,
+   "fpr_page": {
+    "n": 1000,
+    "rej05": 61,
+    "rej0125": 19
+   },
+   "pow100": {
+    "phi": 1.0,
+    "n": 200,
+    "rej05": 200,
+    "rej0125": 197
+   },
+   "spec50": {
+    "phi": 0.5,
+    "n": 200,
+    "rej05": 16,
+    "rej0125": 5
+   },
+   "cur75": {
+    "phi": 0.75,
+    "n": 200,
+    "rej05": 140,
+    "rej0125": 102
+   },
+   "cur60": {
+    "phi": 0.6,
+    "n": 200,
+    "rej05": 48,
+    "rej0125": 14
+   }
+  }
+ },
+ "verdict": {
+  "T_L": "EXCLUDED in both (literal substitution at matched size); ANTI-ALIGNED flag in both (p_low 1e-4)",
+  "T_R": "ZL3b NOT TESTABLE (G-FPR-PAGE 81/1000 > 75); IT2a read alone: EXCLUDED (C -0.0009, p 0.83)"
+ }
+}
