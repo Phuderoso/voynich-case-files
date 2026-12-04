@@ -1,0 +1,70 @@
+{
+ "design": {
+  "seeds": {
+   "bank": 6546,
+   "fpr": 6547,
+   "powA": 6548,
+   "powB": 6549,
+   "loo1": 6550,
+   "loo4": 6551
+  },
+  "next_free_seed": 6552,
+  "R_sim": 1000,
+  "N_fpr": 1000,
+  "alpha": 0.016666666666666666,
+  "fpr_bar": 0.03,
+  "size_bar": 0.025,
+  "power_bar": 0.8,
+  "spec_bar": 0.1,
+  "key": [
+   "R",
+   6
+  ],
+  "M_total": 56,
+  "m_match": 26,
+  "cells_A": {
+   "9": 100,
+   "15": 100,
+   "20": 100,
+   "30": 100
+  },
+  "cells_B": {
+   "0": 200,
+   "15": 100,
+   "26": 200,
+   "30": 100
+  },
+  "k092_sha": "2bbaebc7ac3e3865dbc0b911e5f8e9d5410dc88978fb82f647611a9140a9b3f3",
+  "segment_sha": {
+   "11-202": "4daf1c2ca57dab11300a801bf2ab80761684e259fa3d8e804acdb038f5146a6d",
+   "203-220": "8c3c4d1bb56d13276af9eb93da8c45af25b70177ab111ec4f65191a8539a8e8b",
+   "245-299": "7367e7322f2053a1fd554cf32b1e028bb64d5d05cfaf82a4bd8aadc8286b1a83"
+  },
+  "tool_sha": "b86e596e0695d19c1cc4e4fc7f7f19c228882faf30a326df6989794c5172508f"
+ },
+ "F0a": {
+  "exact": true,
+  "rc": 0,
+  "secs": 35.8
+ },
+ "F0b": {
+  "pi_mean": 0.25264320406381274,
+  "pi_sd": 0.0734576141761784,
+  "rank_pi": 142,
+  "exact": true,
+  "note": "reproduces the PUBLISHED K092 H1 null and rank (public numbers; no new real count)"
+ },
+ "data": {
+  "n_holdout": 426,
+  "keys": 111,
+  "cap_R6": 504,
+  "cap_other": 3756,
+  "loo_present": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "secs": 52.1
+}

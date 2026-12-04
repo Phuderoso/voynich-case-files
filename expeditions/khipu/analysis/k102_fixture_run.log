@@ -1,0 +1,5 @@
+gates {'G0_hash_mismatch': 0, 'G1_partition_rate': 0.9985611510791367, 'pass_data': True}
+data {'n_eligible': 428, 'n_holdout': 426, 'n_holdout_okr_shared': 379, 'n_holdout_kfg_only': 47, 'discovery_present': True}
+F0a {'exact': True, 'rc': 0, 'secs': 35.8} 36.6
+F0b {'pi_mean': 0.25264320406381274, 'pi_sd': 0.0734576141761784, 'rank_pi': 142, 'exact': True, 'note': 'reproduces the PUBLISHED K092 H1 null and rank (public numbers; no new real count)'} 52.0
+fixture done {'n_holdout': 426, 'keys': 111, 'cap_R6': 504, 'cap_other': 3756, 'loo_present': [True, True, True, True]} 52.1
