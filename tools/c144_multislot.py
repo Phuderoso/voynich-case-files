@@ -193,8 +193,28 @@ def stage_final():
                gates=G['gates'], G_LOW={n: R[n]['G_LOW'] for n in C.FILES})
     json.dump(out, open(os.path.join(OUT, 'C144_results.json'), 'w'), indent=1, default=float); log(json.dumps(out, indent=1, default=float))
 
+# ---------------- AMENDMENT 1 (committed after the gates, before any real T1/T2 number) ----------------
+# Frozen gates: G_FPR failed on T1 only (neutral 81/1000, neutralcol 72/1000 at p <= 0.05; bar 70); every T2 gate passed
+# (neutral 48, neutralcol 51, randslot50 10/200, order50 40/40, multi50 40/40, within50 1/40). Frozen verdict: NOT TESTABLE.
+# A1 reads each component under its own gates: T2 is read (Holm over the same 4 p-values, unchanged, so no weaker);
+# T1 is NOT TESTABLE and printed descriptively only. No statistic, null, seed or bar changes.
+def stage_final_a1():
+    G = json.load(open(os.path.join(OUT, 'C144_gates.json'))); R = json.load(open(os.path.join(OUT, 'C144_real.json')))
+    g = G['gates']; low = all(R[n]['G_LOW'] for n in C.FILES)
+    t2_ok = g['G_POW_MULTI'] and g['G_POW_T2'] and g['G_SPEC_T2'] and g['G_SPEC_RAND'] and low and \
+            max(G['neutral']['rej2'], G['neutralcol']['rej2']) <= 70
+    ps = sorted(((R[n]['p' + k], n, k) for n in C.FILES for k in '12')); holm = {}; run = 0
+    for i, (p, n, k) in enumerate(ps): run = max(run, min(1.0, (4 - i) * p)); holm[f'{n}_T{k}'] = run
+    sig = [holm[f'{n}_T2'] <= 0.05 and R[n]['T2'] > 0 for n in C.FILES]
+    t2 = 'NOT TESTABLE' if not t2_ok else 'DETECTED' if all(sig) else 'EXCLUDED (certified size)' if not any(sig) else 'MIXED'
+    out = dict(frozen_verdict='NOT TESTABLE (G_FPR T1 81/1000, G_FPR_COL T1 72/1000; bar 70)', verdict_A1=dict(T1='NOT TESTABLE (descriptive only)', T2=t2),
+               holm=holm, T1={n: R[n]['T1'] for n in C.FILES}, p1={n: R[n]['p1'] for n in C.FILES}, T2={n: R[n]['T2'] for n in C.FILES},
+               p2={n: R[n]['p2'] for n in C.FILES}, n_ordered={n: R[n]['n_ordered'] for n in C.FILES}, n_within={n: R[n]['n_within'] for n in C.FILES},
+               gates=g, G_LOW=low)
+    json.dump(out, open(os.path.join(OUT, 'C144_results.json'), 'w'), indent=1, default=float); log(json.dumps(out, indent=1, default=float))
+
 if __name__ == '__main__':
     os.chdir(ROOT)
     a = sys.argv[1]
     if a == 'smoke': stage_gates(smoke=True)
-    else: dict(gates=stage_gates, real=stage_real, comparator=stage_comparator, final=stage_final)[a]()
+    else: dict(gates=stage_gates, real=stage_real, comparator=stage_comparator, final=stage_final, final_a1=stage_final_a1)[a]()
