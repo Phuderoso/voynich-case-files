@@ -1,0 +1,45 @@
+{
+ "imports": {
+  "k054_engine": "31dcb6f009e6dbe413245474688cfd2028a919b370011c9836abae095bb20e61",
+  "k080_r5": "cf8b6bf2581843cd4d211963bd73e54b1a72576636da3cede8e70eebd5ad5d48"
+ },
+ "imports_eq_k099": true,
+ "khipus": {
+  "KH0128": {
+   "n_pend": 339,
+   "n_r5": 7,
+   "r5_in_block": 0,
+   "block_values_ok": true,
+   "block_groups": [
+    [
+     20,
+     179
+    ]
+   ],
+   "r5_masked_stat": 23.292600269079315,
+   "r5_masked_stat_eq_k099": true,
+   "n_r5_eq_k099": true,
+   "hits_listing_weight_eq_stat": true,
+   "n_unmasked_nz_outside_block": 140
+  },
+  "KH0137": {
+   "n_pend": 70,
+   "n_r5": 1,
+   "r5_in_block": 0,
+   "block_values_ok": true,
+   "block_groups": [
+    [
+     41,
+     50
+    ]
+   ],
+   "r5_masked_stat": 4.477121254719663,
+   "r5_masked_stat_eq_k099": true,
+   "n_r5_eq_k099": true,
+   "hits_listing_weight_eq_stat": true,
+   "n_unmasked_nz_outside_block": 47
+  }
+ },
+ "pass": true,
+ "secs": 0.1
+}
