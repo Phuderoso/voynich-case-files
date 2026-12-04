@@ -1,0 +1,76 @@
+{
+ "cycle": "K106",
+ "block_collapsed": [
+  11,
+  16,
+  3,
+  10,
+  5,
+  3,
+  12
+ ],
+ "k073_pair_record": {
+  "a": "KH0450",
+  "b": "KH0682",
+  "score": 51.22,
+  "block_len": 7,
+  "block": [
+   11,
+   16,
+   3,
+   10,
+   5,
+   3,
+   12
+  ],
+  "p_adj": 0.027972027972027972,
+  "a_museum": "Museum für Völkerkunde (Ethnologische Museum) VA42513",
+  "b_museum": "Museum der Kulturen IVc.366.03",
+  "a_aliases": "UR212",
+  "b_aliases": "MM008",
+  "a_in_okr": true,
+  "b_in_okr": false,
+  "cls": "inter-khipu match"
+ },
+ "subjects": [
+  {
+   "okr": "KH0450",
+   "inv": "UR212",
+   "kfg": "https://www.khipufieldguide.com/catalog/KH0450.html",
+   "xlsx": "https://www.khipufieldguide.com/databook/excel_khipus/KH0450.xlsx"
+  },
+  {
+   "okr": "KH0682",
+   "inv": "MM008",
+   "kfg": "https://www.khipufieldguide.com/catalog/KH0682.html",
+   "xlsx": "https://www.khipufieldguide.com/databook/excel_khipus/KH0682.xlsx"
+  }
+ ],
+ "controls": {
+  "C1": {
+   "evidence_class": "E1_similar_field",
+   "okr": "KH0616",
+   "inv": "JC009",
+   "partner_okr": "KH0620",
+   "partner_inv": "JC013",
+   "kfg": "https://www.khipufieldguide.com/catalog/KH0616.html",
+   "kfg_partner": "https://www.khipufieldguide.com/catalog/KH0620.html"
+  },
+  "C2": {
+   "evidence_class": "E2_publication_match",
+   "okr": "KH0502",
+   "inv": "UR266",
+   "partner_okr": "KH0514",
+   "partner_inv": "UR275",
+   "kfg": "https://www.khipufieldguide.com/catalog/KH0502.html",
+   "kfg_partner": "https://www.khipufieldguide.com/catalog/KH0514.html"
+  }
+ },
+ "labels": [
+  "already_paired",
+  "mentioned_other_match",
+  "method_excluded",
+  "not_mentioned",
+  "source_missing"
+ ]
+}
