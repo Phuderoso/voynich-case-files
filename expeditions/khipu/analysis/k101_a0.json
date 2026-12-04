@@ -1,0 +1,12 @@
+{
+ "k066_results.json": {
+  "equal_except_runtime": true,
+  "tool_sha256": "daf34009e0be333440418dfd1f58ccf04e545cbdc41a0cceb8877dfad0071e83"
+ },
+ "k067_results.json": {
+  "equal_except_runtime": true,
+  "tool_sha256": "2f63923b7fbf680f7236fa9e0f6d04720a59b6bee7b0844a293d3ff095521b38"
+ },
+ "pass": true,
+ "seconds": 6.0
+}

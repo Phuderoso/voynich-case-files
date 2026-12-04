@@ -1,0 +1,113 @@
+{
+ "cycle": "K101",
+ "mode": "fixture",
+ "hashes": {
+  "k066_engine": "46bd8388dafbe14e0781d5e990c9d11ec8ddad4c6ecb2fcd2c3a850fc5310765",
+  "k066_engine_kfg": "70a63f7b9cccdba2592b969430cf48f0fe50f8f4cdc1244b8a552636bf0ed39c",
+  "k066_okr_data": "f5fda2d2046f4bb6a48de12d7178da261c713e7eafae9002319b1c3f1c3f9128",
+  "k066_funcs": "f23535846552d46f6fcb788017372de4976381bef0ecdab5b3cafa31b3c144c3",
+  "k067_engine": "2975913e467ef22ebed48a7d0ab614c766ba6392a0f4722ec279ee5d38d2279b",
+  "k067_engine_kfg": "4a789c2201d8d434152029c243362510ee67009e7636e2460cb3cc67ac063886",
+  "k067_okr_data": "a298f38d36d2df5a35767a597553bed688458d2eb7a0a65862f817353fd3fbad",
+  "k067_funcs": "63de2105aa4f3e351c3e53e572ec667ae4953413e4a099ea6aeae5c6c8c7810d",
+  "k094_r5": "af6d49de26aaea8f9a45b97fec978c942c007f61fc2a95afc59fa715be15a033",
+  "k083_classifier": "e4030486d7d50eb958e7058e3c022e2676b23e2a44b360cee58236eac6618a5f"
+ },
+ "seeds": {
+  "k066": {
+   "6409": 6538,
+   "6410": 6539,
+   "6411": 6540,
+   "6412": 6541
+  },
+  "k067": {
+   "6413": 6542,
+   "6414": 6543,
+   "6415": 6544,
+   "6416": 6545
+  },
+  "next_free": 6546
+ },
+ "NF_KFG": 1000,
+ "R67_KFG": 1000,
+ "G0_hashes": {
+  "okr_sha_ok": true,
+  "kfg_sha_ok": true
+ },
+ "fixture": {
+  "F0_k066_harness_reproduces_published": true,
+  "F0_k067_harness_reproduces_published": true,
+  "k066_kfg": {
+   "n_khipus_ge10_nonzero": 496,
+   "L1_segment_found_once_each": true,
+   "location": {
+    "KH0143": {
+     "n": 272,
+     "hits": [
+      166
+     ],
+     "window": [
+      0,
+      0,
+      150,
+      55,
+      65,
+      98,
+      226,
+      115,
+      124,
+      200,
+      161,
+      80,
+      70,
+      0
+     ]
+    },
+    "KH0591": {
+     "n": 45,
+     "hits": [
+      37
+     ],
+     "window": [
+      0,
+      0,
+      166,
+      55,
+      196,
+      46,
+      226,
+      115,
+      124,
+      357,
+      161,
+      96,
+      125,
+      7
+     ]
+    }
+   }
+  },
+  "k067_kfg": {
+   "A0_counts": {
+    "L-shift": 262,
+    "E-type": 38,
+    "L-turn0": 14
+   },
+   "A0_expected_K083": {
+    "L-shift": 262,
+    "L-turn0": 14,
+    "E-type": 38
+   },
+   "A0_pass": true,
+   "scope_losses": {
+    "L-turn0 unscorable value (not a power of ten)": 14
+   },
+   "n_flagged_with_height": {
+    "L-shift": 262,
+    "L-turn0": 0,
+    "E-type": 38
+   }
+  }
+ },
+ "secs": 6.2
+}
