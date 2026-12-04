@@ -1,0 +1,3 @@
+gates {'G0_hash_mismatch': 0, 'G1_partition_rate': 0.9985611510791367, 'pass_data': True}
+data {'n_eligible': 428, 'n_holdout': 426, 'n_holdout_okr_shared': 379, 'n_holdout_kfg_only': 47, 'discovery_present': True}
+real {'pi': 0.4583333333333333, 'n': 72, 'modal_key': ['R', 6], 'modal_count': 33, 'p': 0.012987012987012988, 'R': 1000, 'null_mean': 0.24885316172605107, 'null_sd': 0.07205900975642186, 'n_ge': 12} not testable REPLICATED (not testable) 3.1
