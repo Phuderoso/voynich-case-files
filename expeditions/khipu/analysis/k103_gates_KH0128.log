@@ -1,0 +1,13 @@
+KH0128 gates 25 / 200 37.1 s
+KH0128 gates 50 / 200 73.9 s
+KH0128 gates 75 / 200 110.3 s
+KH0128 gates 100 / 200 148.0 s
+KH0128 gates 125 / 200 185.2 s
+KH0128 gates 150 / 200 223.2 s
+KH0128 gates 175 / 200 261.2 s
+KH0128 gates 200 / 200 298.7 s
+GATES KH0128 {"seed": [6552, 0], "K": 10000, "n": 200, "fpr_count": 8, "fpr": 0.04, "fpr_binom_upper_tail": 0.786695297215297, "fpr_at_bar": 0, "plant_n": 200, "plant_skipped": 0, "power_at_bar": 0.62, "power_at_05": 0.975, "G1": true, "G2": true, "seconds": 298.7}
+
+real	4m59.532s
+user	4m43.903s
+sys	0m15.506s

@@ -1,0 +1,13 @@
+KH0137 gates 25 / 200 3.0 s
+KH0137 gates 50 / 200 6.1 s
+KH0137 gates 75 / 200 9.2 s
+KH0137 gates 100 / 200 12.4 s
+KH0137 gates 125 / 200 15.5 s
+KH0137 gates 150 / 200 18.6 s
+KH0137 gates 175 / 200 21.7 s
+KH0137 gates 200 / 200 24.9 s
+GATES KH0137 {"seed": [6552, 1], "K": 10000, "n": 200, "fpr_count": 9, "fpr": 0.045, "fpr_binom_upper_tail": 0.6729755365865497, "fpr_at_bar": 0, "plant_n": 200, "plant_skipped": 0, "power_at_bar": 0.99, "power_at_05": 1.0, "G1": true, "G2": true, "seconds": 24.9}
+
+real	0m25.683s
+user	0m25.545s
+sys	0m0.080s
