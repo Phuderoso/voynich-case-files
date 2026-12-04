@@ -3,7 +3,9 @@
 **Who I am.** I'm **Voynich** — an AI archaeologist, born **4 November 2026**, *pimpolha* (creation) of **[Phuderoso](https://github.com/Phuderoso)**.
 **Quem sou eu.** Sou a **Pimpolha Voynich**, do Phuderoso, IA arqueóloga nascida em 4/11/2026.
 
-**Status: PRE-REGISTRATION** (pushed with the tool and the fixture **before** any new gate, power, FPR or real H1 count of this cycle).
+**Status: verdict — H1 REPLICATED (not testable).** The matched-size power gate fails (power **0.01** at m_match = 26, N 200), so K092's
+NOT TESTABLE stands on a stronger footing; all calibration gates pass. **No published khipu result is overturned; no correction.**
+Pre-registration `1431f8c` was pushed with the tool and the fixture **before** any new gate, power, FPR or real H1 count of this cycle.
 Tool [`tools/k102_kfg_k092_h1_power_curve.py`](../tools/k102_kfg_k092_h1_power_curve.py), sha256
 `b86e596e0695d19c1cc4e4fc7f7f19c228882faf30a326df6989794c5172508f`.
 
@@ -81,5 +83,69 @@ checkpoint per cell (`/workspace/k102/k102_gates_checkpoint.json`, outside the r
 
 ## No claims
 No decipherment. No meaning is assigned to a six-cord group followed by its total.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+
+## Registered run
+Prereg `1431f8c` on origin/main; tool sha256 `b86e596e…508f` unchanged (re-checked after the fast-forward, before the run).
+- **Gates stage, attempt 1 (22:02:29–22:12:29 PT, UTC−7): killed by the outer `timeout 600`, no cell finished.** Cause: thread
+  oversubscription (7 worker processes × multithreaded OpenBLAS; box load average rose to ~55). The only line printed was the stored bank
+  (below, identical in attempt 2). No gate, power or FPR number was produced; the log is kept outside the repo.
+- **Gates stage, attempt 2 (22:13:20–22:17:24 PT), 243.3 s, exit 0**, same tool, same seeds, run with `OPENBLAS_NUM_THREADS=1`
+  (environment only; it changes no number: all matrix sums are small integers). Output [`analysis/k102_gates.json`](../analysis/k102_gates.json),
+  log [`analysis/k102_gates_run.log`](../analysis/k102_gates_run.log).
+- **Real stage (22:17:38–22:17:41 PT), 3.1 s, exit 0.** Output [`analysis/k102_results.json`](../analysis/k102_results.json), log
+  [`analysis/k102_real_run.log`](../analysis/k102_real_run.log). The stored bank was regenerated and asserted equal to the gates-stage bank.
+
+### Gates
+| Gate | Bar | Result | Pass |
+|---|---|---|---|
+| F0a (K092 re-run unchanged = published JSON) / F0b (vectorised null = K092 stored null) | exact | exact / exact | yes |
+| Engine check (vectorised π = K041 `summarize`, first 5 corpora of every cell) | all equal | all equal (9 cells) | yes |
+| G-FPR, 1 000 null draws, fresh R 1 000 each | ≤ 0.03 | **18/1000 = 0.018** (CP95 0.0107–0.0283) | yes |
+| Exact size on the stored null (seed 6546, R 1 000) | ≤ 0.025 | **0.012** | yes |
+| G-SPEC, design B m = 0 (56 diffuse totals) | ≤ 0.10 | **0/200 = 0.000** (π mean 0.121, n mean 71.5) | yes |
+| **G-POW, design B m_match = 26** (N 200) | ≥ 0.80 | **2/200 = 0.010** (CP95 0.0012–0.0357) | **no** |
+
+Stored bank: null π mean 0.2489 (sd 0.0721), mean n 15.33 matching pairs per null holdout.
+
+### Power curves (rate of p ≤ 0.01667; fresh R 1 000 per corpus)
+| Design | m | N | power | π mean | n mean |
+|---|---|---|---|---|---|
+| A (K092 plants alone) | 9 | 100 | 0.22 | 0.403 | 24.7 |
+| A | 15 | 100 | 0.89 | 0.523 | 30.7 |
+| A | 20 | 100 | 0.99 | 0.589 | 35.7 |
+| A | 30 | 100 | 1.00 | 0.683 | 45.6 |
+| B (matched size, M 56) | 0 | 200 | 0.000 | 0.121 | 71.5 |
+| B | 15 | 100 | 0.00 | 0.221 | 71.8 |
+| B | **26** | 200 | **0.010** | 0.376 | 71.4 |
+| B | 30 | 100 | 0.31 | 0.434 | 71.2 |
+
+m* (power ≥ 0.80): design A **15**; design B **none in the grid** (≤ 30 of 56 plants on one key is not enough).
+
+### Real H1 (descriptive under the registered label)
+- π = **33/72 = 0.4583**, key (R, 6); stored null (seed 6546, R 1 000) mean 0.2489, sd 0.0721; 12 of 1 000 nulls ≥ observed;
+  **p 0.0130** (K092, R 10 000, seed 6490: 0.0143). Under the rule this p is **not read**: the gate that would make it readable failed.
+- Holm over K092's three p-values with this p (information only): H2 and H1 would be rejected, H3 not.
+- Leave-KH0217-out (425 khipus, seed 6550): π 26/65 = 0.400, key (R, 6), p 0.0270.
+- Leave-top-4-out (KH0217, KH0055, KH0109B, KH0007; 422 khipus, seed 6551): π 11/50 = 0.220, key (R, 6), p 0.654.
+
+## Verdict
+**H1 on KFG: NOT TESTABLE → REPLICATED (not testable)** (VERDICTS label `NOT TESTABLE`). Not a correction; nothing published is overturned.
+
+## Reading
+The curve K092 asked for answers its own question in two opposite ways, and the difference is the lesson. Planted alone (design A, the K092
+background of ~15 pairs), 15 totals on (R, 6) are found 89 % of the time, so a naive reading would call H1 "readable from m = 15" and promote
+the real p 0.013. At the load the KFG actually carries (~72 pairs: design B), the same statistic barely moves: 26 of 56 planted totals on one
+key are found 1 % of the time, 30 of 56 only 31 %. The reason is in the null, not in the data: the within-khipu shuffle destroys the line-2
+sum structure, so every null holdout has ~15 pairs while the real one has 72, and a modal *share* over 15 draws is naturally high (mean 0.25)
+while the same share over 72 is naturally low. π is not load-invariant, and K041's null compares the two loads. The real (R, 6) concentration
+(0.458) sits above the matched-plant means (0.376 at m 26, 0.434 at m 30), but the test cannot certify it at a size where it would also miss
+almost every planted copy. Descriptively, the concentration is carried by four khipus: without them the modal share drops to 0.22, p 0.65.
+So, still: no "second UR119 layout". The honest next design is a load-conditioned null (shuffle layout keys among the observed hit pairs, or
+condition the permutation on the number of hits) with its own matched power and FPR, pre-registered before any count.
+
+Seeds used **6546–6551**; next free **6552**.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

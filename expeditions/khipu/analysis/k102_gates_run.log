@@ -1,0 +1,13 @@
+gates {'G0_hash_mismatch': 0, 'G1_partition_rate': 0.9985611510791367, 'pass_data': True}
+data {'n_eligible': 428, 'n_holdout': 426, 'n_holdout_okr_shared': 379, 'n_holdout_kfg_only': 47, 'discovery_present': True}
+bank {'R': 1000, 'pi_mean': 0.24885316172605107, 'pi_sd': 0.07205900975642186, 'n_mean': 15.327, 'exact_size': 0.012} 1.4
+FPR {'design': 'FPR', 'm': 0, 'n_ok': 1000, 'skipped': 0, 'hits': 18, 'rate': 0.018, 'chk_all': True, 'pi_mean': 0.25062341007067307, 'n_mean': 15.454, 'key_R6_share': 0.012} 116.9
+A9 {'design': 'A', 'm': 9, 'n_ok': 100, 'skipped': 0, 'hits': 22, 'rate': 0.22, 'chk_all': True, 'pi_mean': 0.4030846136722598, 'n_mean': 24.68, 'key_R6_share': 1.0} 129.7
+A15 {'design': 'A', 'm': 15, 'n_ok': 100, 'skipped': 0, 'hits': 89, 'rate': 0.89, 'chk_all': True, 'pi_mean': 0.5226547856886952, 'n_mean': 30.66, 'key_R6_share': 1.0} 142.9
+A20 {'design': 'A', 'm': 20, 'n_ok': 100, 'skipped': 0, 'hits': 99, 'rate': 0.99, 'chk_all': True, 'pi_mean': 0.5890490308131018, 'n_mean': 35.71, 'key_R6_share': 1.0} 155.3
+A30 {'design': 'A', 'm': 30, 'n_ok': 100, 'skipped': 0, 'hits': 100, 'rate': 1.0, 'chk_all': True, 'pi_mean': 0.682559795339166, 'n_mean': 45.55, 'key_R6_share': 1.0} 168.3
+B0 {'design': 'B', 'm': 0, 'n_ok': 200, 'skipped': 0, 'hits': 0, 'rate': 0.0, 'chk_all': True, 'pi_mean': 0.12076794082403293, 'n_mean': 71.52, 'key_R6_share': 0.0} 192.9
+B15 {'design': 'B', 'm': 15, 'n_ok': 100, 'skipped': 0, 'hits': 0, 'rate': 0.0, 'chk_all': True, 'pi_mean': 0.2214929878644038, 'n_mean': 71.83, 'key_R6_share': 1.0} 205.5
+B26 {'design': 'B', 'm': 26, 'n_ok': 200, 'skipped': 0, 'hits': 2, 'rate': 0.01, 'chk_all': True, 'pi_mean': 0.3759025803664959, 'n_mean': 71.44, 'key_R6_share': 1.0} 229.8
+B30 {'design': 'B', 'm': 30, 'n_ok': 100, 'skipped': 0, 'hits': 31, 'rate': 0.31, 'chk_all': True, 'pi_mean': 0.43367497362803853, 'n_mean': 71.21, 'key_R6_share': 1.0} 242.0
+gates {'F0': True, 'engine_check': True, 'FPR': {'rate': 0.018, 'n': 1000, 'cp95': [0.010701947929414703, 0.028299041249019177], 'pass_': True}, 'size': {'value': 0.012, 'pass_': True}, 'spec_B0': {'rate': 0.0, 'n': 200, 'pass_': True}, 'power_B_match': {'m': 26, 'rate': 0.01, 'n': 200, 'cp95': [0.0012133490137360304, 0.035654668397239776], 'pass_': False}, 'capped': False, 'all_pass': False, 'm_star_A': 15, 'm_star_B': None} 243.3
