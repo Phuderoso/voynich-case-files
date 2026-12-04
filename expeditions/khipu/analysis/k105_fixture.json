@@ -1,0 +1,63 @@
+{
+ "design": {
+  "seeds": {
+   "prop_real": 6558,
+   "fpr": 6559,
+   "powB": 6560,
+   "null_real": 6561,
+   "loo4": 6562
+  },
+  "next_free_seed": 6563,
+  "R_W": 1000,
+  "R": 1000,
+  "R_desc": 10000,
+  "N_fpr": 1000,
+  "alpha": 0.016666666666666666,
+  "fpr_bar": 0.03,
+  "spec_bar": 0.1,
+  "power_bar": 0.8,
+  "key": [
+   "R",
+   6
+  ],
+  "M_total": 56,
+  "m_match": 26,
+  "cells_B": {
+   "0": 200,
+   "15": 100,
+   "26": 200,
+   "30": 100
+  },
+  "k092_sha": "2bbaebc7ac3e3865dbc0b911e5f8e9d5410dc88978fb82f647611a9140a9b3f3",
+  "segment_sha": {
+   "11-202": "4daf1c2ca57dab11300a801bf2ab80761684e259fa3d8e804acdb038f5146a6d",
+   "203-220": "8c3c4d1bb56d13276af9eb93da8c45af25b70177ab111ec4f65191a8539a8e8b",
+   "245-299": "7367e7322f2053a1fd554cf32b1e028bb64d5d05cfaf82a4bd8aadc8286b1a83"
+  },
+  "tool_sha": "d8003bc642deaa69ef9401a0c5a487c5fe1ff86f446b131d0987475b5433d5e8"
+ },
+ "F0": {
+  "n": 72,
+  "modal_count": 33,
+  "key": [
+   "R",
+   6
+  ],
+  "exact": true,
+  "note": "reproduces the PUBLISHED K092 observed H1 (no new statistic)"
+ },
+ "data": {
+  "n_holdout": 426,
+  "keys": 111,
+  "n_forms": 10259,
+  "n_forms_R6": 619,
+  "khipus_with_R6": 161,
+  "loo_present": [
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ "secs": 0.9
+}
