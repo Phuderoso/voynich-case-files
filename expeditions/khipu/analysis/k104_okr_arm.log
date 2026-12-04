@@ -1,0 +1,16 @@
+A0 {'leaders': 2763, 'distinct': 606, 'n_elig': 433, 'published': {'KH0491/KH0503': 138.47866960153075, 'KH0097/KH0586': 131.86137050639894, 'KH0502/KH0514': 123.42935065958645, 'KH0192/KH0470': 94.7444015466121, 'KH0192/KH0469': 80.7684253882482}, 'reproduced': {'KH0491/KH0503': 138.47866960153075, 'KH0097/KH0586': 131.86137050639894, 'KH0502/KH0514': 123.42935065958645, 'KH0192/KH0470': 94.7444015466121, 'KH0192/KH0469': 80.7684253882482}, 'pass': True}
+KFG parsed 694 G1 bad 1 G0 bad 0 1.0
+OKR null 100 1.6
+OKR null 200 2.2
+OKR null 300 2.8
+OKR null 400 3.6
+OKR null 500 4.2
+OKR null 600 4.8
+OKR null 700 5.5
+OKR null 800 6.1
+OKR null 900 6.7
+OKR null 1000 7.4
+OKR F0 fast==direct {'real_same': True, 'held0_same': True, 'held1_same': True, 'held2_same': True, 'held3_same': True, 'held4_same': True, 'pass': True}
+OKR stage1 {"steps": [{"T": 79.17754364013672, "new": 5, "ci95": [75.7012710571289, 79.7012710571289], "new_pairs": ["KH0097/KH0586", "KH0192/KH0469", "KH0192/KH0470", "KH0491/KH0503", "KH0502/KH0514"]}, {"T": 74.5151138305664, "new": 0, "ci95": [74.5151138305664, 74.5151138305664], "new_pairs": []}], "T_single_step": 79.17754364013672, "T_final": 74.5151138305664, "heldout_with_discovery": 8, "heldout_n": 200, "heldout_rate": 0.04, "heldout_cp95": [0.017424808994480595, 0.07729196822601608], "calibrated": true, "plants10_stepdown": 83, "plants10_single": 82, "power10": 0.415, "power10_cp95": [0.34593366818078025, 0.48662468561680267], "plants5_stepdown": 0, "plants5_single": 0, "power5": 0.0, "plants15_stepdown": 153, "power15": 0.765, "plants": 200, "n_disc": 5, "top12": [{"pair": "KH0491/KH0503", "W": 138.479, "rejected": true}, {"pair": "KH0097/KH0586", "W": 131.861, "rejected": true}, {"pair": "KH0502/KH0514", "W": 123.429, "rejected": true}, {"pair": "KH0192/KH0470", "W": 94.744, "rejected": true}, {"pair": "KH0192/KH0469", "W": 80.768, "rejected": true}, {"pair": "KH0323/KH0436", "W": 74.515, "rejected": false}, {"pair": "KH0492/KH0504", "W": 72.439, "rejected": false}, {"pair": "KH0034/KH0436", "W": 59.237, "rejected": false}, {"pair": "KH0068/KH0436", "W": 55.412, "rejected": false}, {"pair": "KH0034/KH0068", "W": 52.546, "rejected": false}, {"pair": "KH0068/KH0323", "W": 51.587, "rejected": false}, {"pair": "KH0034/KH0323", "W": 51.587, "rejected": false}], "nullmax_all_mean": 74.9474868774414, "F0": {"real_same": true, "held0_same": true, "held1_same": true, "held2_same": true, "held3_same": true, "held4_same": true, "pass": true}} 18.4
+OKR DONE 22.3
+okr exit 0
