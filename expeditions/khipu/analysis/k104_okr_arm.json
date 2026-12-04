@@ -1,0 +1,292 @@
+{
+ "design": {
+  "seed": 6554,
+  "seed_okr": 6555,
+  "seed_boot": 6556,
+  "seed_rep": 6557,
+  "NNULL": 1000,
+  "NHELD": 200,
+  "NPLANT": 200,
+  "NBOOT": 2000,
+  "HELD_MAX": 16,
+  "POW_MIN": 0.5,
+  "R2": 10000,
+  "group_min": 3,
+  "elig_nonzero": 10,
+  "alpha2": 0.01
+ },
+ "A0_okr_rebuild": {
+  "leaders": 2763,
+  "distinct": 606,
+  "n_elig": 433,
+  "published": {
+   "KH0491/KH0503": 138.47866960153075,
+   "KH0097/KH0586": 131.86137050639894,
+   "KH0502/KH0514": 123.42935065958645,
+   "KH0192/KH0470": 94.7444015466121,
+   "KH0192/KH0469": 80.7684253882482
+  },
+  "reproduced": {
+   "KH0491/KH0503": 138.47866960153075,
+   "KH0097/KH0586": 131.86137050639894,
+   "KH0502/KH0514": 123.42935065958645,
+   "KH0192/KH0470": 94.7444015466121,
+   "KH0192/KH0469": 80.7684253882482
+  },
+  "pass": true
+ },
+ "sec": 22.3,
+ "gates": {
+  "G0_xlsx_mismatch": [],
+  "G1_partition_rate": 0.9986,
+  "G1_bad": [
+   "KH0521"
+  ],
+  "n_R5_masked": 2588
+ },
+ "named_presence": {
+  "KH0097": "ok",
+  "KH0586": "ok",
+  "KH0192": "ok",
+  "KH0470": "ok",
+  "KH0469": "ok",
+  "KH0502": "ok",
+  "KH0514": "ok",
+  "KH0491": "ok",
+  "KH0503": "ok"
+ },
+ "okr_arm": {
+  "stage1": {
+   "steps": [
+    {
+     "T": 79.17754364013672,
+     "new": 5,
+     "ci95": [
+      75.7012710571289,
+      79.7012710571289
+     ],
+     "new_pairs": [
+      "KH0097/KH0586",
+      "KH0192/KH0469",
+      "KH0192/KH0470",
+      "KH0491/KH0503",
+      "KH0502/KH0514"
+     ]
+    },
+    {
+     "T": 74.5151138305664,
+     "new": 0,
+     "ci95": [
+      74.5151138305664,
+      74.5151138305664
+     ],
+     "new_pairs": []
+    }
+   ],
+   "T_single_step": 79.17754364013672,
+   "T_final": 74.5151138305664,
+   "heldout_with_discovery": 8,
+   "heldout_n": 200,
+   "heldout_rate": 0.04,
+   "heldout_cp95": [
+    0.017424808994480595,
+    0.07729196822601608
+   ],
+   "calibrated": true,
+   "plants10_stepdown": 83,
+   "plants10_single": 82,
+   "power10": 0.415,
+   "power10_cp95": [
+    0.34593366818078025,
+    0.48662468561680267
+   ],
+   "plants5_stepdown": 0,
+   "plants5_single": 0,
+   "power5": 0.0,
+   "plants15_stepdown": 153,
+   "power15": 0.765,
+   "plants": 200,
+   "n_disc": 5,
+   "top12": [
+    {
+     "pair": "KH0491/KH0503",
+     "W": 138.479,
+     "rejected": true
+    },
+    {
+     "pair": "KH0097/KH0586",
+     "W": 131.861,
+     "rejected": true
+    },
+    {
+     "pair": "KH0502/KH0514",
+     "W": 123.429,
+     "rejected": true
+    },
+    {
+     "pair": "KH0192/KH0470",
+     "W": 94.744,
+     "rejected": true
+    },
+    {
+     "pair": "KH0192/KH0469",
+     "W": 80.768,
+     "rejected": true
+    },
+    {
+     "pair": "KH0323/KH0436",
+     "W": 74.515,
+     "rejected": false
+    },
+    {
+     "pair": "KH0492/KH0504",
+     "W": 72.439,
+     "rejected": false
+    },
+    {
+     "pair": "KH0034/KH0436",
+     "W": 59.237,
+     "rejected": false
+    },
+    {
+     "pair": "KH0068/KH0436",
+     "W": 55.412,
+     "rejected": false
+    },
+    {
+     "pair": "KH0034/KH0068",
+     "W": 52.546,
+     "rejected": false
+    },
+    {
+     "pair": "KH0068/KH0323",
+     "W": 51.587,
+     "rejected": false
+    },
+    {
+     "pair": "KH0034/KH0323",
+     "W": 51.587,
+     "rejected": false
+    }
+   ],
+   "nullmax_all_mean": 74.9474868774414,
+   "F0": {
+    "real_same": true,
+    "held0_same": true,
+    "held1_same": true,
+    "held2_same": true,
+    "held3_same": true,
+    "held4_same": true,
+    "pass": true
+   }
+  },
+  "stage2": [
+   {
+    "A": "KH0491",
+    "B": "KH0503",
+    "W": 138.479,
+    "matched": 15,
+    "V": 15,
+    "p2": 0.36336366363363665,
+    "null_mean": 14.4044,
+    "stage2": false,
+    "known": true,
+    "A_meta": {
+     "aliases": "UR255",
+     "museum": "Proyecto Arqueol\u00f3gico Incahuasi",
+     "mnum": "9228-13"
+    },
+    "B_meta": {
+     "aliases": "UR267A",
+     "museum": "Proyecto Arqueol\u00f3gico Incahuasi",
+     "mnum": "13092"
+    }
+   },
+   {
+    "A": "KH0097",
+    "B": "KH0586",
+    "W": 131.861,
+    "matched": 13,
+    "V": 89,
+    "p2": 9.999000099990002e-05,
+    "null_mean": 50.9328,
+    "stage2": true,
+    "known": false,
+    "A_meta": {
+     "aliases": "UR1084, AS084",
+     "museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro)",
+     "mnum": "71.1930.19.470"
+    },
+    "B_meta": {
+     "aliases": "HP055",
+     "museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa",
+     "mnum": "MNAAHP 29934"
+    }
+   },
+   {
+    "A": "KH0502",
+    "B": "KH0514",
+    "W": 123.429,
+    "matched": 12,
+    "V": 13,
+    "p2": 9.999000099990002e-05,
+    "null_mean": 10.2257,
+    "stage2": true,
+    "known": true,
+    "A_meta": {
+     "aliases": "UR266",
+     "museum": "Proyecto Arqueol\u00f3gico Incahuasi",
+     "mnum": "13829"
+    },
+    "B_meta": {
+     "aliases": "UR275",
+     "museum": "Proyecto Arqueol\u00f3gico Incahuasi",
+     "mnum": "13836-2014"
+    }
+   },
+   {
+    "A": "KH0192",
+    "B": "KH0470",
+    "W": 94.744,
+    "matched": 14,
+    "V": 37,
+    "p2": 9.999000099990002e-05,
+    "null_mean": 12.6707,
+    "stage2": true,
+    "known": false,
+    "A_meta": {
+     "aliases": "UR1175, AS175",
+     "museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum)",
+     "mnum": "VA42518"
+    },
+    "B_meta": {
+     "aliases": "UR233",
+     "museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum)",
+     "mnum": "VA63038(B)"
+    }
+   },
+   {
+    "A": "KH0192",
+    "B": "KH0469",
+    "W": 80.768,
+    "matched": 15,
+    "V": 36,
+    "p2": 9.999000099990002e-05,
+    "null_mean": 13.2567,
+    "stage2": true,
+    "known": false,
+    "A_meta": {
+     "aliases": "UR1175, AS175",
+     "museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum)",
+     "mnum": "VA42518"
+    },
+    "B_meta": {
+     "aliases": "UR232",
+     "museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum)",
+     "mnum": "VA63038(A)"
+    }
+   }
+  ],
+  "note": "descriptive only (K086 convention); no verdict attaches"
+ }
+}

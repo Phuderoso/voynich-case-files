@@ -1,0 +1,123 @@
+A0 {'leaders': 2763, 'distinct': 606, 'n_elig': 433, 'published': {'KH0491/KH0503': 138.47866960153075, 'KH0097/KH0586': 131.86137050639894, 'KH0502/KH0514': 123.42935065958645, 'KH0192/KH0470': 94.7444015466121, 'KH0192/KH0469': 80.7684253882482}, 'reproduced': {'KH0491/KH0503': 138.47866960153075, 'KH0097/KH0586': 131.86137050639894, 'KH0502/KH0514': 123.42935065958645, 'KH0192/KH0470': 94.7444015466121, 'KH0192/KH0469': 80.7684253882482}, 'pass': True}
+KFG parsed 694 G1 bad 1 G0 bad 0 0.9
+KFG null 100 1.8
+KFG null 200 2.6
+KFG null 300 3.4
+KFG null 400 4.1
+KFG null 500 4.9
+KFG null 600 5.7
+KFG null 700 6.6
+KFG null 800 7.4
+KFG null 900 8.2
+KFG null 1000 8.9
+KFG F0 fast==direct {'real_same': True, 'held0_same': True, 'held1_same': True, 'held2_same': True, 'held3_same': True, 'held4_same': True, 'pass': True}
+KFG stage1 {"steps": [{"T": 78.31818389892578, "new": 5, "ci95": [75.83197784423828, 82.295654296875], "new_pairs": ["KH0097/KH0586", "KH0192/KH0469", "KH0192/KH0470", "KH0491/KH0503", "KH0502/KH0514"]}, {"T": 73.71337127685547, "new": 0, "ci95": [73.71337127685547, 73.71337127685547], "new_pairs": []}], "T_single_step": 78.31818389892578, "T_final": 73.71337127685547, "heldout_with_discovery": 14, "heldout_n": 200, "heldout_rate": 0.07, "heldout_cp95": [0.038795570429562824, 0.11465973353711054], "calibrated": true, "plants10_stepdown": 73, "plants10_single": 73, "power10": 0.365, "power10_cp95": [0.29823342636701194, 0.4358340297899972], "plants5_stepdown": 0, "plants5_single": 0, "power5": 0.0, "plants15_stepdown": 147, "power15": 0.735, "plants": 200, "n_disc": 5, "top12": [{"pair": "KH0491/KH0503", "W": 139.385, "rejected": true}, {"pair": "KH0097/KH0586", "W": 134.741, "rejected": true}, {"pair": "KH0502/KH0514", "W": 126.525, "rejected": true}, {"pair": "KH0192/KH0470", "W": 95.546, "rejected": true}, {"pair": "KH0192/KH0469", "W": 81.222, "rejected": true}, {"pair": "KH0323/KH0436", "W": 73.713, "rejected": false}, {"pair": "KH0492/KH0504", "W": 72.66, "rejected": false}, {"pair": "KH0034/KH0436", "W": 67.08, "rejected": false}, {"pair": "KH0034/KH0323", "W": 62.373, "rejected": false}, {"pair": "KH0269/KH0692", "W": 56.567, "rejected": false}, {"pair": "KH0068/KH0436", "W": 54.803, "rejected": false}, {"pair": "KH0034/KH0068", "W": 54.803, "rejected": false}], "nullmax_all_mean": 74.30126190185547, "F0": {"real_same": true, "held0_same": true, "held1_same": true, "held2_same": true, "held3_same": true, "held4_same": true, "pass": true}} 23.5
+KH0491 KH0503 139.385 15 0.16978302169783022 False
+KH0097 KH0586 134.741 89 9.999000099990002e-05 True
+KH0502 KH0514 126.525 13 9.999000099990002e-05 True
+KH0192 KH0470 95.546 37 9.999000099990002e-05 True
+KH0192 KH0469 81.222 36 9.999000099990002e-05 True
+{
+ "pipeline_ok": true,
+ "positive_controls": {
+  "KH0097/KH0586": true,
+  "KH0192/KH0470": true,
+  "KH0192/KH0469": true
+ },
+ "named": {
+  "KH0097/KH0586": {
+   "W": 134.74115493795688,
+   "stage1": true,
+   "stage2": true
+  },
+  "KH0192/KH0470": {
+   "W": 95.54580622330683,
+   "stage1": true,
+   "stage2": true
+  },
+  "KH0192/KH0469": {
+   "W": 81.22220345240358,
+   "stage1": true,
+   "stage2": true
+  },
+  "KH0502/KH0514": {
+   "W": 126.52508815486985,
+   "stage1": true,
+   "stage2": true
+  },
+  "KH0491/KH0503": {
+   "W": 139.38523132027132,
+   "stage1": true,
+   "stage2": false
+  }
+ },
+ "target_verdict": "CONFIRMED under the step-down stage 1 (K086)",
+ "KH0491_KH0503_verdict": "stage 1 only",
+ "confirmed_new_candidates": [],
+ "power_gate_ok": false,
+ "no_new_pair_reading": "no new pairs, NOT TESTABLE for absence (power gate failed)",
+ "edge": {
+  "KH0097/KH0586": {
+   "W": 134.74115493795688,
+   "bar": 78.31818389892578,
+   "ci95": [
+    75.83197784423828,
+    82.295654296875
+   ],
+   "above_ci": true,
+   "inside_ci": false
+  },
+  "KH0192/KH0470": {
+   "W": 95.54580622330683,
+   "bar": 78.31818389892578,
+   "ci95": [
+    75.83197784423828,
+    82.295654296875
+   ],
+   "above_ci": true,
+   "inside_ci": false
+  },
+  "KH0192/KH0469": {
+   "W": 81.22220345240358,
+   "bar": 78.31818389892578,
+   "ci95": [
+    75.83197784423828,
+    82.295654296875
+   ],
+   "above_ci": false,
+   "inside_ci": true
+  },
+  "KH0502/KH0514": {
+   "W": 126.52508815486985,
+   "bar": 78.31818389892578,
+   "ci95": [
+    75.83197784423828,
+    82.295654296875
+   ],
+   "above_ci": true,
+   "inside_ci": false
+  },
+  "KH0491/KH0503": {
+   "W": 139.38523132027132,
+   "bar": 78.31818389892578,
+   "ci95": [
+    75.83197784423828,
+    82.295654296875
+   ],
+   "above_ci": true,
+   "inside_ci": false
+  }
+ }
+}
+KFG-rep null 100 27.8
+KFG-rep null 200 28.6
+KFG-rep null 300 29.6
+KFG-rep null 400 30.4
+KFG-rep null 500 31.2
+KFG-rep null 600 31.9
+KFG-rep null 700 32.7
+KFG-rep null 800 33.5
+KFG-rep null 900 34.3
+KFG-rep null 1000 35.2
+REP {"steps": [{"T": 82.29116821289062, "new": 4, "ci95": [81.87612915039062, 82.87612915039062], "new_pairs": ["KH0097/KH0586", "KH0192/KH0470", "KH0491/KH0503", "KH0502/KH0514"]}, {"T": 73.71337127685547, "new": 1, "ci95": [73.71337127685547, 73.71337127685547], "new_pairs": ["KH0192/KH0469"]}, {"T": 73.71337127685547, "new": 0, "ci95": [73.71337127685547, 73.71337127685547], "new_pairs": []}], "rejected": ["KH0097/KH0586", "KH0192/KH0469", "KH0192/KH0470", "KH0491/KH0503", "KH0502/KH0514"], "same_rejections": true}
+DONE 37.0
