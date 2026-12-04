@@ -91,6 +91,8 @@ Wrong sign 0/80. Caveat: neutralcol rejects 6.6 % at 0.05 and its positive tail 
 
 **Not claimed.** No meaning, no language, no claim that the slots are phonetic. No natural-language comparator was run.
 
+**Addendum (C144, 2026-12-03).** The same r_sym on Latin spelling (letters as units, Caesar and Descartes) is +0.30 and +0.28, the size of Voynich's +0.27. So SYMMETRIC here is ordinary alphabetic behaviour, not a sign of slots or of non-language. The numbers above are unchanged; only this reading is added. See [C144](C144-multislot.md) §9.
+
 Seeds used 11972–11979; next free **11980**.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
