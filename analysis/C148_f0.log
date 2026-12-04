@@ -1,0 +1,90 @@
+{
+ "F0_1_hand": {
+  "T1": 1.6666666666666667,
+  "hand": 1.6666666666666667,
+  "n_within": 1,
+  "ok": true
+ },
+ "F0_2_strata": {
+  "strata": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   [
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  ],
+  "kept": true,
+  "chi2_p_uniform": 0.18925499772356782,
+  "ok": true
+ },
+ "F0_3_exact": {
+  "n_perms": 36,
+  "exact_tail": 0.2222222222222222,
+  "mc_p_up": 0.21943902804859758,
+  "ok": true
+ },
+ "F0_4_generators": {
+  "runs": {
+   "neutral": {
+    "words": 3000,
+    "eligible_pairs": 37,
+    "within_pairs": 3
+   },
+   "neutralcol": {
+    "words": 3000,
+    "eligible_pairs": 61,
+    "within_pairs": 7
+   },
+   "neutralfreq": {
+    "words": 3000,
+    "eligible_pairs": 39,
+    "within_pairs": 2
+   },
+   "neutralpage": {
+    "words": 3000,
+    "eligible_pairs": 42,
+    "within_pairs": 3
+   },
+   "within50n": {
+    "words": 3000,
+    "eligible_pairs": 45,
+    "within_pairs": 2
+   },
+   "within71n": {
+    "words": 3000,
+    "eligible_pairs": 46,
+    "within_pairs": 2
+   },
+   "order50n": {
+    "words": 3000,
+    "eligible_pairs": 43,
+    "within_pairs": 4
+   },
+   "randslot50n": {
+    "words": 3000,
+    "eligible_pairs": 43,
+    "within_pairs": 3
+   }
+  },
+  "ok": true
+ },
+ "F0": true
+} [1.0s]
