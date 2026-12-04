@@ -1,0 +1,157 @@
+{
+ "F0_1_hand": {
+  "T1": 1.6666666666666667,
+  "hand": 1.6666666666666667,
+  "ok": true
+ },
+ "F0_2_strata": {
+  "strata_match": [
+   true,
+   true,
+   true
+  ],
+  "kept": true,
+  "joint_cells": 144,
+  "joint_expected": 144,
+  "chi2_p_joint": 0.27301990474765575,
+  "ok": true
+ },
+ "F0_3_exact": {
+  "fixtures": {
+   "generic": {
+    "T": -0.8838562740084676,
+    "exact_p_up": 1.0,
+    "mc_p_up": 1.0,
+    "se": 0.0,
+    "exact_nan": 0,
+    "mc_nan": 0,
+    "distinct_values": 9,
+    "chi2_p_full": 0.6614329341569583,
+    "max_tail_dev_in_se": 1.1450000000000071,
+    "unmatched_mc": 0,
+    "ok": true
+   },
+   "nan": {
+    "T": -0.6166666666666667,
+    "exact_p_up": 1.0,
+    "mc_p_up": 1.0,
+    "se": 0.0,
+    "exact_nan": 24,
+    "mc_nan": 13427,
+    "distinct_values": 4,
+    "chi2_p_full": 0.553183281372873,
+    "max_tail_dev_in_se": 1.4050000000000118,
+    "unmatched_mc": 0,
+    "ok": true
+   },
+   "ties": {
+    "T": 0.3269230769230769,
+    "exact_p_up": 0.3333333333333333,
+    "mc_p_up": 0.3391830408479576,
+    "se": 0.0033333333333333335,
+    "exact_nan": 0,
+    "mc_nan": 0,
+    "distinct_values": 5,
+    "chi2_p_full": 0.14481427431863056,
+    "max_tail_dev_in_se": 2.0649673120899563,
+    "unmatched_mc": 0,
+    "ok": true
+   }
+  },
+  "ok": true
+ },
+ "F0_4_generators": {
+  "runs": {
+   "neutral": {
+    "words": 3000,
+    "eligible_pairs": 43,
+    "within_pairs": 2
+   },
+   "neutralcol": {
+    "words": 3000,
+    "eligible_pairs": 57,
+    "within_pairs": 5
+   },
+   "neutralfreq": {
+    "words": 3000,
+    "eligible_pairs": 42,
+    "within_pairs": 2
+   },
+   "neutralpage": {
+    "words": 3000,
+    "eligible_pairs": 39,
+    "within_pairs": 2
+   },
+   "within50n": {
+    "words": 3000,
+    "eligible_pairs": 43,
+    "within_pairs": 2
+   },
+   "within71n": {
+    "words": 3000,
+    "eligible_pairs": 43,
+    "within_pairs": 2
+   },
+   "orderfwd2n": {
+    "words": 3000,
+    "eligible_pairs": 47,
+    "within_pairs": 2
+   },
+   "randslot50n": {
+    "words": 3000,
+    "eligible_pairs": 37,
+    "within_pairs": 2
+   },
+   "neutralslot": {
+    "words": 3000,
+    "eligible_pairs": 50,
+    "within_pairs": 3
+   },
+   "neutralcurrier": {
+    "words": 3000,
+    "eligible_pairs": 39,
+    "within_pairs": 2
+   },
+   "slotgrammar": {
+    "words": 2997,
+    "eligible_pairs": 48,
+    "within_pairs": 7
+   }
+  },
+  "ok": true
+ },
+ "F0_5_gstrata": {
+  "s3": {
+   "distinct_sets_per_stratum": [
+    6,
+    4,
+    5
+   ],
+   "distinct_graphs_lower_bound": 19703,
+   "draws": 20000,
+   "ok": true
+  },
+  "s4": {
+   "distinct_sets_per_stratum": [
+    5,
+    4,
+    4,
+    4
+   ],
+   "distinct_graphs_lower_bound": 19527,
+   "draws": 20000,
+   "ok": true
+  },
+  "s2": {
+   "distinct_sets_per_stratum": [
+    9,
+    6
+   ],
+   "distinct_graphs_lower_bound": 20000,
+   "draws": 20000,
+   "ok": true
+  },
+  "ok": true
+ },
+ "F0": true
+}
