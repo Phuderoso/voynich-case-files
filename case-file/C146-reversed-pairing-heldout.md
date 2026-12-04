@@ -58,3 +58,46 @@ Same statistic by Currier language within each cell (R 2,000); per-quire **point
 **Amendment.** Plants now start from a **null draw**: the real p/f labels are permuted inside each page × top-line block (the page-block null itself), and only then is a fraction φ of left contexts replaced by donors. Everything else in §3 stays (Δ_full 0.0356, Δ_half 0.0178, donors from the other half, thresholds, seeds 11997–11999, R = 399, 200 plants). The FPR gate, G-DIR, the null, Holm, the labels and the decision rule are untouched. If Δ_full cannot be reached at φ = 1 in a cell, G-POW fails for that cell as registered. New tool sha256 `fcc9c38bd44d8d193635e7f0b30e22f06d457943e3406c12a9b284e409acfad4`. Gates re-run once on this version as v2; v1 is not overwritten.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## 8. Results (run 2026-12-04, ~04:50–05:05 PT America/Vancouver; prereg ef1b573, Amendment 1 0a8b169, tool sha256 `fcc9c38b…`; no amendment after the gates)
+Gates v2 took 18 s, the real stage 1 s, with no crash. Files: [C146_gates.json](../analysis/C146_gates.json), [C146_gates.log](../analysis/C146_gates.log), [C146_real.json](../analysis/C146_real.json), [C146_real.log](../analysis/C146_real.log), [C146_results.json](../analysis/C146_results.json), [C146_SHA256SUMS](../analysis/C146_SHA256SUMS); v1 gates kept as `*_v1.*`.
+
+**Sizes** (p / f / ke / te, pages): ZL3b odd 322 / 141 / 1,595 / 540, 110 pages; ZL3b even 624 / 173 / 1,964 / 873, 75 pages; IT2a odd 321 / 147 / 1,592 / 536; IT2a even 620 / 179 / 1,945 / 874.
+
+**Gates (v2)**
+
+| gate | ZL3b odd | ZL3b even | IT2a odd | IT2a even | bar |
+|---|---|---|---|---|---|
+| G-FPR-PAGE, D tail (rej. at 0.05 / 1000; CP95) | 50 (0.037–0.065) | 49 (0.037–0.064) | 44 (0.032–0.059) | 44 (0.032–0.059) | ≤ 75 |
+| G-FPR-PAGE, anti tail (CP95) | 52 (0.039–0.068) | 50 (0.037–0.065) | 52 (0.039–0.068) | 55 (0.042–0.071) | ≤ 75 |
+| calibration: φ for Δ_full 0.0356 (gain at φ) | 1.00 (0.0354, **not reached**) | 1.00 (0.0320, **not reached**) | 0.87 (0.0356) | 1.00 (0.0336, **not reached**) | reached |
+| G-POW at Δ_full (0.0125 / 200; 0.05) | 176 (193) | 140 (168) | 166 (185) | 169 (194) | ≥ 160 |
+| power at Δ_half 0.0178 (0.0125 / 200; 0.05) | 70 (116) | 37 (81) | 54 (102) | 61 (109) | — |
+| G-DIR forward plant in the D tail (0.05 / 200; anti tail) | 0 (198) | 0 (166) | 0 (190) | 0 (192) | ≤ 20 |
+| **gates** | FPR ✓ POW ✗ DIR ✓ | FPR ✓ POW ✗ DIR ✓ | FPR ✓ POW ✓ DIR ✓ | FPR ✓ POW ✗ DIR ✓ | |
+
+G-FPR-PAGE passes everywhere with the exact size 4.4–5.5 % in both tails: the page-block null is calibrated for these clustered labels, which is what the C145 within-stratum null was not. G-POW fails by its registered rule in three cells, because Δ_full is not reached at φ = 1 (gains 0.0354, 0.0320, 0.0336; the first and third are within calibration noise of 0.0356, and ZL3b even also has power 140 < 160). Per §4 that only matters for a *non-significant* cell; no cell is non-significant, so no label depends on it. I did not relax the rule.
+
+**Primary (R 10,000; Holm over 4; H1: D > 0)**
+
+| cell | D | null mean ± sd (z) | p (D tail) | p_anti | Holm | cell label |
+|---|---|---|---|---|---|---|
+| ZL3b odd | +0.0091 | −0.0033 ± 0.0054 (+2.32) | 0.0102 | 0.990 | 0.0204 | **REPLICATED** |
+| ZL3b even | +0.0554 | +0.0034 ± 0.0106 (+4.92) | 0.0001 (floor) | 1.0 | 0.0004 | **REPLICATED** |
+| IT2a odd | +0.0115 | −0.0012 ± 0.0064 (+1.98) | 0.0238 | 0.976 | 0.0238 | **REPLICATED** |
+| IT2a even | +0.0500 | +0.0005 ± 0.0104 (+4.75) | 0.0001 (floor) | 1.0 | 0.0004 | **REPLICATED** |
+
+**Overall label: REPLICATED** (all four cells, both halves, both transcriptions). No ANTI-ALIGNED flag (p_anti ≥ 0.97 everywhere).
+
+**What the number does and does not say.**
+- **Sign: carried by both halves.** D is positive in both halves of both transcriptions, and each Holm p is under 0.05. The pooled whole manuscript gives D +0.0313 (ZL3b) and +0.0309 (IT2a), the C145 values exactly (a reference only: same data, same direction, not a test).
+- **Size: not the same in the two halves.** Above the null mean, the odd half carries D ≈ +0.012 and the even half ≈ +0.052 (ZL3b; IT2a +0.013 and +0.050). Against the planted levels, the odd half sits below the half-size plant (Δ_half 0.0178) and the even half above the C145 size (0.0356). The odd-half Holm p's (0.020, 0.024) are real but not far inside the bar. The reversed pairing replicates in sign and significance, **not in strength**.
+- **Which side drives it** (descriptive, not registered by component; the C145 JSD components are the same objects). ZL3b odd: P is nearer te (JSD to ke 0.046, to te 0.037) while F is nearly equidistant (0.0551 to ke, 0.0552 to te), so the odd half is a p~t signal only. ZL3b even: F is far nearer ke (0.058 against 0.110 to te) and P is only slightly nearer te (0.034 / 0.031), so the even half is mostly an f~k signal. IT2a gives the same shape (odd: P 0.048 / 0.046, F 0.057 / 0.065; even: P 0.040 / 0.024, F 0.071 / 0.106). So the two halves of the reversed pairing are not made of the same two ingredients.
+- **Concentration (descriptive).** In ZL3b even, Currier B alone gives D +0.060 (p_D 0.0005) and A +0.012 (0.25); in odd, B +0.012 (0.013) and A +0.003 (0.086). Per-quire point estimates (plug-in, no p; only quires with ≥ 10 p and ≥ 10 f): even half D +0.009, F +0.008, H +0.032, N +0.132, T +0.069; odd half C +0.026, E +0.007, G +0.002, M +0.020, O −0.011, Q +0.001 (ZL3b). Quire T (Q20) holds 387 of the 624 even-half p, N 77. The even half is largely quire T, and the odd half's one clear negative is O. A leave-T-out check was **not registered** and was not run; it is the obvious next question.
+- **Blindness.** The even-half direction was already glimpsed in v1 (Amendment 1), and the whole manuscript was seen in C145, so this is a split replication, not a fresh discovery (§0.1).
+- **Codicology (news, outside the data).** Layfield & Davis (Digital Medievalist, 19 Oct 2026) argue that the codex may be a stack of loose singulion bifolia, with a reordered Q13 and Q20 scoring higher. The split uses the *current* quire letters, a physical label that stays an external rule, but if the gatherings are not what the letters say, "odd vs even quire" is a split by shelf-mark, not by scribal unit. It still cuts the manuscript without looking at the counts, which is what the design needs.
+
+**Reading.** The left-neighbour reversal found post hoc in C145 is **not an artefact of one half of the manuscript**: its sign and significance reproduce in both halves of an external quire split, in two transcriptions, under a page-block null that passes its false-positive gate. It does not show that p *means* t or f *means* k, that the pattern was not selected, or anything about meaning; it is compatible with a purely graphic or positional behaviour of the two gallows (p and f like the contexts that t and k like, respectively). Strength differs by half (even ≈ 4× odd), and the even half is dominated by one quire.
+**Open:** leave-quire-T-out and leave-one-quire-out registered checks; the same split on a *different* statistic (right contexts, given a page-block null that passes G-FPR-PAGE there); the planted `kech` → `pch` test of Pelling's reading.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
