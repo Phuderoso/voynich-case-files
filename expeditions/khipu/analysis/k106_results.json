@@ -1,0 +1,199 @@
+{
+ "cycle": "K106",
+ "controls": {
+  "C1": {
+   "okr": "KH0616",
+   "inv": "JC009",
+   "evidence_class": "E1_similar_field",
+   "url": "https://www.khipufieldguide.com/catalog/KH0616.html",
+   "status": 200,
+   "retrieved": true,
+   "names_partner": true,
+   "quote": "Similar Khipu: Previous (KH0620) Next (KH0618) K",
+   "reciprocal": {
+    "url": "https://www.khipufieldguide.com/catalog/KH0620.html",
+    "status": 200,
+    "quote": "Similar Khipu: Previous (KH0612) Next (KH0616) K",
+    "decides": false
+   },
+   "passed": true
+  },
+  "C2": {
+   "okr": "KH0502",
+   "inv": "UR266",
+   "evidence_class": "E2_publication_match",
+   "url": "https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S1045663500008786/resource/name/S1045663500008786sup001.pdf",
+   "status": 200,
+   "sha256": "bc0fa9cec325d58468f8fc7e6fdc4766603166a996959de54859c38f14a7c977",
+   "retrieved": true,
+   "names_partner": true,
+   "quote": "13 #13829 266 U.E. 12 129 of fixed value '47.' Matches UR 275.",
+   "quote_partner_row": "25 #13836 275 U.E. 19 112 Repetition of fixed value '47'. Matches UR266.",
+   "kfg_page": {
+    "url": "https://www.khipufieldguide.com/catalog/KH0502.html",
+    "status": 200,
+    "names_partner": false,
+    "quote": "Similar Khipu: Previous (KH0463) Next (KH0381) K"
+   },
+   "passed": true
+  }
+ },
+ "sources": [
+  {
+   "evidence_class": "E1_similar_field",
+   "url": "https://www.khipufieldguide.com/catalog/KH0450.html",
+   "retrieved": true,
+   "status": 200,
+   "subjects": [
+    "KH0450"
+   ],
+   "labels": {
+    "KH0450": "not_mentioned"
+   },
+   "quote": "Similar Khipu: Previous (KH0437) Next (KH0347) K",
+   "control_passed": true
+  },
+  {
+   "evidence_class": "E1_similar_field",
+   "url": "https://www.khipufieldguide.com/catalog/KH0682.html",
+   "retrieved": true,
+   "status": 200,
+   "subjects": [
+    "KH0682"
+   ],
+   "labels": {
+    "KH0682": "not_mentioned"
+   },
+   "quote": "Similar Khipu: Previous (KH0058) Next (KH0321) K",
+   "control_passed": true
+  },
+  {
+   "evidence_class": "E2_publication_match",
+   "url": "https://www.khipufieldguide.com/catalog/KH0450.html (notes + bibliography)",
+   "retrieved": true,
+   "status": 200,
+   "subjects": [
+    "KH0450"
+   ],
+   "labels": {
+    "KH0450": "not_mentioned"
+   },
+   "quote": "Bibliography: Urton 1994 (Baessler-Archiv 42), Urton 2014 (Quipus de Pachacamac), Urton 2017 (Inka History in Knots); no notes field; no other khipu named",
+   "control_passed": true
+  },
+  {
+   "evidence_class": "E2_publication_match",
+   "url": "https://www.khipufieldguide.com/catalog/KH0682.html (notes + bibliography)",
+   "retrieved": true,
+   "status": 200,
+   "subjects": [
+    "KH0682"
+   ],
+   "labels": {
+    "KH0682": "not_mentioned"
+   },
+   "quote": "This khipu is one of 10 sewn onto a black fabric backing. There is no evidence to indicate that the 10 khipus were originally part of the same artifact, and they are thus recorded separately.",
+   "control_passed": true
+  },
+  {
+   "evidence_class": "E2_publication_match",
+   "url": "KFG per-khipu Excel ChangeLog (pinned KFG store 582e548d…, same bytes as live 2026-12-03)",
+   "retrieved": true,
+   "status": 200,
+   "subjects": [
+    "KH0450",
+    "KH0682"
+   ],
+   "labels": {
+    "KH0450": "not_mentioned",
+    "KH0682": "not_mentioned"
+   },
+   "quote": "KH0450: 11 rows (museum number VA42508(A)→VA42513; register changes p44, p72, p96, p154, p165); KH0682: 4 rows (attachment U, group spacing); none names another khipu",
+   "control_passed": true
+  },
+  {
+   "evidence_class": "E2_publication_match",
+   "url": "web search: \"UR212\" \"MM008\" khipu",
+   "retrieved": true,
+   "status": 200,
+   "subjects": [
+    "KH0450",
+    "KH0682"
+   ],
+   "labels": {
+    "KH0450": "not_mentioned",
+    "KH0682": "not_mentioned"
+   },
+   "quote": "first page: KFG image-browser / fieldmark index pages listing both ids among all khipus; no pairing statement",
+   "control_passed": true
+  },
+  {
+   "evidence_class": "E2_publication_match",
+   "url": "web search: KH0450 KH0682 khipu",
+   "retrieved": true,
+   "status": 200,
+   "subjects": [
+    "KH0450",
+    "KH0682"
+   ],
+   "labels": {
+    "KH0450": "not_mentioned",
+    "KH0682": "not_mentioned"
+   },
+   "quote": "first page: the two KFG catalogue pages and their pendant-sum fieldmark pages, separately; no pairing statement",
+   "control_passed": true
+  },
+  {
+   "evidence_class": "E2_publication_match",
+   "url": "web search: \"VA42513\" \"IVc 366\" quipu",
+   "retrieved": true,
+   "status": 200,
+   "subjects": [
+    "KH0450",
+    "KH0682"
+   ],
+   "labels": {
+    "KH0450": "not_mentioned",
+    "KH0682": "not_mentioned"
+   },
+   "quote": "first page: generic quipu pages (Wikipedia, Smithsonian); no record of either object",
+   "control_passed": true
+  }
+ ],
+ "subjects": {
+  "KH0450": {
+   "label": "not_mentioned",
+   "by_class": {
+    "E1_similar_field": "not_mentioned",
+    "E2_publication_match": "not_mentioned"
+   }
+  },
+  "KH0682": {
+   "label": "not_mentioned",
+   "by_class": {
+    "E1_similar_field": "not_mentioned",
+    "E2_publication_match": "not_mentioned"
+   }
+  }
+ },
+ "pair_label": "not_mentioned",
+ "label_counts_source_x_subject": {
+  "already_paired": 0,
+  "mentioned_other_match": 0,
+  "method_excluded": 0,
+  "not_mentioned": 12,
+  "source_missing": 0
+ },
+ "n_sources": 8,
+ "descriptive": {
+  "block_positions_kfg": {
+   "KH0450": "p6–p12 (group-level untouched by the 2025-12-22 register changes at p44, p72, p96, p154, p165)",
+   "KH0682": "p16–p22 (second group, pendants 11–25; only spacing changed 2026-01-11)"
+  },
+  "kfg_similar_field_weak": "As in K052, the KFG 'Similar Khipu' field of the published match KH0502·KH0514 does not list its partner, so E1 silence is weak evidence.",
+  "unread_publications": "Not retrieved this cycle (books/thesis, outside the registered source list): Nordenskiöld 1925 'The Secret of the Peruvian Quipus' (p.3), Medrano 2021 'Quipus: Mil años…' pp.104–108, Medrano 2022 St Andrews PhD pp.81, 122, 124–150 (KH0682); Urton 1994, 2014, 2017 (KH0450). A pairing could exist there; the label covers only the registered sources.",
+  "collection_history": "KH0682 is on the IVc.366.03 tarp (ten khipus, 'probably collected by Eduard Gaffron', mounted under Nordenskiöld's direction in 1925; KFG says no evidence the ten were one artefact). No retrieved source links Gaffron's lot to the Berlin Pachacamac khipus; nothing asserted."
+ },
+ "failed_attempts": [],
+ "notes": "Reads done 2026-12-04 ~13:47–13:55 PT after prereg b08f406."
+}
