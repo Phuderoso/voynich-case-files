@@ -67,17 +67,26 @@ def build_cells():
 CELLDATA = {}
 def Dstat(T, isP): return -T.C(isP)
 
+def block_scramble(c, rng):
+    """AMENDMENT 1: labels of a plant start as a NULL draw (permuted inside each page x top-line block), so the planted data carry
+    no real effect before planting; the real labels would already contain the effect under test."""
+    lab = c.isP.copy(); idx = {}
+    for i, s_ in enumerate(c.strata): idx.setdefault(s_, []).append(i)
+    for s_, ii in idx.items(): lab[ii] = lab[rng.permutation(ii)]
+    return lab
+
 def plant(c, phi, sign, rng):
-    """reversed (sign +1): P gets te-left donors, F gets ke-left donors; forward (-1) the opposite. Real labels/pages/strata kept.
-    Donors come from the OTHER quire half of the same transcription (never from this cell's own references, so no leakage);
-    the references are this cell's full ke/te sets."""
+    """reversed (sign +1): P gets te-left donors, F gets ke-left donors; forward (-1) the opposite. Page counts, pages and strata
+    are the real ones; the labels are first block-scrambled (Amendment 1). Donors come from the OTHER quire half of the same
+    transcription (no leakage); the references are this cell's full ke/te sets. Returns (Test, labels)."""
     o = CELLDATA[(c.name, 'even' if c.half == 'odd' else 'odd')]; dk, dt = o.ke, o.te
+    isP = block_scramble(c, rng)
     n = len(c.pfL); u = rng.random(n); pick = rng.random(n); ctx = list(c.pfL)
     for i in range(n):
         if u[i] < phi:
-            src = dt if bool(c.isP[i]) == (sign > 0) else dk
+            src = dt if bool(isP[i]) == (sign > 0) else dk
             ctx[i] = src[int(pick[i] * len(src))]
-    return c5.Test(ctx, c.strata, c.ke, c.te)
+    return c5.Test(ctx, c.strata, c.ke, c.te), isP
 
 def calibrate(ci, level, delta):
     c = CELLDATA[CELLS[ci]]
@@ -85,7 +94,8 @@ def calibrate(ci, level, delta):
         g = []
         for i in range(N_CAL):
             r0 = np.random.default_rng([S_CAL, ci, i]); r1 = np.random.default_rng([S_CAL, ci, i])
-            g.append(Dstat(plant(c, phi, +1, r1), c.isP) - Dstat(plant(c, 0.0, +1, r0), c.isP))
+            T1, l1 = plant(c, phi, +1, r1); T0, l0 = plant(c, 0.0, +1, r0)
+            g.append(Dstat(T1, l1) - Dstat(T0, l0))
         return float(np.mean(g))
     lo, hi = 0.0, 1.0
     if gain(1.0) < delta: return 1.0, gain(1.0), False
@@ -105,8 +115,8 @@ def _fpr_job(a):
 
 def _pow_job(a):
     ci, lev, phi, sign, rep = a; c = CELLDATA[CELLS[ci]]
-    T = plant(c, phi, sign, np.random.default_rng([S_POW, ci, lev, rep]))
-    obs = T.C(c.isP); nul = T.null(c.isP, R_GATE, np.random.default_rng([S_POW, ci, lev, rep, 1]))
+    T, isP = plant(c, phi, sign, np.random.default_rng([S_POW, ci, lev, rep]))
+    obs = T.C(isP); nul = T.null(isP, R_GATE, np.random.default_rng([S_POW, ci, lev, rep, 1]))
     return c5.pval_low(obs, nul), c5.pval(obs, nul)
 
 def cp95(k, n):
