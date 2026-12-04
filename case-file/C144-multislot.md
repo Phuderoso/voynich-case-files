@@ -73,3 +73,31 @@ Log: [analysis/C144_gates.log](../analysis/C144_gates.log); JSON [analysis/C144_
 **For later.** T1 needs a null exact under unequal unit spread (e.g., relabelling within frequency strata, or a calibrated α on a stored per-toy null with fresh validation toys). Tool: `stage_final_a1` in [tools/c144_multislot.py](../tools/c144_multislot.py) (A1 sha256 `1707d9c1…f31e18`).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+
+## 9. Results (A1; registered stages run 2026-12-03 ~20:41 PT, America/Vancouver; real 0.6 s, comparator 0.5 s)
+Logs: [real](../analysis/C144_real.log), [comparator](../analysis/C144_comparator.log), [final](../analysis/C144_final.log); JSON `C144_real.json` (every pair with its relation), `C144_comparator.json`, `C144_results.json`; hashes [analysis/C144_SHA256SUMS](../analysis/C144_SHA256SUMS).
+
+**Primary (17 units, C143-A1 pair values, RELABEL null 10,000).**
+| transcription | eligible pairs | within / ordered pairs | T1 (null mean, 95 %) | nominal p1 | **T2** (null mean, 95 %) | p2 | Holm (4) T2 |
+|---|---|---|---|---|---|---|---|
+| ZL3b | 82 | 10 / 26 | +1.871 (−0.004, 1.011) | 0.0026 | **+0.808** (−0.000, 0.468) | 0.0015 | **0.0060** |
+| IT2a | 82 | 10 / 26 | +1.763 (−0.004, 1.024) | 0.0035 | **+0.789** (+0.002, 0.452) | 0.0021 | **0.0063** |
+
+**Verdict.** Frozen: **NOT TESTABLE** (T1's FPR gate). Amendment 1: **T2 DETECTED** (between-slot order) in both transcriptions; **T1 NOT TESTABLE** (printed for description: within-slot pairs have mean s −3.33 against −1.46 for other pairs in ZL3b, −3.19 vs −1.43 in IT2a; its nominal p would survive a size of 8 %, but the rule makes it unreadable here).
+In plain words: in the token-level contact map, a glyph from an earlier Zattera slot is followed by a glyph from a later slot far more often than the reverse. T2 ≈ 0.8 means that over the 26 ordered pairs the forward O/E is on average about e^1.6 ≈ 5 times the backward O/E. Random relabellings of the same table reach 0.47 at their 95th percentile. The real T2 is also far above the certified plant (multi50 median 0.13). The plants are milder than the real map.
+
+**Secondary (ZL3b Currier A / B; Holm over its own 4 p-values; no verdict weight).** A (11,499 words, 59 pairs, 6 within / 18 ordered): T1 +1.595 (p 0.013), T2 +1.069 (p 0.0001). B (23,942 words, 77 pairs, 9 / 26): T1 +1.674 (p 0.0068), T2 +0.894 (p 0.0007). Holm: T2 A 0.0004, T2 B 0.0021, T1 B 0.014, T1 A 0.014. The order holds in both Currier languages (T1 inherits the FPR caveat).
+
+**Comparator (descriptive; Latin letters, 17 most frequent, phonological classes vowel / sonorant / obstruent fixed in §4).** Caesar *BG* I–IV (20,547 words): r_sym **+0.302** (p 0.0015), T1_phon **+2.22** (p 0.0001, 37 within pairs). Descartes *Meditationes* (20,834 words): r_sym **+0.284** (p 0.002), T1_phon **+2.15** (p 0.0002, 33 within). **Correction of emphasis for C143:** Voynich's r_sym (+0.27) has the same size as ordinary Latin spelling's (+0.28 to +0.30). So C143's SYMMETRIC result is what alphabetic spelling with vowel/consonant-type classes also gives. It says nothing special about slots, and it does not set Voynichese apart from language. C143's numbers stand; only this reading is added.
+
+**Descriptive, post hoc (no p).**
+- Within pairs eligible (10): o~y −2.66, o~a −4.08, d~l −1.11, d~r −2.78, d~s −1.76, ch~sh −2.43, l~r −2.26, k~t −6.44, k~p −5.17, t~p −4.59 (s = mean ln O/E of the two orders, ZL3b). Every one is shunned.
+- Ordered pairs against the table: 7 of 26 in both transcriptions: p<e (Stolfi's and Pelling's "p/f never followed by e"), and ch, sh, k, t, p, s against `i` (slot 9). In those six pairs, `i` directly after the gallows/bench/`s` is even rarer than `i` directly before them (in the text `i` mostly follows `a`, Zattera's slot 8, so slots 4–7 seldom touch slot 9 directly). That is where Zattera's linear table and the contact map disagree.
+- Leave-one-unit-out T2 (ZL3b) ranges +0.28 (without `a`) to +1.34. It stays positive whichever unit is removed.
+
+**What this does and does not mean.** Zattera's published slot order lines up with which glyph stands before which, at the token level, in both transcriptions and both Currier languages, much more than relabellings of the same table do. **This is not independent evidence for a slot grammar.** Zattera built his table from the word types of this same manuscript, so the test checks that the table and the token contact map agree; it cannot show the table was not fitted to the text. Within-slot avoidance (T1) could not be read under a calibrated null, and the comparator shows that kind of class-internal avoidance is ordinary in Latin spelling. No meaning, phonetics or language is claimed.
+
+Seeds used 11980–11983; next free **11984**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

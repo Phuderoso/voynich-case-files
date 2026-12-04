@@ -1,0 +1,48 @@
+{
+ "frozen_verdict": "NOT TESTABLE (G_FPR T1 81/1000, G_FPR_COL T1 72/1000; bar 70)",
+ "verdict_A1": {
+  "T1": "NOT TESTABLE (descriptive only)",
+  "T2": "DETECTED"
+ },
+ "holm": {
+  "ZL3b_T2": 0.0059994000599940004,
+  "IT2a_T2": 0.006299370062993701,
+  "ZL3b_T1": 0.006299370062993701,
+  "IT2a_T1": 0.006299370062993701
+ },
+ "T1": {
+  "ZL3b": 1.8706816066740601,
+  "IT2a": 1.7632789411872198
+ },
+ "p1": {
+  "ZL3b": 0.0025997400259974,
+  "IT2a": 0.0034996500349965005
+ },
+ "T2": {
+  "ZL3b": 0.8080929583163717,
+  "IT2a": 0.7885339488078965
+ },
+ "p2": {
+  "ZL3b": 0.0014998500149985001,
+  "IT2a": 0.0020997900209979003
+ },
+ "n_ordered": {
+  "ZL3b": 26,
+  "IT2a": 26
+ },
+ "n_within": {
+  "ZL3b": 10,
+  "IT2a": 10
+ },
+ "gates": {
+  "G_POW_MULTI": true,
+  "G_POW_T1": true,
+  "G_SPEC_T2": true,
+  "G_POW_T2": true,
+  "G_SPEC_T1": true,
+  "G_FPR": false,
+  "G_FPR_COL": false,
+  "G_SPEC_RAND": true
+ },
+ "G_LOW": true
+}
