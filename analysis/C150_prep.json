@@ -1,0 +1,42 @@
+{
+ "ZL3b": {
+  "n_P": 946,
+  "n_F": 314,
+  "n_ke": 3559,
+  "n_te": 1413,
+  "pages": 185,
+  "K": 9,
+  "blocks": 285,
+  "mixed_blocks": 133,
+  "tokens_in_mixed": 943,
+  "informative_frac": 0.7484,
+  "words": 34857,
+  "dropped_tokens": 212,
+  "excluded_first_word": {
+   "f": 39,
+   "k": 152,
+   "p": 347,
+   "t": 199
+  }
+ },
+ "IT2a": {
+  "n_P": 941,
+  "n_F": 326,
+  "n_ke": 3537,
+  "n_te": 1410,
+  "pages": 185,
+  "K": 10,
+  "blocks": 285,
+  "mixed_blocks": 135,
+  "tokens_in_mixed": 984,
+  "informative_frac": 0.7766,
+  "words": 34411,
+  "dropped_tokens": 80,
+  "excluded_first_word": {
+   "f": 41,
+   "k": 155,
+   "p": 351,
+   "t": 218
+  }
+ }
+}
