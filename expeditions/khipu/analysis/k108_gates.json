@@ -1,0 +1,3248 @@
+{
+ "cycle": "K108",
+ "tool_sha": "3fd3ac054804da8ab79a00ee3701e2e54de0efbda76a85b1a7d0a731e26e342b",
+ "margins": {
+  "hand_counts_holdout": {
+   "O": 286,
+   "A": 140
+  },
+  "hand_counts_hit_bearing": {
+   "A": 17,
+   "O": 20
+  },
+  "P1_informative_strata": {
+   "Museo Nacional de Arqueología, Antropología e Historia del Perú": {
+    "n": 3,
+    "A": 1
+   },
+   "Museum für Völkerkunde (Ethnologische Museum)": {
+    "n": 5,
+    "A": 2
+   },
+   "American Museum of Natural History": {
+    "n": 3,
+    "A": 1
+   }
+  },
+  "P1_khipus_in_informative": 11,
+  "P1_khipus_known_hand": 37,
+  "P2_informative_strata": {
+   "American Museum of Natural History": {
+    "n": 15,
+    "A": 2
+   },
+   "Peabody Museum, Harvard University": {
+    "n": 8,
+    "A": 5
+   },
+   "Museo Nacional de Arqueología, Antropología e Historia del Perú": {
+    "n": 26,
+    "A": 7
+   },
+   "Museo Amano": {
+    "n": 3,
+    "A": 1
+   },
+   "Museo Regional de Ica \"Adolfo Bermúdez Jenkins\"": {
+    "n": 14,
+    "A": 4
+   },
+   "Musee Quai Branly (previous names: Musee de l Homme, Musée d'Ethnographie du Trocadéro)": {
+    "n": 12,
+    "A": 8
+   },
+   "Museum für Völkerkunde": {
+    "n": 18,
+    "A": 11
+   },
+   "Museum für Völkerkunde (Ethnologische Museum)": {
+    "n": 110,
+    "A": 61
+   }
+  },
+  "P2_khipus_in_informative": 206,
+  "P2_khipus_known_hand": 426,
+  "double_record_candidates": [
+   {
+    "a": "KH0019",
+    "b": "KH0021",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0027",
+    "b": "KH0028",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0035",
+    "b": "KH0036",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0035",
+    "b": "KH0037",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0035",
+    "b": "KH0038",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0035",
+    "b": "KH0039",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0035",
+    "b": "KH0040",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0035",
+    "b": "KH0041",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0036",
+    "b": "KH0037",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0036",
+    "b": "KH0038",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0036",
+    "b": "KH0039",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0036",
+    "b": "KH0040",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0036",
+    "b": "KH0041",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0037",
+    "b": "KH0038",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0037",
+    "b": "KH0039",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0037",
+    "b": "KH0040",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0037",
+    "b": "KH0041",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0038",
+    "b": "KH0039",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0038",
+    "b": "KH0040",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0038",
+    "b": "KH0041",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0039",
+    "b": "KH0040",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0039",
+    "b": "KH0041",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0040",
+    "b": "KH0041",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0043",
+    "b": "KH0044",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0043",
+    "b": "KH0045",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0043",
+    "b": "KH0046",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0044",
+    "b": "KH0045",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0044",
+    "b": "KH0046",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0045",
+    "b": "KH0046",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0074",
+    "b": "KH0075",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0085A",
+    "b": "KH0085B",
+    "why": [
+     "alias:as072,kh0085"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0085A",
+    "b": "KH0085C",
+    "why": [
+     "alias:as072,kh0085"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0085B",
+    "b": "KH0085C",
+    "why": [
+     "alias:as072,kh0085"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0109A",
+    "b": "KH0109B",
+    "why": [
+     "museum+number",
+     "alias:as096,kh0109,ur1096"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0109A",
+    "b": "KH0109C",
+    "why": [
+     "museum+number",
+     "alias:as096,kh0109,ur1096"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0109B",
+    "b": "KH0109C",
+    "why": [
+     "museum+number",
+     "alias:as096,kh0109,ur1096"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0114",
+    "b": "KH0115",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0121",
+    "b": "KH0473",
+    "why": [
+     "museum+number",
+     "alias:kh0473,ur237"
+    ],
+    "hands": [
+     "A",
+     "O"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0138",
+    "b": "KH0139",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0142",
+    "b": "KH0143",
+    "why": [
+     "alias:n7"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0178",
+    "b": "KH0179",
+    "why": [
+     "museum+number",
+     "alias:as162"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0199",
+    "b": "KH0201",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0199",
+    "b": "KH0202",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0199",
+    "b": "KH0203",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0199",
+    "b": "KH0204",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0201",
+    "b": "KH0202",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0201",
+    "b": "KH0203",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0201",
+    "b": "KH0204",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0202",
+    "b": "KH0203",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0202",
+    "b": "KH0204",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0203",
+    "b": "KH0204",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0225",
+    "b": "KH0226",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0225",
+    "b": "KH0227",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0226",
+    "b": "KH0227",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "A",
+     "A"
+    ],
+    "contributors": [
+     "Marcia & Robert Ascher",
+     "Marcia & Robert Ascher"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0265",
+    "b": "KH0266",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0283",
+    "b": "KH0284",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0283",
+    "b": "KH0285",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0283",
+    "b": "KH0286",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0283",
+    "b": "KH0287",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0284",
+    "b": "KH0285",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0284",
+    "b": "KH0286",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0284",
+    "b": "KH0287",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0285",
+    "b": "KH0286",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0285",
+    "b": "KH0287",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0286",
+    "b": "KH0287",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0290",
+    "b": "KH0291",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0290",
+    "b": "KH0292",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0291",
+    "b": "KH0292",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0300",
+    "b": "KH0304",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0300",
+    "b": "KH0306",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0304",
+    "b": "KH0306",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0321",
+    "b": "KH0346",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0321",
+    "b": "KH0348",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0346",
+    "b": "KH0348",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0352",
+    "b": "KH0353",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0354",
+    "b": "KH0355",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0354",
+    "b": "KH0356",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0354",
+    "b": "KH0357",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0355",
+    "b": "KH0356",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0355",
+    "b": "KH0357",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0356",
+    "b": "KH0357",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0370",
+    "b": "KH0371",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0370",
+    "b": "KH0372",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0371",
+    "b": "KH0372",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Carrie Brezine",
+     "Carrie Brezine"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0491",
+    "b": "KH0492",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0491",
+    "b": "KH0493",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0491",
+    "b": "KH0494",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0492",
+    "b": "KH0493",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0492",
+    "b": "KH0494",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0493",
+    "b": "KH0494",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0500",
+    "b": "KH0501",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0503",
+    "b": "KH0504",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0510",
+    "b": "KH0511",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0512",
+    "b": "KH0513",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Gary Urton",
+     "Gary Urton"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0604A",
+    "b": "KH0604B",
+    "why": [
+     "alias:qu16"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0605A",
+    "b": "KH0605B",
+    "why": [
+     "museum+number",
+     "alias:qu17"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0605A",
+    "b": "KH0605C",
+    "why": [
+     "museum+number",
+     "alias:qu17"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0605B",
+    "b": "KH0605C",
+    "why": [
+     "museum+number",
+     "alias:qu17"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0606A",
+    "b": "KH0606B",
+    "why": [
+     "museum+number",
+     "alias:qu18"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0606A",
+    "b": "KH0606C",
+    "why": [
+     "museum+number",
+     "alias:qu18"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0606B",
+    "b": "KH0606C",
+    "why": [
+     "museum+number",
+     "alias:qu18"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0607A",
+    "b": "KH0607B",
+    "why": [
+     "museum+number",
+     "alias:qu19"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0607A",
+    "b": "KH0607C",
+    "why": [
+     "museum+number",
+     "alias:qu19"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0607A",
+    "b": "KH0607D",
+    "why": [
+     "museum+number",
+     "alias:qu19"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0607B",
+    "b": "KH0607C",
+    "why": [
+     "museum+number",
+     "alias:qu19"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0607B",
+    "b": "KH0607D",
+    "why": [
+     "museum+number",
+     "alias:qu19"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0607C",
+    "b": "KH0607D",
+    "why": [
+     "museum+number",
+     "alias:qu19"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Kylie Quave",
+     "Kylie Quave"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0609",
+    "b": "KH0610",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Jon Clindaniel",
+     "Jon Clindaniel"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0611",
+    "b": "KH0612",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Jon Clindaniel",
+     "Jon Clindaniel"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0618",
+    "b": "KH0619",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Jon Clindaniel",
+     "Jon Clindaniel"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0618",
+    "b": "KH0620",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Jon Clindaniel",
+     "Jon Clindaniel"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0619",
+    "b": "KH0620",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Jon Clindaniel",
+     "Jon Clindaniel"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0633",
+    "b": "KH0634",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Nicole Rode, Cecilia Pardo",
+     "Nicole Rode, Cecilia Pardo"
+    ],
+    "in_holdout": [
+     true,
+     false
+    ]
+   },
+   {
+    "a": "KH0633",
+    "b": "KH0635",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Nicole Rode, Cecilia Pardo",
+     "Nicole Rode, Cecilia Pardo"
+    ],
+    "in_holdout": [
+     true,
+     true
+    ]
+   },
+   {
+    "a": "KH0634",
+    "b": "KH0635",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Nicole Rode, Cecilia Pardo",
+     "Nicole Rode, Cecilia Pardo"
+    ],
+    "in_holdout": [
+     false,
+     true
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0683",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0684",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0685",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0686",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0687",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0688",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0689",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0690",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0682",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0683",
+    "b": "KH0684",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0683",
+    "b": "KH0685",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0683",
+    "b": "KH0686",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0683",
+    "b": "KH0687",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0683",
+    "b": "KH0688",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0683",
+    "b": "KH0689",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0683",
+    "b": "KH0690",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0683",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0684",
+    "b": "KH0685",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0684",
+    "b": "KH0686",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0684",
+    "b": "KH0687",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0684",
+    "b": "KH0688",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0684",
+    "b": "KH0689",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0684",
+    "b": "KH0690",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0684",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0685",
+    "b": "KH0686",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0685",
+    "b": "KH0687",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0685",
+    "b": "KH0688",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0685",
+    "b": "KH0689",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0685",
+    "b": "KH0690",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0685",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0686",
+    "b": "KH0687",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0686",
+    "b": "KH0688",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0686",
+    "b": "KH0689",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0686",
+    "b": "KH0690",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0686",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0687",
+    "b": "KH0688",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0687",
+    "b": "KH0689",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0687",
+    "b": "KH0690",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0687",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0688",
+    "b": "KH0689",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0688",
+    "b": "KH0690",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0688",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0689",
+    "b": "KH0690",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0689",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   },
+   {
+    "a": "KH0690",
+    "b": "KH0691",
+    "why": [
+     "museum+number"
+    ],
+    "hands": [
+     "O",
+     "O"
+    ],
+    "contributors": [
+     "Manuel Medrano",
+     "Manuel Medrano"
+    ],
+    "in_holdout": [
+     false,
+     false
+    ]
+   }
+  ],
+  "D_pairs": [
+   [
+    "KH0121",
+    "KH0473"
+   ]
+  ],
+  "D_n_pairs": 1,
+  "D_structurally_testable": false
+ },
+ "G_PC": {
+  "result": {
+   "P1": {
+    "t": 4.0,
+    "p": 0.011111111111111112,
+    "mean_null": 1.4666666666666666
+   },
+   "P2": {
+    "t": 8,
+    "p": 0.0014771610832053357,
+    "mean_null": 4.011655011655011
+   },
+   "D": {
+    "p": 1.0,
+    "pos": 0,
+    "n_nonzero": 0
+   }
+  },
+  "passed": {
+   "P1": true,
+   "P2": true,
+   "D": false
+  }
+ },
+ "G_SIZE": {
+  "q_pool": 0.16486486486486485,
+  "b": 0.22,
+  "seed": 6563,
+  "N": 1000,
+  "result": {
+   "P1": {
+    "rej": 40,
+    "n": 1000,
+    "rate": 0.04,
+    "cp95": [
+     0.02872762528589079,
+     0.05407269681936848
+    ]
+   },
+   "P2": {
+    "rej": 72,
+    "n": 1000,
+    "rate": 0.072,
+    "cp95": [
+     0.05675868755456171,
+     0.08981574917535085
+    ]
+   },
+   "D": {
+    "rej": 0,
+    "n": 1000,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.003682083896865671
+    ]
+   }
+  },
+  "passed": {
+   "P1": true,
+   "P2": false,
+   "D": true
+  }
+ },
+ "G_POW": {
+  "q_A": 0.3,
+  "q_O": 0.05,
+  "b": 0.22,
+  "seed": 6564,
+  "N": 500,
+  "alpha_step1": 0.016666666666666666,
+  "result": {
+   "P1": {
+    "rej": 5,
+    "n": 500,
+    "rate": 0.01,
+    "cp95": [
+     0.0032547214070242523,
+     0.02318138806965964
+    ]
+   },
+   "P2": {
+    "rej": 32,
+    "n": 500,
+    "rate": 0.064,
+    "cp95": [
+     0.04418421094671326,
+     0.08915062755086343
+    ]
+   },
+   "D": {
+    "rej": 0,
+    "n": 500,
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.007350610051907784
+    ]
+   }
+  },
+  "passed": {
+   "P1": false,
+   "P2": false,
+   "D": false
+  },
+  "mean_all_R6_khipus_hit_bearing": 10.966
+ },
+ "seeds": {
+  "used": [
+   6563,
+   6564
+  ],
+  "next_free": 6565
+ },
+ "wall_s": 4.2
+}
