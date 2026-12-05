@@ -1,0 +1,136 @@
+null 10 0 0.7
+null 20 0 1.1
+null 30 0 1.4
+null 40 0 1.7
+plant 50 0.3 3.2
+plant 100 0.27 4.8
+plant 150 0.26 6.5
+plant 200 0.25 8.1
+{
+ "pass_": false,
+ "checks": {
+  "N": true,
+  "M": true,
+  "real_blocks": true,
+  "null_list": true,
+  "any": true,
+  "share": true,
+  "power": true,
+  "planted_p": false,
+  "median_p": true,
+  "real_disc": true,
+  "runlen_agree": true,
+  "rows": true
+ },
+ "got": {
+  "N": 433,
+  "M": 93528,
+  "null_any_discovery": 0.0,
+  "null_mean_discoveries": 0.0,
+  "null_share_p_lt_001": 0.0007104824223761868,
+  "planted_power": 0.25,
+  "planted_median_p": 0.0001481019207499948,
+  "real_blocks": 5323,
+  "real_discoveries": 6,
+  "real_runlen_agree": 4
+ },
+ "published": {
+  "N": 433,
+  "M": 93528,
+  "null_corpora": 40,
+  "null_any_discovery": 0.0,
+  "null_mean_discoveries": 0.0,
+  "null_share_p_lt_001": 0.0007104824223761868,
+  "calibrated": true,
+  "planted": 200,
+  "planted_power": 0.25,
+  "planted_median_p": 0.0001481019207499948,
+  "real_blocks": 5323,
+  "real_discoveries": 6,
+  "real_runlen_agree": 4,
+  "seconds": 14.8
+ },
+ "null_discoveries": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "n_R5": 3069
+}
+KH0362 UR122 KH0049 AS038/HP036 12 4.28e-24 True [1856, 2578, 89, 974, 1146, 1095, 849, 790, 6485, 875]
+KH0128 UR1114 KH0137 UR1123 10 1.32e-17 True [40, 9, 57, 30, 56, 80, 21, 8, 22, 12]
+KH0140 AS125 KH0483 UR247 12 2.92e-14 True [1517, 2373, 6291, 3495, 4213, 6323, 4122, 2220, 4377, 1292]
+KH0240 UR004 KH0496 UR260 9 1.31e-08 False [1, 2, 1, 2, 3, 1, 2, 1, 3]
+KH0304 UR067 KH0303 UR066 7 2.56e-07 True [22, 3, 9, 2, 156, 13, 12]
+KH0284 UR053B KH0285 UR053C 6 3.13e-06 False [63, 16, 63, 17, 74, 16]
+{
+ "registered_checks": {
+  "N": true,
+  "M": true,
+  "real_blocks": true,
+  "null_list": true,
+  "any": true,
+  "share": true,
+  "power": true,
+  "planted_p": false,
+  "median_p": true,
+  "real_disc": true,
+  "runlen_agree": true,
+  "rows": true
+ },
+ "planted_p_full_precision_matches": 24,
+ "planted_p_3sf_matches": 200,
+ "max_rel_diff_full": 0.004733311467626822,
+ "amended_checks": {
+  "N": true,
+  "M": true,
+  "real_blocks": true,
+  "null_list": true,
+  "any": true,
+  "share": true,
+  "power": true,
+  "planted_p": true,
+  "median_p": true,
+  "real_disc": true,
+  "runlen_agree": true,
+  "rows": true
+ },
+ "F0_pass_after_A1": true
+}
