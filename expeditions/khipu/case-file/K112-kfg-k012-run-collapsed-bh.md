@@ -90,3 +90,25 @@ output deleted. It showed only the corpus shape above and the cost (≈ 0.1 s pe
 Tool sha256 at prereg: `49d729e9a314f9bf29b754f1f40bef94b6bd870602e272a66e62a2426a3442c3`.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Amendment A1 (written and committed after the F0 run, before any F0 re-check and before the real stage; code not edited)
+**What happened.** The F0 stage (one run under `timeout 600`, 8 s) matched every registered item exactly (N 433, m 93 528, 5 323
+blocks, 40 counts all 0, null share 0.0007104824223761868, power 0.25, median planted p 1.481019207499948·10⁻⁴, 6 real rows with
+p to 1e-12, 4 run-length agreements) **except** `planted_p`: 176 of the 200 planted p-values differ from the published list at relative
+1e-12. A diagnostic outside the repo (same frozen tool executed in a scratch directory) shows why: `analysis/k012_results.json` stores the
+200 planted p-values **rounded to 3 significant digits** (e.g. `6.1e-05`, `0.00409`), and the engine's values rounded the same way equal
+all 200 (maximum relative difference 0.0047 = rounding). The full-precision median in the published summary matches to 1e-12, so the
+draws are the same. The registered tolerance was a specification error (I did not check the stored precision), not an engine difference.
+
+**Amendment.** The F0 item "all 200 planted p-values" is compared at the stored precision: `float('%.3g' % x) == published`. All
+other F0 items stay as registered. The frozen tool (sha `49d729e9…`) is not edited; the amended check is done by
+`tools/k112_a1_f0_precision.py`, which executes the tool's `f0` stage verbatim in a scratch directory and re-applies the checks.
+Its output will be `analysis/k112_a1.log`; `analysis/k112_f0.json` keeps the registered `pass_: false`.
+
+**Deviation disclosed.** The `gates` stage was launched in the same shell command right after `f0`, so the KFG gate outputs
+(40 nulls, 200 plants; no real statistic) exist and were seen before the F0 mismatch was inspected; the registered order says no KFG
+statistic is read after an F0 mismatch. The amendment concerns only the fixture precision of the OKR planted list and does not depend
+on any KFG number; the gate files are published unchanged with this disclosure. If A1's re-check fails, the verdict is NOT TESTABLE as
+registered. The `real` stage has not been run.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
