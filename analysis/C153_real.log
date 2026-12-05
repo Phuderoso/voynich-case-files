@@ -1,0 +1,24 @@
+ZL3b_h1 {'L50': (0.1141, 0.0938, 0.0004997501249375312), 'L25': (0.1141, 0.0988, 0.0004997501249375312), 'plain': (0.1141, 0.1137, 0.0004997501249375312)}
+ZL3b_h2 {'L50': (0.0775, 0.0825, 0.0004997501249375312), 'L25': (0.0775, 0.0835, 0.0004997501249375312), 'plain': (0.0775, 0.0769, 0.0004997501249375312)}
+IT2a_h1 {'L50': (0.0916, 0.0888, 0.0004997501249375312), 'L25': (0.0916, 0.0912, 0.0004997501249375312), 'plain': (0.0916, 0.0916, 0.0004997501249375312)}
+IT2a_h2 {'L50': (0.0782, 0.0714, 0.0004997501249375312), 'L25': (0.0782, 0.0663, 0.0004997501249375312), 'plain': (0.0782, 0.0783, 0.0004997501249375312)}
+ZL3b_h1 DETECTED (link beyond length x frequency band) 0.001999000499750125
+ZL3b_h2 DETECTED (link beyond length x frequency band) 0.001999000499750125
+IT2a_h1 NOT TESTABLE (gates) None
+IT2a_h2 DETECTED (link beyond length x frequency band) 0.001999000499750125
+Latin_Caesar 0 15005 {'L50': 0.0106, 'L25': 0.0163}
+Latin_Caesar 1 5494 skipped (< 13,500 tokens; rho falls with N, C051)
+Latin_Descartes 0 15006 {'L50': 0.0164, 'L25': 0.0181}
+Latin_Descartes 1 5720 skipped (< 13,500 tokens; rho falls with N, C051)
+Italian_Dante 0 15005 {'L50': 0.0262, 'L25': 0.0255}
+Italian_Dante 1 15001 {'L50': 0.0255, 'L25': 0.0255}
+Italian_Machiavelli 0 15008 {'L50': 0.032, 'L25': 0.0333}
+Italian_Machiavelli 1 14453 {'L50': 0.0287, 'L25': 0.0277}
+Spanish_Cervantes 0 15013 {'L50': 0.0241, 'L25': 0.0268}
+Spanish_Cervantes 1 15013 {'L50': 0.0232, 'L25': 0.024}
+Hebrew_Genesis 0 15006 {'L50': 0.0333, 'L25': 0.0302}
+Hebrew_Genesis 1 5623 skipped (< 13,500 tokens; rho falls with N, C051)
+Hebrew_Exodus 0 15001 {'L50': 0.0516, 'L25': 0.0453}
+Hebrew_Exodus 1 1719 skipped (< 13,500 tokens; rho falls with N, C051)
+H2 ABOVE
+real 3.8

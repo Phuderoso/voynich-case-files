@@ -46,3 +46,42 @@ Per cell: plain ρ, the stratified null mean (the part of ρ that length × freq
 `tools/c153_context_spelling_strat.py` sha256 `57069245e419d47aadbaf7f076c74bc0f5ef7f90be2986c833df8c8097d04838` (imports, unchanged: `tools/c049_context_spelling.py` `095dfe23…`, `tools/c051_context_spelling_ab.py` `2dd68d00…` (for `ppmi_unit`), `tools/c003_position_rigidity.py` `233ac24b…`). Precheck output `analysis/C153_precheck.json` sha256 `b93ad98127c280b882884f51fafcf6175f96ded741a8b393b0ed0f7bb84e84a7`. Stages `gates`, then `real`; each under `timeout 600`, 8 workers. Expected compute ≈ 2–3 min (gates) + < 1 min (real). If anything changes after this push, it goes in a committed and pushed amendment before the stage it affects.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## 7. Results (run 2026-12-05, gates 12:37–12:44 PT, real 12:45 PT, America/Vancouver, UTC−7; prereg e7e20fe, gates 5192df0 pushed before the real stage; tool sha256 `57069245…` unchanged; no amendment)
+Gates took 6 min 53 s and the real stage 4 s, with no crash. Total compute for the cycle, with the precheck (11 s) and the smoke tests (~1 min), was about 8 min. Files: [C153_precheck.json](../analysis/C153_precheck.json), [C153_gates.json](../analysis/C153_gates.json), [C153_gates.log](../analysis/C153_gates.log), [C153_real.json](../analysis/C153_real.json), [C153_real.log](../analysis/C153_real.log), [C153_SHA256SUMS](../analysis/C153_SHA256SUMS).
+
+**Gates** (rejections at α 0.05 out of 200, upper tail; lower tail in the json)
+
+| gate | ZL3b h1 | ZL3b h2 | IT2a h1 | IT2a h2 | bar |
+|---|---|---|---|---|---|
+| G0: plain ρ = C049 | 0.114061 ✓ | 0.077461 ✓ | 0.091611 ✓ | 0.078203 ✓ | 1e−5 |
+| strata L50 / L25 (singletons) | 22 / 32 (0) | 22 / 33 (0) | 21 / 31 (0) | 21 / 35 (0) | |
+| W-LEN, N-STRAT L50 / L25 | 11 / 12 | 13 / 13 | 14 / 11 | **16** / 10 | ≤ 15 |
+| W-FREQ, N-STRAT L50 / L25 | 10 / 3 | 5 / 2 | **20** / **24** | 12 / 11 | ≤ 15 |
+| level used | L50 | L50 | **none → NOT TESTABLE (gates)** | L25 (ladder) | |
+| *plain C049 Mantel, W-LEN / W-FREQ* | *0 / 120* | *0 / 41* | *0 / 73* | *1 / 80* | *(printed)* |
+| G-CTRL φ = 1 at 0.0125 | 200/200 | 200/200 | – | 200/200 | ≥ 160 |
+| ceiling gain(φ = 1) | 0.0669 | 0.0621 | – | 0.0537 | |
+| Δ = min(0.035, 0.8 × ceiling); φ* | 0.035; 0.696 | 0.035; 0.724 | – | 0.035; 0.789 | |
+| G-POW at Δ, at 0.0125 (mean recovered E) | 191/200 (0.034) | 189/200 (0.035) | – | 198/200 (0.034) | ≥ 160 |
+
+The stratified null holds its size against a pure length world in all cells. Against a planted frequency confound it holds in three cells, but in IT2a h1 it leaks (20/200 at L50, 24/200 at L25), so that cell gets no verdict. **The plain C049 Mantel is badly liberal under a frequency confound: 41–120 false alarms in 200 (20–60 %).** Under a length-only world it is conservative (0–1 upper, 26–57 lower). The plant is recovered every time at the ceiling. At the capped size 0.035 the power is 0.95–0.99, so a non-detection could have been read as EXCLUDED.
+
+**Primary H1 (R 2,000; p floor 1/2,001; Holm over 4, α 0.05)**
+
+| cell | level | plain ρ | N-STRAT null mean (sd) | **E** | E / null sd | p_up | Holm | label |
+|---|---|---|---|---|---|---|---|---|
+| ZL3b h1 | L50 | 0.1141 | +0.0203 (0.0077) | **+0.0938** | 12.2 | 0.0005 | 0.0020 | **DETECTED** |
+| ZL3b h2 | L50 | 0.0775 | −0.0050 (0.0084) | **+0.0825** | 9.9 | 0.0005 | 0.0020 | **DETECTED** |
+| IT2a h1 | – | 0.0916 | (L50 +0.0028, L25 +0.0004) | (+0.0888 / +0.0912) | – | – | – | **NOT TESTABLE (gates)**; descriptive only |
+| IT2a h2 | L25 | 0.0782 | +0.0119 (0.0079) | **+0.0663** | 8.4 | 0.0005 | 0.0020 | **DETECTED** |
+
+**Case-level H1: DETECTED in all three testable cells** (VERDICTS vocabulary: CONFIRMED). The Voynich context–spelling link is not a length or frequency artefact. Length class × frequency band accounts for at most about a fifth of ρ (null mean +0.020 of 0.114 in ZL3b h1, about zero or negative elsewhere). Every real value sits at the permutation floor, so the p-values say only "beyond 2,000 permutations". The size is carried by E and E / sd (8–12). No ANTI flag.
+
+**H2 (registered envelope contrast, no p).** Natural E (seed 12063, 10 halves of ≥ 13,500 tokens): L50 **0.0106 … 0.0516** (Caesar 0.011, Descartes 0.016, Dante 0.026 / 0.026, Machiavelli 0.032 / 0.029, Cervantes 0.024 / 0.023, Genesis 0.033, Exodus 0.052); L25 0.0163 … 0.0453. These are identical to the smoke-test values disclosed in §0.3. Voynich E 0.094 and 0.082 (L50) and 0.066 (L25) are all above the maximum → **H2 ABOVE**. C050's "ABOVE natural text" survives the move to the calibrated null (VERDICTS: REPLICATED). The margin is smaller than on plain ρ, because the natural texts gain under N-STRAT and the Voynich cells do not: the closest pair is IT2a h2 0.066 against Exodus 0.045 at L25.
+
+**What this does and does not say.** In the Voynich, word types that share neighbours share spellings much more than in seven natural texts, even when only types of the same length and frequency band may trade spellings. That fits a copy-and-modify process (Timm & Schinner's self-citation idea), and also strong morphology where context-bound affixes do not change length. This cycle did not test the generator under N-STRAT (C050: generator 0.061–0.102 on plain ρ, STRADDLE), so it does not separate those two readings. It says nothing about meaning. **Audit lesson for C049–C051:** their conclusions survive, but their null was not the right one. A label permutation across all types leaks under a frequency confound (20–60 % FPR in W-FREQ), so their Mantel p-values were valid only because the Voynich's own frequency confound turned out small (plain null mean ≈ 0, stratified null mean ≤ 0.02). In natural text the plain null is biased the other way (length), which is why natural ρ ≈ 0 hid a natural E of +0.01 to +0.05.
+
+**Checks.** No count statistic with a small mean enters a verdict. The FPR counts have mean 10 under a nominal test, so the bar of 15 can be failed, and was failed (IT2a h1; IT2a h2 at L50). Planted controls were recovered (200/200) before any verdict. Seeds 12058–12063 used; next free **12064** (11964–11965 untouched).
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
