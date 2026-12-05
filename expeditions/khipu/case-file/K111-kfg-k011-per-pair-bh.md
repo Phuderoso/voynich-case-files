@@ -77,3 +77,53 @@ showed only the corpus shape above.
 Tool sha256 at prereg: `73b3d6775fed6750ecf993ed49b96a5f5278c77d512e27062561965fa1e0030a`.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `010769f`, gates `b5990b0` + `49d0649`)
+Run 2026-12-05 ~09:47–09:52 PT (UTC−7), four stages, each one run under `timeout 600`: F0 20 s, gates 20 s, size 83 s, real < 1 s.
+Outputs `analysis/k111_f0.json/.log`, `k111_gates.json/.log`, `k111_size.json/.log`, `k111_real.json/.log`. No amendment; no re-run.
+
+**Gates (pushed before the real stage).** G0 pass (both hashes). **F0 PASS, exact on every registered item:** the wrapped engine on the OKR
+with seed 20111105 gives N 433, m 93 528, 7 573 pairs with a block, 40/40 corpora with a discovery, the 40 per-corpus counts identical to
+K011's list (mean 68.4, range 37–137), null share p < 0.01 = 0.011189162603712258 (identical), planted power 0.63, planted median p
+1.971·10⁻⁶ (identical), 72 real discoveries, top-10 rows identical; and 11 of 40 null corpora ≥ 72, as K011 wrote.
+
+**KFG calibration (K011's rules verbatim; 496 eligible khipus, m = 122 760 pairs; seeds 6568 null, 6569 plants):**
+| Check | Rule | KFG | OKR (K011) | Verdict |
+|---|---|---|---|---|
+| (a) Null corpora with any BH discovery | ≤ 6 of 40 | **40 of 40** (mean 32.3 discoveries, range 10–65) | 40 of 40 (mean 68.4, 37–137) | **fails** |
+| (b) Share of all null pairs with p < 0.01 | ≤ 0.02 | 0.0085 | 0.011 | passes |
+| Planted 6-cord copies found by BH | ≥ 0.5 | 0.58 (116/200, median p 3.2·10⁻⁶) | 0.63 | not interpretable (calibration failed) |
+
+**Secondary size estimate (1 000 more KFG null corpora, seed 6570):** **1 000 of 1 000** give a BH discovery (rate 1.000, Clopper–Pearson
+95 % lower bound 0.996); mean 37.4 discoveries, range 8–110 (median 35, 95th percentile 68, 99th 87); pooled share p < 0.01 = 0.0086.
+The 40-corpus rule (a) and the 1 000-draw estimate are on the same side of 0.15, so under the registered definition **there is no
+SIZE-DISAGREE**. Disclosure: the tool's json field `size_disagree` is `true` because the code tests "interval excludes 0.15" rather than
+the registered "interval on the opposite side of 0.15 from the 40-corpus decision"; the case file text governs, the code was not edited.
+
+**Verdict (frozen rule): `REPLICATED` — the tool stays excluded on the KFG.** The independent-positions longest-match probability with
+BH over all pairs is miscalibrated under the run-preserving null on the curated data too (40/40 and 1 000/1 000 null corpora with false
+discoveries). Short cross-khipu matches stay **NOT TESTABLE** with this tool (power 0.58 is meaningless when every null corpus already
+"discovers" pairs). F0 exact, so the engine is the published one.
+
+**The real KFG list (read only as K011 read its own; not evidence).** 10 600 pairs with a block, **90** BH discoveries. D2: the K010
+pairs rank 1 (KH0049·KH0362, L 12, p 7.9·10⁻²⁵), 2 (KH0128·KH0137, L 10, 2.0·10⁻¹⁹), 12 (KH0303·KH0304, L 7) and 29 (KH0301·KH0305, L 8);
+K073's three candidates rank 3 (KH0377·KH0590, L 8), 5 (KH0358·KH0602, L 6) and 6 (KH0450·KH0682, L 7). D1: 62 of the 90 blocks are
+dominated by one value (`1 2 2 2` ×11, `2 2 2 2 2` ×8, `2 1 2 2 2` ×7; KH0468 sits in 23 of them, KH0379 in 12); null corpora: 79 %
+run-dominated (29 537 / 37 406 over the 1 000 size corpora; 1 016 / 1 293 in the 40), OKR F0 nulls 84 %. So K011's diagnosis holds on
+the KFG: runs of small values that the independent-positions formula prices as q^L.
+
+**One difference from the OKR, descriptive (not a test, not a claim).** On the OKR, K011's 72 real discoveries sat inside the null range
+(11 of 40 corpora ≥ 72). On the KFG the 90 real discoveries are above all 40 registered null corpora (range 10–65) and above 991 of
+the 1 000 size corpora (9 ≥ 90; rank p = 10/1 001 = 0.010). The null mean halved (68.4 → 32.3/37.4) while the real count rose (72 → 90).
+This was registered as a descriptive rank, and it cannot rescue the tool: a count excess under a miscalibrated per-pair p
+says that the real corpus has more long equal blocks across khipus than run-shuffled khipus do, which is also expected from known copies
+(7 of the 90), within-khipu run order that a run permutation destroys, and hubs (KH0468's `2 1 2 2 2`). Of the 28 non-run blocks, 21 are not among the
+seven known pairs; several are pairs already met elsewhere (KH0132·KH0456 and KH0446·KH0451 = K061's leads, re-audited in K097;
+KH0192·KH0470 = K046/K076; KH0147 with KH0689 and KH0690, in Basel IVc.366.03, the K096 Gaffron lot). None is promoted. If wanted, the
+count excess is a question for a future pre-registered cycle with a null that keeps within-khipu run order (K011's option 2, empirical
+per-pair p with the selection built in).
+
+**Nothing in a published khipu result is overturned.** K011's exclusion is replicated on the KFG; K010's family-wise result (re-run in
+K073) stays the reference for line 3. Seeds 6568 (null), 6569 (plants), 6570 (size); F0 used K011's 20111105. Next free **6571**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

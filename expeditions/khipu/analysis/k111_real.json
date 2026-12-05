@@ -1,0 +1,1662 @@
+{
+ "stage": "real",
+ "design": {
+  "NNULL": 40,
+  "NPLANT": 200,
+  "CAP": 300,
+  "NSIZE": 1000,
+  "seeds": {
+   "null": 6568,
+   "plants": 6569,
+   "size": 6570
+  },
+  "next_free": 6571,
+  "f0_seed": 20111105,
+  "rule_a_max": 6,
+  "rule_b_max": 0.02,
+  "power_min": 0.5,
+  "fdr": 0.05
+ },
+ "corpus": {
+  "n_khipus": 695,
+  "n_eligible": 496,
+  "n_R5_masked": 2588
+ },
+ "real": {
+  "N": 496,
+  "M": 122760,
+  "real_blocks": 10600,
+  "real_discoveries": 90,
+  "share_p_lt_001": 0.00861029651352232,
+  "null40_ge_real": 0,
+  "null40_range": [
+   10,
+   65
+  ],
+  "null40_mean": 32.325,
+  "size1000_ge_real": 9,
+  "size1000_p": 0.00999000999000999,
+  "run_dominated": 62,
+  "known_pairs_found": {
+   "KH0049\u00b7KH0362": {
+    "rank": 1,
+    "L": 12,
+    "p": 7.931874421949716e-25
+   },
+   "KH0128\u00b7KH0137": {
+    "rank": 2,
+    "L": 10,
+    "p": 2.0144321756983227e-19
+   },
+   "KH0303\u00b7KH0304": {
+    "rank": 12,
+    "L": 7,
+    "p": 1.5276650567263718e-08
+   },
+   "KH0301\u00b7KH0305": {
+    "rank": 29,
+    "L": 8,
+    "p": 9.93467155250976e-07
+   },
+   "KH0377\u00b7KH0590": {
+    "rank": 3,
+    "L": 8,
+    "p": 2.339166080824975e-11
+   },
+   "KH0358\u00b7KH0602": {
+    "rank": 5,
+    "L": 6,
+    "p": 6.756107993141284e-10
+   },
+   "KH0450\u00b7KH0682": {
+    "rank": 6,
+    "L": 7,
+    "p": 9.485284944862109e-10
+   }
+  },
+  "calibrated": false,
+  "planted_power": 0.58,
+  "verdict": "REPLICATED",
+  "discoveries": [
+   {
+    "a": "KH0049",
+    "b": "KH0362",
+    "L": 12,
+    "p": 7.931874421949716e-25,
+    "block": [
+     1856,
+     2578,
+     89,
+     974,
+     1146,
+     1095,
+     849,
+     790,
+     6485,
+     875,
+     1348,
+     754
+    ],
+    "run_dominated": false,
+    "known": "K010 pair",
+    "a_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP3550",
+    "b_museum": "Museum of World Culture 1938.45.0228"
+   },
+   {
+    "a": "KH0128",
+    "b": "KH0137",
+    "L": 10,
+    "p": 2.0144321756983227e-19,
+    "block": [
+     40,
+     9,
+     57,
+     30,
+     56,
+     80,
+     21,
+     8,
+     22,
+     12
+    ],
+    "run_dominated": false,
+    "known": "K010 pair",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16148",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA47085"
+   },
+   {
+    "a": "KH0377",
+    "b": "KH0590",
+    "L": 8,
+    "p": 2.339166080824975e-11,
+    "block": [
+     22,
+     24,
+     28,
+     12,
+     14,
+     14,
+     8,
+     1
+    ],
+    "run_dominated": false,
+    "known": "K073 candidate",
+    "a_museum": "Lowe Art Museum, University of Miami 57.172.002",
+    "b_museum": "Dallas Museum of Art B376,1983.W.2172"
+   },
+   {
+    "a": "KH0379",
+    "b": "KH0566",
+    "L": 6,
+    "p": 5.169888294068934e-11,
+    "block": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02",
+    "b_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP1721"
+   },
+   {
+    "a": "KH0358",
+    "b": "KH0602",
+    "L": 6,
+    "p": 6.756107993141284e-10,
+    "block": [
+     16,
+     105,
+     55,
+     239,
+     31,
+     52
+    ],
+    "run_dominated": false,
+    "known": "K073 candidate",
+    "a_museum": "Museum of World Culture 1931.37.0002b",
+    "b_museum": "Dallas Museum of Art B399,1983.W.2177"
+   },
+   {
+    "a": "KH0450",
+    "b": "KH0682",
+    "L": 7,
+    "p": 9.485284944862109e-10,
+    "block": [
+     11,
+     16,
+     3,
+     10,
+     5,
+     3,
+     12
+    ],
+    "run_dominated": false,
+    "known": "K073 candidate",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42513",
+    "b_museum": "Museum der Kulturen IVc.366.03"
+   },
+   {
+    "a": "KH0143",
+    "b": "KH0601",
+    "L": 8,
+    "p": 1.275703868916696e-09,
+    "block": [
+     3,
+     3,
+     4,
+     3,
+     3,
+     4,
+     3,
+     3
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)",
+    "b_museum": "Dallas Museum of Art B369,1983.W.2176.A-B"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0468",
+    "L": 5,
+    "p": 2.43958887288432e-09,
+    "block": [
+     2,
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0379",
+    "b": "KH0428",
+    "L": 6,
+    "p": 4.607768372687265e-09,
+    "block": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02",
+    "b_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14"
+   },
+   {
+    "a": "KH0147",
+    "b": "KH0689",
+    "L": 6,
+    "p": 6.156326838111839e-09,
+    "block": [
+     44,
+     38,
+     33,
+     26,
+     18,
+     18
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42510",
+    "b_museum": "Museum der Kulturen IVc.366.03"
+   },
+   {
+    "a": "KH0263",
+    "b": "KH0468",
+    "L": 5,
+    "p": 9.252693400781452e-09,
+    "block": [
+     2,
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde s/n C",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0303",
+    "b": "KH0304",
+    "L": 7,
+    "p": 1.5276650567263718e-08,
+    "block": [
+     22,
+     3,
+     9,
+     2,
+     156,
+     13,
+     12
+    ],
+    "run_dominated": false,
+    "known": "K010 pair",
+    "a_museum": "Puruchuco Museum 4a",
+    "b_museum": "Puruchuco Museum s/n"
+   },
+   {
+    "a": "KH0349",
+    "b": "KH0468",
+    "L": 5,
+    "p": 1.8900306095857447e-08,
+    "block": [
+     2,
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum of World Culture 1924.18.0001",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0468",
+    "b": "KH0508",
+    "L": 5,
+    "p": 2.2737864343200824e-08,
+    "block": [
+     2,
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B",
+    "b_museum": "Proyecto Arqueol\u00f3gico Incahuasi 13842"
+   },
+   {
+    "a": "KH0293",
+    "b": "KH0296",
+    "L": 10,
+    "p": 5.2338647319554104e-08,
+    "block": [
+     2,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3,
+     2,
+     3
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde s/n G",
+    "b_museum": "Lowe Art Museum, University of Miami 91-0361"
+   },
+   {
+    "a": "KH0101",
+    "b": "KH0468",
+    "L": 5,
+    "p": 9.738969028054139e-08,
+    "block": [
+     2,
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde G3297",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0143",
+    "b": "KH0680",
+    "L": 5,
+    "p": 1.1469610747553381e-07,
+    "block": [
+     20,
+     20,
+     20,
+     20,
+     40
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)",
+    "b_museum": "Lippisches Landesmuseum Unknown"
+   },
+   {
+    "a": "KH0147",
+    "b": "KH0690",
+    "L": 5,
+    "p": 1.526245154328379e-07,
+    "block": [
+     52,
+     87,
+     65,
+     45,
+     192
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42510",
+    "b_museum": "Museum der Kulturen IVc.366.03"
+   },
+   {
+    "a": "KH0296",
+    "b": "KH0601",
+    "L": 7,
+    "p": 1.5865790801782674e-07,
+    "block": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Lowe Art Museum, University of Miami 91-0361",
+    "b_museum": "Dallas Museum of Art B369,1983.W.2176.A-B"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0692",
+    "L": 10,
+    "p": 1.8685862917856672e-07,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Linden Museum M32902"
+   },
+   {
+    "a": "KH0468",
+    "b": "KH0692",
+    "L": 5,
+    "p": 2.0065292844754835e-07,
+    "block": [
+     2,
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B",
+    "b_museum": "Linden Museum M32902"
+   },
+   {
+    "a": "KH0048",
+    "b": "KH0428",
+    "L": 6,
+    "p": 2.1928781110303454e-07,
+    "block": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Jijon y Caamano, Pontificia Universidad Catolica del Ecuador P501B",
+    "b_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14"
+   },
+   {
+    "a": "KH0379",
+    "b": "KH0587",
+    "L": 5,
+    "p": 2.977851399584976e-07,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02",
+    "b_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP 29935"
+   },
+   {
+    "a": "KH0269",
+    "b": "KH0468",
+    "L": 5,
+    "p": 3.300449143692595e-07,
+    "block": [
+     2,
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Amano R4248",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0379",
+    "b": "KH0521",
+    "L": 5,
+    "p": 6.09669950220287e-07,
+    "block": [
+     3,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02",
+    "b_museum": "Museo Nacional Pueblo Libre (Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa) 35268B"
+   },
+   {
+    "a": "KH0018",
+    "b": "KH0468",
+    "L": 4,
+    "p": 6.116125337192453e-07,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4029",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0079",
+    "b": "KH0428",
+    "L": 6,
+    "p": 7.969635393115239e-07,
+    "block": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "O. Nunez del Prado 2a",
+    "b_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14"
+   },
+   {
+    "a": "KH0063",
+    "b": "KH0468",
+    "L": 4,
+    "p": 8.660239097775112e-07,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 6",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0301",
+    "b": "KH0305",
+    "L": 8,
+    "p": 9.93467155250976e-07,
+    "block": [
+     8,
+     1,
+     3,
+     1,
+     57,
+     5,
+     6,
+     2
+    ],
+    "run_dominated": false,
+    "known": "K010 pair",
+    "a_museum": "Puruchuco Museum #3 Tex 641 Rt 639",
+    "b_museum": "Puruchuco Museum 2"
+   },
+   {
+    "a": "KH0063",
+    "b": "KH0379",
+    "L": 5,
+    "p": 1.0625934978400735e-06,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 6",
+    "b_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0379",
+    "L": 5,
+    "p": 1.2249669938891111e-06,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02"
+   },
+   {
+    "a": "KH0060",
+    "b": "KH0468",
+    "L": 4,
+    "p": 1.3344041116166005e-06,
+    "block": [
+     2,
+     1,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Amano R2699",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0468",
+    "b": "KH0501",
+    "L": 4,
+    "p": 1.3671349990000585e-06,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B",
+    "b_museum": "Proyecto Arqueol\u00f3gico Incahuasi 12703-2014"
+   },
+   {
+    "a": "KH0297",
+    "b": "KH0468",
+    "L": 4,
+    "p": 1.6031633925039115e-06,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Puruchuco Museum 1 Tex 641 Rt 639",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0468",
+    "b": "KH0620",
+    "L": 4,
+    "p": 1.678234717674107e-06,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B",
+    "b_museum": "Proyecto Arqueol\u00f3gico Incahuasi PAI-008-2016"
+   },
+   {
+    "a": "KH0080",
+    "b": "KH0352",
+    "L": 5,
+    "p": 1.761441625698145e-06,
+    "block": [
+     1,
+     5,
+     4,
+     2,
+     1
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "O. Nunez del Prado No. 1",
+    "b_museum": "Museum of World Culture 1929.26.0157a-b"
+   },
+   {
+    "a": "KH0079",
+    "b": "KH0175",
+    "L": 6,
+    "p": 2.2043302795486415e-06,
+    "block": [
+     25,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "O. Nunez del Prado 2a",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16138(B)"
+   },
+   {
+    "a": "KH0245",
+    "b": "KH0566",
+    "L": 7,
+    "p": 2.212054157691265e-06,
+    "block": [
+     1,
+     3,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Centro Mallqui CMA 850/LC1-479",
+    "b_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP1721"
+   },
+   {
+    "a": "KH0379",
+    "b": "KH0701",
+    "L": 5,
+    "p": 2.2663588125402763e-06,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02",
+    "b_museum": "Art, Design and Architecture Museum, UC Santa Barbara 1966.79"
+   },
+   {
+    "a": "KH0143",
+    "b": "KH0293",
+    "L": 8,
+    "p": 2.570833172889264e-06,
+    "block": [
+     3,
+     3,
+     2,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde s/n G"
+   },
+   {
+    "a": "KH0143",
+    "b": "KH0346",
+    "L": 6,
+    "p": 2.701479682402975e-06,
+    "block": [
+     3,
+     3,
+     3,
+     4,
+     4,
+     4
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)",
+    "b_museum": "Museo Temple Radicati unnumbered"
+   },
+   {
+    "a": "KH0128",
+    "b": "KH0507",
+    "L": 4,
+    "p": 3.126421531022375e-06,
+    "block": [
+     100,
+     100,
+     200,
+     200
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16148",
+    "b_museum": "Proyecto Arqueol\u00f3gico Incahuasi 13830"
+   },
+   {
+    "a": "KH0379",
+    "b": "KH0451",
+    "L": 4,
+    "p": 3.4153547338839195e-06,
+    "block": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42508(A)"
+   },
+   {
+    "a": "KH0468",
+    "b": "KH0486",
+    "L": 4,
+    "p": 3.5725294823098003e-06,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA47112"
+   },
+   {
+    "a": "KH0175",
+    "b": "KH0472",
+    "L": 6,
+    "p": 3.6489687507932697e-06,
+    "block": [
+     4,
+     4,
+     4,
+     4,
+     5,
+     2
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16138(B)",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA66830"
+   },
+   {
+    "a": "KH0132",
+    "b": "KH0456",
+    "L": 4,
+    "p": 3.843337729773363e-06,
+    "block": [
+     474,
+     319,
+     453,
+     492
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42601",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42559"
+   },
+   {
+    "a": "KH0242",
+    "b": "KH0468",
+    "L": 4,
+    "p": 4.227017679330785e-06,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Centro Mallqui CMA.625/LC1-254",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0468",
+    "b": "KH0618",
+    "L": 4,
+    "p": 4.295577037689674e-06,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B",
+    "b_museum": "Proyecto Arqueol\u00f3gico Incahuasi PAI-008-2016"
+   },
+   {
+    "a": "KH0468",
+    "b": "KH0670",
+    "L": 4,
+    "p": 4.373316513273252e-06,
+    "block": [
+     2,
+     1,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B",
+    "b_museum": "Michael C. Carlos Museum, Emory University 2002.1.118"
+   },
+   {
+    "a": "KH0293",
+    "b": "KH0601",
+    "L": 7,
+    "p": 4.518448128869467e-06,
+    "block": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     3
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde s/n G",
+    "b_museum": "Dallas Museum of Art B369,1983.W.2176.A-B"
+   },
+   {
+    "a": "KH0379",
+    "b": "KH0486",
+    "L": 5,
+    "p": 4.75380831614966e-06,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA47112"
+   },
+   {
+    "a": "KH0162",
+    "b": "KH0468",
+    "L": 4,
+    "p": 4.972266810396909e-06,
+    "block": [
+     2,
+     1,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA47081",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0348",
+    "b": "KH0428",
+    "L": 6,
+    "p": 5.059306277080781e-06,
+    "block": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     6
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Temple Radicati unnumbered",
+    "b_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14"
+   },
+   {
+    "a": "KH0264",
+    "b": "KH0468",
+    "L": 4,
+    "p": 5.33346238440094e-06,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde s/n D",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0063",
+    "b": "KH0587",
+    "L": 6,
+    "p": 5.8535137013291904e-06,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 6",
+    "b_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP 29935"
+   },
+   {
+    "a": "KH0379",
+    "b": "KH0468",
+    "L": 3,
+    "p": 5.859910040657137e-06,
+    "block": [
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0329",
+    "b": "KH0468",
+    "L": 4,
+    "p": 6.065419458059566e-06,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Temple Radicati s/n",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0014",
+    "b": "KH0080",
+    "L": 4,
+    "p": 6.959253394120689e-06,
+    "block": [
+     5,
+     4,
+     2,
+     1
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Nieders\u00e4chsische Landesmuseum 10086",
+    "b_museum": "O. Nunez del Prado No. 1"
+   },
+   {
+    "a": "KH0079",
+    "b": "KH0103",
+    "L": 4,
+    "p": 7.700085607137618e-06,
+    "block": [
+     40,
+     40,
+     40,
+     30
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "O. Nunez del Prado 2a",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde G3319"
+   },
+   {
+    "a": "KH0048",
+    "b": "KH0677",
+    "L": 6,
+    "p": 8.097892546969886e-06,
+    "block": [
+     10,
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Jijon y Caamano, Pontificia Universidad Catolica del Ecuador P501B",
+    "b_museum": "Landesmuseum Gr\u00fc-209"
+   },
+   {
+    "a": "KH0592",
+    "b": "KH0601",
+    "L": 7,
+    "p": 8.327051231991563e-06,
+    "block": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Dallas Museum of Art B378,1989.W.2471",
+    "b_museum": "Dallas Museum of Art B369,1983.W.2176.A-B"
+   },
+   {
+    "a": "KH0104",
+    "b": "KH0316",
+    "L": 6,
+    "p": 8.350066308788843e-06,
+    "block": [
+     3,
+     3,
+     2,
+     3,
+     5,
+     5
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde 26T580",
+    "b_museum": "Puruchuco Museum 22"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0143",
+    "L": 6,
+    "p": 8.942108821159954e-06,
+    "block": [
+     4,
+     4,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)"
+   },
+   {
+    "a": "KH0079",
+    "b": "KH0363",
+    "L": 6,
+    "p": 9.35662749798281e-06,
+    "block": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "O. Nunez del Prado 2a",
+    "b_museum": "Museum of World Culture 1916.09.0056"
+   },
+   {
+    "a": "KH0080",
+    "b": "KH0450",
+    "L": 4,
+    "p": 9.805722682903117e-06,
+    "block": [
+     5,
+     4,
+     2,
+     1
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "O. Nunez del Prado No. 1",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42513"
+   },
+   {
+    "a": "KH0116",
+    "b": "KH0143",
+    "L": 4,
+    "p": 1.170793286185913e-05,
+    "block": [
+     20,
+     20,
+     20,
+     20
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42613",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0508",
+    "L": 8,
+    "p": 1.228461740016005e-05,
+    "block": [
+     2,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Proyecto Arqueol\u00f3gico Incahuasi 13842"
+   },
+   {
+    "a": "KH0014",
+    "b": "KH0633",
+    "L": 6,
+    "p": 1.2643125398535616e-05,
+    "block": [
+     7,
+     4,
+     4,
+     3,
+     4,
+     4
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Nieders\u00e4chsische Landesmuseum 10086",
+    "b_museum": "British Museum Am1937,0213.84"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0428",
+    "L": 6,
+    "p": 1.3650093722768297e-05,
+    "block": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14"
+   },
+   {
+    "a": "KH0087",
+    "b": "KH0349",
+    "L": 5,
+    "p": 1.4059818288541045e-05,
+    "block": [
+     3,
+     4,
+     4,
+     1,
+     2
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1964.19.1.7",
+    "b_museum": "Museum of World Culture 1924.18.0001"
+   },
+   {
+    "a": "KH0143",
+    "b": "KH0591",
+    "L": 5,
+    "p": 1.5306691107455883e-05,
+    "block": [
+     3,
+     4,
+     4,
+     4,
+     4
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)",
+    "b_museum": "Dallas Museum of Art B388,1983.W.2173"
+   },
+   {
+    "a": "KH0143",
+    "b": "KH0379",
+    "L": 4,
+    "p": 1.5755789072588937e-05,
+    "block": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)",
+    "b_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02"
+   },
+   {
+    "a": "KH0264",
+    "b": "KH0379",
+    "L": 5,
+    "p": 1.576377963096735e-05,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde s/n D",
+    "b_museum": "Museo Regional de Ica \"Adolfo Berm\u00fadez Jenkins\" 00250-02"
+   },
+   {
+    "a": "KH0616",
+    "b": "KH0620",
+    "L": 6,
+    "p": 1.59159373240764e-05,
+    "block": [
+     10,
+     1,
+     2,
+     10,
+     30,
+     28
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Proyecto Arqueol\u00f3gico Incahuasi PAI-007-2016",
+    "b_museum": "Proyecto Arqueol\u00f3gico Incahuasi PAI-008-2016"
+   },
+   {
+    "a": "KH0566",
+    "b": "KH0587",
+    "L": 5,
+    "p": 1.63134979901361e-05,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP1721",
+    "b_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP 29935"
+   },
+   {
+    "a": "KH0428",
+    "b": "KH0566",
+    "L": 6,
+    "p": 1.7258813118394485e-05,
+    "block": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14",
+    "b_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP1721"
+   },
+   {
+    "a": "KH0143",
+    "b": "KH0296",
+    "L": 6,
+    "p": 1.7382381474672804e-05,
+    "block": [
+     2,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63042(B)",
+    "b_museum": "Lowe Art Museum, University of Miami 91-0361"
+   },
+   {
+    "a": "KH0323",
+    "b": "KH0468",
+    "L": 4,
+    "p": 1.770115103428793e-05,
+    "block": [
+     2,
+     1,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museo Temple Radicati 6",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0121",
+    "b": "KH0450",
+    "L": 4,
+    "p": 1.801084258880473e-05,
+    "block": [
+     18,
+     10,
+     10,
+     10
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA66834",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42513"
+   },
+   {
+    "a": "KH0428",
+    "b": "KH0677",
+    "L": 7,
+    "p": 1.8608148846223604e-05,
+    "block": [
+     10,
+     10,
+     10,
+     10,
+     20,
+     10,
+     10
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14",
+    "b_museum": "Landesmuseum Gr\u00fc-209"
+   },
+   {
+    "a": "KH0446",
+    "b": "KH0451",
+    "L": 4,
+    "p": 2.3327322136252168e-05,
+    "block": [
+     50,
+     5,
+     20,
+     10
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42549",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42508(A)"
+   },
+   {
+    "a": "KH0428",
+    "b": "KH0601",
+    "L": 6,
+    "p": 2.4687561720337094e-05,
+    "block": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14",
+    "b_museum": "Dallas Museum of Art B369,1983.W.2176.A-B"
+   },
+   {
+    "a": "KH0079",
+    "b": "KH0297",
+    "L": 4,
+    "p": 2.534871438421327e-05,
+    "block": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "O. Nunez del Prado 2a",
+    "b_museum": "Puruchuco Museum 1 Tex 641 Rt 639"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0269",
+    "L": 9,
+    "p": 2.689033820043174e-05,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Museo Amano R4248"
+   },
+   {
+    "a": "KH0192",
+    "b": "KH0470",
+    "L": 5,
+    "p": 2.7515072370956426e-05,
+    "block": [
+     129,
+     100,
+     11,
+     65,
+     3
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42518",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA63038(B)"
+   },
+   {
+    "a": "KH0057",
+    "b": "KH0082",
+    "L": 4,
+    "p": 2.9956667828068896e-05,
+    "block": [
+     10,
+     1,
+     2,
+     5
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP5693",
+    "b_museum": "Private collection, Percy Dauelsberg (current location unknown) 4"
+   },
+   {
+    "a": "KH0451",
+    "b": "KH0566",
+    "L": 4,
+    "p": 3.1208920103978675e-05,
+    "block": [
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42508(A)",
+    "b_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP1721"
+   },
+   {
+    "a": "KH0428",
+    "b": "KH0468",
+    "L": 4,
+    "p": 3.251830373976008e-05,
+    "block": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Musee Quai Branly (previous names: Musee de l Homme, Mus\u00e9e d'Ethnographie du Trocad\u00e9ro) 71.1887.9.14",
+    "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16135A, VA16135B"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0232",
+    "L": 7,
+    "p": 3.256475532741201e-05,
+    "block": [
+     4,
+     2,
+     4,
+     4,
+     4,
+     4,
+     2
+    ],
+    "run_dominated": false,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Joslyn Art Museum 1958-57"
+   },
+   {
+    "a": "KH0028",
+    "b": "KH0566",
+    "L": 5,
+    "p": 3.5225828448048676e-05,
+    "block": [
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "run_dominated": true,
+    "known": "",
+    "a_museum": "Penn Museum, University of Pennsylvania SA4030",
+    "b_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP1721"
+   }
+  ]
+ },
+ "secs": 0.3
+}
