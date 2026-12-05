@@ -1,0 +1,80 @@
+{
+ "cycle": "K109",
+ "mode": "fixture",
+ "dev": false,
+ "seeds": {
+  "plant": 6565,
+  "next_free": 6566
+ },
+ "G0": "pass",
+ "A0": {
+  "L_turn0": 186,
+  "want": 186,
+  "claimed_place": 106,
+  "values": [
+   [
+    10,
+    54
+   ],
+   [
+    100,
+    47
+   ],
+   [
+    0,
+    29
+   ],
+   [
+    2,
+    19
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    1000,
+    5
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    1,
+    4
+   ]
+  ]
+ },
+ "targets": {
+  "primary_knots": 106,
+  "primary_clusters": 44,
+  "primary_khipus": 17,
+  "all_lt0_clusters": 124,
+  "lt0_knots_without_cluster": 0
+ },
+ "fixture": {
+  "cases": 143,
+  "passed": 143
+ },
+ "power_table": {
+  "5": 0.0,
+  "8": 0.1678,
+  "10": 0.3758,
+  "12": 0.5583,
+  "15": 0.6482,
+  "20": 0.8042,
+  "30": 0.9389,
+  "50": 0.9937,
+  "100": 1.0
+ },
+ "sec": 0.74
+}
