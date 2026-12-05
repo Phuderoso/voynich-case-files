@@ -1,0 +1,65 @@
+null 10 0 0.6
+null 20 0 1.0
+null 30 0 1.4
+null 40 0 1.8
+plant 50 0.26 3.8
+plant 100 0.31 5.9
+plant 150 0.28 7.9
+plant 200 0.315 9.9
+{
+ "null_any": 0,
+ "null_corpora": 40,
+ "rule_a": true,
+ "null_share_p_lt_001": 0.0007429130009775171,
+ "rule_b": true,
+ "calibrated": true,
+ "null_discoveries": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "null_mean": 0.0,
+ "null_min": 0,
+ "null_max": 0,
+ "planted_power": 0.315,
+ "planted_hits": 63,
+ "power_rule": false,
+ "planted_median_p": 7.101149409791463e-05
+}
