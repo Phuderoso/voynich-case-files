@@ -1,0 +1,11 @@
+G0 {'ZL3b_h1': 0.114061, 'ZL3b_h2': 0.077461, 'IT2a_h1': 0.091611, 'IT2a_h2': 0.078203} True
+FPR worlds done 254.3
+ZL3b_h1 FPR {'W_LEN': {'L50': 11, 'L25': 12, 'plain': 0}, 'W_FREQ': {'L50': 10, 'L25': 3, 'plain': 120}} L50
+ZL3b_h2 FPR {'W_LEN': {'L50': 13, 'L25': 13, 'plain': 0}, 'W_FREQ': {'L50': 5, 'L25': 2, 'plain': 41}} L50
+IT2a_h1 FPR {'W_LEN': {'L50': 14, 'L25': 11, 'plain': 0}, 'W_FREQ': {'L50': 20, 'L25': 24, 'plain': 73}} None
+IT2a_h2 FPR {'W_LEN': {'L50': 16, 'L25': 10, 'plain': 1}, 'W_FREQ': {'L50': 12, 'L25': 11, 'plain': 80}} L25
+gain curve + G-CTRL done 354.5
+ZL3b_h1 {'level': 'L50', 'ceiling': 0.0669199194870713, 'delta': 0.035, 'phi_star': 0.6957193313406461, 'G_CTRL': '200/200', 'G_POW': '191/200', 'pow_meanE': 0.033938698373015705}
+ZL3b_h2 {'level': 'L50', 'ceiling': 0.06212843321806868, 'delta': 0.035, 'phi_star': 0.7235304762562427, 'G_CTRL': '200/200', 'G_POW': '189/200', 'pow_meanE': 0.035372720589811925}
+IT2a_h2 {'level': 'L25', 'ceiling': 0.053734554578637024, 'delta': 0.035, 'phi_star': 0.7891175254772825, 'G_CTRL': '200/200', 'G_POW': '198/200', 'pow_meanE': 0.03447114452818349}
+gates 412.6
