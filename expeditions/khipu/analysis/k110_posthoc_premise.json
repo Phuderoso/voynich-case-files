@@ -1,0 +1,49 @@
+{
+ "KH0277": {
+  "okr_n": 43,
+  "okr_count10": 41,
+  "okr_max_run10": 34,
+  "kfg_n": 47,
+  "kfg_count10": 41,
+  "kfg_max_run10": 10,
+  "kfg_cords_value_differs_from_token_sum": 0,
+  "examples": []
+ },
+ "KH0449": {
+  "okr_n": 95,
+  "okr_count10": 54,
+  "okr_max_run10": 21,
+  "kfg_n": 95,
+  "kfg_count10": 0,
+  "kfg_max_run10": 0,
+  "kfg_cords_value_differs_from_token_sum": 5,
+  "examples": [
+   [
+    "p10",
+    "1",
+    "1TF(25.5,S),10"
+   ],
+   [
+    "p11",
+    "1",
+    "1TF(25.0,S),10"
+   ],
+   [
+    "p12",
+    "1",
+    "1TF(25.0,S),10"
+   ],
+   [
+    "p14",
+    "1",
+    "1TF(25.0,S),10"
+   ],
+   [
+    "p43",
+    "1101",
+    "1TF(2.5,S),1000;1TF(12.0,S),10;1TF(27.0,S),1"
+   ]
+  ]
+ },
+ "kfg_shared_3grams_KH0277_KH0449": []
+}

@@ -79,3 +79,32 @@ A smoke run (R 12, 5 plants, values shuffled within each khipu, seeds as above, 
 **Compute.** Smoke took 2 s; F0 and gates are expected at 1–3 min each, all under `timeout 600`.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `bff26d3`, gates `b6f530e`)
+Run 2026-12-05 ~05:57–06:05 PT, three stages, each under 40 s (F0 33 s, gates 33 s, real < 1 s); outputs `analysis/k110_f0.json`, `k110_gates.json`, `k110_real.json`, `k110_real.log`.
+
+**Gates (pushed before the real stage).** G0 pass. **F0 pass, exact:** the wrapped engine on the OKR (seed 20020) gives T_S 49.85, T_I 120.87, calibration 0.02 / 0.0, planted recovery 0.23 / 0.00, the five S pairs and the two I pairs with K006's scores. KFG corpus: **525 eligible khipus** (OKR 457), T_S **48.35**, T_I 94.16.
+**G-FPR pass:** calibration 0.04 (S), 0.02 (I). **G-POW at 7 cords FAILS: 0.40 < 0.5.** Consequence frozen in the prereg: a CHANGED verdict for a pair with a block ≤ 7 would have been read NOT TESTABLE; no pair came out CHANGED, so the failure removes no verdict. 6-cord recovery 0.21 (K006 0.23, K073 0.20).
+
+**H1, the five K006 pairs (S against T_S 48.35, one family-wise threshold over all pairs):**
+| Pair | Block | S on KFG | p_adj | Verdict |
+|---|---|---|---|---|
+| KH0362 · KH0049 | 12 | 140.17 | 0.00498 (floor) | **REPLICATED** |
+| KH0128 · KH0137 | 10 | 117.15 | 0.00498 (floor) | **REPLICATED** |
+| KH0305 · KH0301 | 10 | 77.24 | 0.00995 | **REPLICATED** |
+| KH0304 · KH0303 | 7 | 58.00 | 0.01493 | **REPLICATED** (power gate at 7 failed, irrelevant to a replication) |
+| KH0140 · KH0483 | – | – | – | **NOT TESTABLE as a pair**: KH0483 is absent (KFG merged it into KH0140) |
+All scores equal K006's and K073's to two decimals: R5 masking (K073) changes nothing for these blocks.
+**H2, K005's UR047/UR211 flag (KH0277 · KH0449):** the pair has **no shared 3-run at all** on KFG, so S and I are undefined and cannot exceed T_S 48.35 or T_I 94.16. By the frozen rule: **ARTEFACT STANDS**. (K006 on the OKR: the pair is gone under the run-preserving null; same reading.)
+**H3 short matches:** 6-cord recovery 0.21 < 0.5 → **NOT TESTABLE**, as in K006 and K073.
+**Other lists.** Seven pairs exceed T_S: the five above minus KH0483, plus **KH0377 · KH0590** (S 65.86, block 8, p_adj 0.00995), **KH0358 · KH0602** (60.97, block 6, 0.0149) and **KH0450 · KH0682** (51.22, block 7, 0.0398): the same three candidates K073 listed, all inter-museum (K106 audited the last; the first is K094's L3, confirmed). The I list holds one pair (KH0049 · KH0362, I 159.35); K006's second I pair (KH0140 · KH0483) is the merged record. No novelty claim.
+**Overall label (frozen rule): REPLICATED** (4 of 4 testable pairs; artefact stands; short matches not testable; one pair not testable by the merge).
+
+**Post hoc (disclosed, not a test; `tools/k110_posthoc_premise.py` → `analysis/k110_posthoc_premise.json`).** Why H2 stands: the premise is gone. K005's flag rested on a run of 10s in each khipu. On the OKR, KH0449 has 54 level-1 cords valued 10 (longest run 21). On the KFG, KH0449 has **0** pendants valued 10: its cord `value` was curated down (p10, p11, p12, p14: value 1 with the legacy token `1TF(25.x,S),10` still in the knot string; 5 cords differ from their token sum). KH0277 keeps its 41 tens but the longest run falls from 34 (OKR level 1) to 10 on the KFG pendants (47 vs 43 cords). So H2 "stands" partly by data change, not only by the null: the K006 null was not re-tested against the old run-of-10s pair. This is the same curation pattern K109 found for the zero-turn knots (value kept, wrong place code fixed).
+
+**Nothing in a published khipu result is overturned.** K006 is replicated; K005's artefact call stands; two table rows are added (K006, K005 artefact audit).
+
+**Seeds** 6566 (KFG null), 6567 (KFG plants); F0 used K006's seed 20020. Next free **6568**.
+Not run (declared in the prereg): the I score's power on KFG at 8+ cords; a KFG-only R5-masked K006 (that is K073).
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

@@ -1,0 +1,287 @@
+{
+ "T_S": 48.35,
+ "T_I": 94.16,
+ "n_sig_S": 7,
+ "n_sig_I": 1,
+ "sigS": [
+  {
+   "a": "KH0049",
+   "b": "KH0362",
+   "score": 140.17,
+   "block_len": 12,
+   "block": [
+    1856,
+    2578,
+    89,
+    974,
+    1146,
+    1095,
+    849,
+    790,
+    6485,
+    875,
+    1348,
+    754
+   ],
+   "p_adj": 0.004975124378109453,
+   "a_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP3550",
+   "b_museum": "Museum of World Culture 1938.45.0228",
+   "cls": "inter-khipu match"
+  },
+  {
+   "a": "KH0128",
+   "b": "KH0137",
+   "score": 117.15,
+   "block_len": 10,
+   "block": [
+    40,
+    9,
+    57,
+    30,
+    56,
+    80,
+    21,
+    8,
+    22,
+    12
+   ],
+   "p_adj": 0.004975124378109453,
+   "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA16148",
+   "b_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA47085",
+   "cls": "inter-khipu match"
+  },
+  {
+   "a": "KH0301",
+   "b": "KH0305",
+   "score": 77.24,
+   "block_len": 10,
+   "block": [
+    8,
+    1,
+    3,
+    1,
+    57,
+    5,
+    6,
+    2,
+    1236,
+    46
+   ],
+   "p_adj": 0.009950248756218905,
+   "a_museum": "Puruchuco Museum #3 Tex 641 Rt 639",
+   "b_museum": "Puruchuco Museum 2",
+   "cls": "inter-khipu match"
+  },
+  {
+   "a": "KH0377",
+   "b": "KH0590",
+   "score": 65.86,
+   "block_len": 8,
+   "block": [
+    22,
+    24,
+    28,
+    12,
+    14,
+    14,
+    8,
+    1
+   ],
+   "p_adj": 0.009950248756218905,
+   "a_museum": "Lowe Art Museum, University of Miami 57.172.002",
+   "b_museum": "Dallas Museum of Art B376,1983.W.2172",
+   "cls": "inter-khipu match"
+  },
+  {
+   "a": "KH0358",
+   "b": "KH0602",
+   "score": 60.97,
+   "block_len": 6,
+   "block": [
+    16,
+    105,
+    55,
+    239,
+    31,
+    52
+   ],
+   "p_adj": 0.014925373134328358,
+   "a_museum": "Museum of World Culture 1931.37.0002b",
+   "b_museum": "Dallas Museum of Art B399,1983.W.2177",
+   "cls": "inter-khipu match"
+  },
+  {
+   "a": "KH0303",
+   "b": "KH0304",
+   "score": 58.0,
+   "block_len": 7,
+   "block": [
+    22,
+    3,
+    9,
+    2,
+    156,
+    13,
+    12
+   ],
+   "p_adj": 0.014925373134328358,
+   "a_museum": "Puruchuco Museum 4a",
+   "b_museum": "Puruchuco Museum s/n",
+   "cls": "inter-khipu match"
+  },
+  {
+   "a": "KH0450",
+   "b": "KH0682",
+   "score": 51.22,
+   "block_len": 7,
+   "block": [
+    11,
+    16,
+    3,
+    10,
+    5,
+    3,
+    12
+   ],
+   "p_adj": 0.03980099502487562,
+   "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42513",
+   "b_museum": "Museum der Kulturen IVc.366.03",
+   "cls": "inter-khipu match"
+  }
+ ],
+ "sigI": [
+  {
+   "a": "KH0049",
+   "b": "KH0362",
+   "score": 159.35,
+   "block_len": 12,
+   "block": [
+    1856,
+    2578,
+    89,
+    974,
+    1146,
+    1095,
+    849,
+    790,
+    6485,
+    875,
+    1348,
+    754
+   ],
+   "p_adj": 0.004975124378109453,
+   "a_museum": "Museo Nacional de Arqueolog\u00eda, Antropolog\u00eda e Historia del Per\u00fa MNAAHP3550",
+   "b_museum": "Museum of World Culture 1938.45.0228",
+   "cls": "inter-khipu match"
+  }
+ ],
+ "okr_pair_verdicts": [
+  {
+   "pair": "KH0362\u00b7KH0049",
+   "score": 140.17,
+   "block_len": 12,
+   "p_adj": 0.004975124378109453,
+   "T_S": 48.35,
+   "verdict": "REPLICATED"
+  },
+  {
+   "pair": "KH0128\u00b7KH0137",
+   "score": 117.15,
+   "block_len": 10,
+   "p_adj": 0.004975124378109453,
+   "T_S": 48.35,
+   "verdict": "REPLICATED"
+  },
+  {
+   "pair": "KH0140\u00b7KH0483",
+   "verdict": "NOT TESTABLE as a pair",
+   "why": {
+    "KH0483": "absent from KFG"
+   }
+  },
+  {
+   "pair": "KH0305\u00b7KH0301",
+   "score": 77.24,
+   "block_len": 10,
+   "p_adj": 0.009950248756218905,
+   "T_S": 48.35,
+   "verdict": "REPLICATED"
+  },
+  {
+   "pair": "KH0304\u00b7KH0303",
+   "score": 58.0,
+   "block_len": 7,
+   "p_adj": 0.014925373134328358,
+   "T_S": 48.35,
+   "verdict": "REPLICATED"
+  }
+ ],
+ "artefact": {
+  "pair": "KH0277\u00b7KH0449",
+  "S": null,
+  "S_block": null,
+  "I": null,
+  "T_S": 48.35,
+  "T_I": 94.16,
+  "verdict": "ARTEFACT STANDS (not flagged under S or I)"
+ },
+ "new_pairs_S": [
+  {
+   "a": "KH0377",
+   "b": "KH0590",
+   "score": 65.86,
+   "block_len": 8,
+   "block": [
+    22,
+    24,
+    28,
+    12,
+    14,
+    14,
+    8,
+    1
+   ],
+   "p_adj": 0.009950248756218905,
+   "a_museum": "Lowe Art Museum, University of Miami 57.172.002",
+   "b_museum": "Dallas Museum of Art B376,1983.W.2172",
+   "cls": "inter-khipu match"
+  },
+  {
+   "a": "KH0358",
+   "b": "KH0602",
+   "score": 60.97,
+   "block_len": 6,
+   "block": [
+    16,
+    105,
+    55,
+    239,
+    31,
+    52
+   ],
+   "p_adj": 0.014925373134328358,
+   "a_museum": "Museum of World Culture 1931.37.0002b",
+   "b_museum": "Dallas Museum of Art B399,1983.W.2177",
+   "cls": "inter-khipu match"
+  },
+  {
+   "a": "KH0450",
+   "b": "KH0682",
+   "score": 51.22,
+   "block_len": 7,
+   "block": [
+    11,
+    16,
+    3,
+    10,
+    5,
+    3,
+    12
+   ],
+   "p_adj": 0.03980099502487562,
+   "a_museum": "Museum f\u00fcr V\u00f6lkerkunde (Ethnologische Museum) VA42513",
+   "b_museum": "Museum der Kulturen IVc.366.03",
+   "cls": "inter-khipu match"
+  }
+ ]
+}
