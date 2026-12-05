@@ -1,0 +1,80 @@
+{
+ "ZL3b": {
+  "n_P": 607,
+  "n_F": 170,
+  "n_ke": 3559,
+  "n_te": 1413,
+  "pages": 168,
+  "K": 7,
+  "blocks": 234,
+  "mixed_blocks": 78,
+  "tokens_in_mixed": 477,
+  "informative_frac": 0.6139,
+  "words": 34857,
+  "dropped_tokens": 212,
+  "excluded_first_word": {
+   "f": 39,
+   "k": 152,
+   "p": 347,
+   "t": 199
+  },
+  "gain_phi1_scrambled": 0.0510438321528633,
+  "cap": 0.04083506572229065,
+  "other_subset": {
+   "n_P": 339,
+   "n_F": 144,
+   "n_ke": 3559,
+   "n_te": 1413,
+   "pages": 149,
+   "K": 7,
+   "blocks": 208,
+   "mixed_blocks": 60,
+   "tokens_in_mixed": 242,
+   "informative_frac": 0.501
+  },
+  "bench_refs": {
+   "n_ke_bench": 93,
+   "n_te_bench": 24
+  }
+ },
+ "IT2a": {
+  "n_P": 602,
+  "n_F": 180,
+  "n_ke": 3537,
+  "n_te": 1410,
+  "pages": 169,
+  "K": 7,
+  "blocks": 238,
+  "mixed_blocks": 85,
+  "tokens_in_mixed": 520,
+  "informative_frac": 0.665,
+  "words": 34411,
+  "dropped_tokens": 80,
+  "excluded_first_word": {
+   "f": 41,
+   "k": 155,
+   "p": 351,
+   "t": 218
+  },
+  "gain_phi1_scrambled": 0.056928722124493195,
+  "cap": 0.04554297769959456,
+  "other_subset": {
+   "n_P": 339,
+   "n_F": 146,
+   "n_ke": 3537,
+   "n_te": 1410,
+   "pages": 148,
+   "K": 7,
+   "blocks": 196,
+   "mixed_blocks": 64,
+   "tokens_in_mixed": 253,
+   "informative_frac": 0.5216
+  },
+  "bench_refs": {
+   "n_ke_bench": 98,
+   "n_te_bench": 25
+  }
+ },
+ "delta": 0.0356,
+ "delta_rule": "min(0.0356, 0.8 x gain(phi=1) in each transcription), one common size"
+}
