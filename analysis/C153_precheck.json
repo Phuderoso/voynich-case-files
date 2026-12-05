@@ -1,0 +1,28 @@
+{
+ "stage": "precheck",
+ "seed": 12058,
+ "note": "controls only, no Voynich number",
+ "out": {
+  "Caesar": {
+   "plant_power": 20,
+   "plant_meanE": 0.04195030697899681,
+   "null_fpr05": 0,
+   "null_meanE": 0.0005137354274617247,
+   "nstrata": {
+    "L50": 26,
+    "L25": 36
+   }
+  },
+  "Dante": {
+   "plant_power": 20,
+   "plant_meanE": 0.03834402396336827,
+   "null_fpr05": 0,
+   "null_meanE": -0.003831058033406122,
+   "nstrata": {
+    "L50": 20,
+    "L25": 33
+   }
+  }
+ },
+ "runtime_s": 11.4
+}
