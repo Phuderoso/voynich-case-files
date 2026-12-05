@@ -44,3 +44,43 @@ Per transcription: G-FPR or G-CTRL fails → **NOT TESTABLE**; else Holm p ≤ 0
 `tools/c152_halves_diff_bootstrap.py` sha256 `ebe03652311fd94b314a8cd140ae115b48fb3054b32dd97572b209b0313feea9` (imports, unchanged: `tools/c147_pf_leave_quire_out.py` `0ff0a084…`, `tools/c146_pf_reversed_heldout.py` `fcc9c38b…`, `tools/c145_pf_substitution.py` `9eee594f…`). Precheck output `analysis/C152_precheck.json` sha256 `c398c127ddc394ff098eeda6055c24daa4e960bca098b8c7c7a10948e764c142`. Stages `gates`, then `real`; each under `timeout 600`, `OPENBLAS_NUM_THREADS=1`, 7 workers. Expected compute ≈ 4 min (gates) + 1–2 min (real). No amendment after the push unless committed and pushed before the number it touches.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## 7. Results (run 2026-12-05, gates ~04:31–04:36 PT, real 04:36 PT, UTC−7; prereg f77738c, gates 14b9bda pushed before the real stage; tool sha256 `ebe03652…` unchanged; no amendment)
+Gates took 4 min 6 s and the real stage 23 s, with no crash. Files: [C152_precheck.json](../analysis/C152_precheck.json), [C152_gates.json](../analysis/C152_gates.json), [C152_gates.log](../analysis/C152_gates.log), [C152_real.json](../analysis/C152_real.json), [C152_real.log](../analysis/C152_real.log), post hoc [C152_halfsample_posthoc.json](../analysis/C152_halfsample_posthoc.json), [C152_SHA256SUMS](../analysis/C152_SHA256SUMS).
+
+**Gates**
+
+| gate | ZL3b | IT2a | bar |
+|---|---|---|---|
+| G-FPR W-SCR, rejections at 0.05 / 600, upper (CP95) | 20 (0.021–0.051) | 22 (0.023–0.055) | ≤ 45 |
+| G-FPR W-SCR, lower | 24 (0.026–0.059) | 19 (0.019–0.049) | ≤ 45 |
+| G-FPR W-PAGE (real labels, random page split), upper | 9 (0.007–0.028) | 13 (0.012–0.037) | ≤ 45 |
+| G-FPR W-PAGE, lower | 15 (0.014–0.041) | 25 (0.027–0.061) | ≤ 45 |
+| G-CTRL ceiling plant φ = 1 in E: at 0.05 / 200 (at 0.025); mean recovered Δ vs ceiling gain | **183** (155); 0.0400 vs 0.0371 | **171** (138); 0.0363 vs 0.0404 | ≥ 140 and ≥ 0.7 × |
+| calibration: Δ_reg 0.0212 reached at φ (gain) | 0.426 (0.0212) | 0.422 (0.0213) | ≥ 0.95 Δ |
+| G-POW at Δ_reg, at 0.025 / 200 (at 0.05); mean recovered Δ | 37 (65); 0.0199 | 27 (58); 0.0173 | ≥ 160 |
+| G-DIR plant of the same size in O: upper at 0.05 / 200 (lower) | 1 (20) | 1 (33) | ≤ 20 |
+| **gates** | FPR ✓ CTRL ✓ POW ✗ DIR ✓ | FPR ✓ CTRL ✓ POW ✗ DIR ✓ | |
+
+The page bootstrap is calibrated, if anything conservative (W-PAGE 1.5–4 % in the upper tail). The pipeline recovers a planted gap: at the ceiling the recovered mean is the planted one. At the seen size the power is 19 % / 14 % at 0.025, as the precheck said (§0.2), so EXCLUDED is unavailable in both. A plant in the odd half moves Δ the other way (mean −0.010 / −0.012) and almost never reads as "even larger" (1/200).
+
+**Primary (B 2,000; R 10,000 for the observed excesses, R 200 per replicate; Holm over 2; H1: Δ > 0)**
+
+| cell | excess E (D, null mean) | excess O (D, null mean) | **Δ** | boot SE | 95 % CI | p_up | p_low | Holm | label |
+|---|---|---|---|---|---|---|---|---|---|
+| ZL3b | +0.0340 (0.0481, 0.0141) | +0.0123 (0.0091, −0.0033) | **+0.0217** | 0.0152 | −0.0091 … +0.0503 | 0.0995 | 0.901 | 0.199 | **NOT TESTABLE** (not detected, low power) |
+| IT2a | +0.0304 (0.0382, 0.0078) | +0.0127 (0.0115, −0.0012) | **+0.0177** | 0.0161 | −0.0129 … +0.0497 | 0.164 | 0.837 | 0.199 | **NOT TESTABLE** (not detected, low power) |
+
+**Case-level answer: NOT TESTABLE — not detected, low power.** The gap seen in C146/C147 is reproduced exactly as a point estimate (+0.022 / +0.018), but it is 1.4 / 1.1 bootstrap SE from zero, and the 95 % intervals run from about −0.01 to +0.05. A gap of the seen size is neither established nor excluded: at that size this design sees it about one time in six. No +REVERSED flag.
+
+**Registered secondary (seed 12041): exact quire-split enumeration.** Over all 5,005 choices of 6 of the 15 token-bearing quires as pseudo-E: the real odd/even split gives Δ +0.0206 / +0.0185 (R 200), the splits have mean +0.0008 / +0.0010 and sd 0.0148 / 0.0164 (5–95 %: −0.020 … +0.025 / −0.020 … +0.028). **Rank p (Δ ≥ real) = 0.114 / 0.223**, two-sided 0.177 / 0.354. Parity is not special: roughly one quire split in nine (ZL3b) or five (IT2a) shows a gap at least as large. Quire-to-quire spread alone produces gaps of this size.
+
+**Leave-one-quire-out of Δ (R 2,000).** Removing **quire N** (even half) takes the gap away: Δ +0.0009 (ZL3b) / −0.0033 (IT2a). Every other removal leaves Δ between +0.019 and +0.033 (ZL3b) / +0.014 and +0.029 (IT2a). Removing M (odd half) raises it to +0.029 / +0.020, as C147 saw. So the even-over-odd gap without T is quire N's (C147 had N as the second most influential quire, after T).
+
+**Post hoc, not registered (Kryptos's rule 7, bootstrap guards; seed 12042).** The bootstrap CIs cover their own estimates (both). Half-sample without replacement (1,000 halves of each half's pages; `tools/c152_halfsample_posthoc.py`): Δ_half mean +0.020 / +0.016, sd 0.0173 / 0.0178, 2.5–97.5 % −0.014 … +0.055 / −0.017 … +0.050, share ≤ 0 0.12 / 0.18. Slightly wider than the with-replacement bootstrap (0.0152 / 0.0161), same reading.
+
+**What this does and does not say.** It says the C147 descriptive line "the even half stays stronger than the odd half without T" cannot be upheld as a finding: the gap is within page noise, it is no larger than many random quire splits give, and it is carried by one quire (N). It does **not** say the halves are equal (no EXCLUDED: the test is underpowered at the seen size), and it changes nothing in C146/C147: the reversed left pairing itself stands in both halves and without T. Nothing about meaning; direction post hoc.
+
+Seeds used: 12036 (precheck), 12037 (FPR worlds), 12038 (calibration), 12039 (plants), 12040 (real), 12041 (secondary / LOQO), 12042 (post hoc half-sample). **Next free 12043.** `VERDICTS.csv`: 2 rows (C152, ZL3b / IT2a, NOT TESTABLE, "not detected, low power").
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
