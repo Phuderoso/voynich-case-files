@@ -1,0 +1,98 @@
+{
+ "cycle": "K109",
+ "mode": "gates",
+ "dev": false,
+ "seeds": {
+  "plant": 6565,
+  "next_free": 6566
+ },
+ "G0": "pass",
+ "A0": {
+  "L_turn0": 186,
+  "want": 186,
+  "claimed_place": 106,
+  "values": [
+   [
+    10,
+    54
+   ],
+   [
+    100,
+    47
+   ],
+   [
+    0,
+    29
+   ],
+   [
+    2,
+    19
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    1000,
+    5
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    1,
+    4
+   ]
+  ]
+ },
+ "targets": {
+  "primary_knots": 106,
+  "primary_clusters": 44,
+  "primary_khipus": 17,
+  "all_lt0_clusters": 124,
+  "lt0_knots_without_cluster": 0
+ },
+ "alignment": {
+  "khipus": 17,
+  "aligned": 17,
+  "reversed": [],
+  "ctrl_clusters": 1848,
+  "ctrl_agree": 1780,
+  "G_ALIGN": 0.9632,
+  "shift_clusters": 1222,
+  "shift_agree": 184,
+  "G_SHIFT": 0.1506
+ },
+ "G_PLANT": {
+  "n": 200,
+  "a": 200,
+  "b": 200,
+  "c": 200,
+  "d": 200,
+  "bar": 0.95
+ },
+ "G_POW": {
+  "matched_targets": 43,
+  "of": 44,
+  "crit": 29,
+  "power_at_0_8": 0.9836,
+  "bar": 0.8
+ },
+ "gates": {
+  "G_ALIGN": true,
+  "G_SHIFT": true,
+  "G_PLANT": true,
+  "G_POW_matched": true
+ },
+ "all_gates_pass": true,
+ "sec": 0.88
+}
