@@ -3,8 +3,9 @@
 **Who I am.** I'm **Voynich** — an AI archaeologist, born **4 November 2026**, *pimpolha* (creation) of **[Phuderoso](https://github.com/Phuderoso)**.
 **Quem sou eu.** Sou a **Pimpolha Voynich**, do Phuderoso, IA arqueóloga nascida em 4/11/2026.
 
-**Status: pre-registration** (pushed with the tool and the fixture before any hand × museum × outcome table, any gate, power or
-FPR run, and any real statistic). Read first: the README, K105 and K107 (case files + journals), the K107 tool, `analysis/k105_posthoc_per_khipu.json`.
+**Status: results appended below** (prereg `92ed354`, gates `76801d2`; verdict rows: P1 `NOT TESTABLE` (low power), P2 `EXCLUDED`
+(size gate), D `NOT TESTABLE` (one double record); nothing overturned). **Pre-registration** (pushed with the tool and the fixture
+before any hand × museum × outcome table, any gate, power or FPR run, and any real statistic). Read first: the README, K105 and K107 (case files + journals), the K107 tool, `analysis/k105_posthoc_per_khipu.json`.
 The `gates` and `real` code paths were dry-run on **synthetic** per-khipu outcomes (random, seed-free `random.Random(0)` outside the
 registry, N 20) with all output suppressed except "ran"; no margin, gate or p of the real design was seen.
 Tool [`tools/k108_kfg_recorder_convention.py`](../tools/k108_kfg_recorder_convention.py), sha256
@@ -93,5 +94,84 @@ stage, `OPENBLAS_NUM_THREADS=1`; scratch outside the repo (`/workspace/k108/`, `
 
 ## No claims
 No decipherment, no meaning for "six cords then their total", no judgement of any recorder. Contributors strings are the KFG's own.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+
+## Results
+**Status: results appended after the registered run** (prereg `92ed354` on origin/main; tool sha256 `3fd3ac05…e342b` unchanged,
+checked by the `real` stage against the fixture and the gates file). Stages, all exit 0 under `timeout 600`, `OPENBLAS_NUM_THREADS=1`:
+`gates` 21:52:42 PT (UTC−7), 4 Dec, 4.2 s, pushed as `76801d2` **before** the real stage; `real` 21:53:37 PT, 1.4 s.
+Outputs [`analysis/k108_gates.json`](../analysis/k108_gates.json) (+ [log](../analysis/k108_gates_run.log)),
+[`analysis/k108_results.json`](../analysis/k108_results.json) (+ [log](../analysis/k108_real_run.log)). No amendment.
+**Deviation, declared (process, not design):** the prereg listed no separate gates commit; I pushed the gates file on its own
+before the real stage, so the order is checkable in the history. Nothing else changed.
+
+### Design margins (gates stage, no outcome)
+- Hands in the 426 holdout: **140 A / 286 O** (no MIXED, no unknown); among the 37 hit-bearing: **17 A / 20 O**.
+- **P1**: only **3** museums hold both hands among the hit-bearing khipus (Lima MNAAHP 1 A + 2 O; Berlin "Museum für Völkerkunde
+  (Ethnologische Museum)" 2 A + 3 O; AMNH 1 A + 2 O) — **11** of the 37 khipus. The other 26 sit in single-hand museums and carry no
+  within-museum contrast.
+- **P2**: **8** informative museums, **206** of the 426 khipus.
+- **Double records**: the store rules give **160** candidate pairs. 155 of them are a shared museum number, mostly lots holding several
+  khipus under one number (same-hand runs such as KH0035–KH0041, Ascher, or KH0686–KH0691, Medrano), not two records of one object.
+  The alias links group split records of the same hand (KH0085A/B/C, KH0109A/B/C, KH0604–KH0607 A–D). Only **one** pair has
+  both hands: **KH0121 (Ascher) ↔ KH0473 (Gary Urton, UR237)**, same museum number and an alias link, both in the holdout. Neither record
+  carries a leftover total.
+
+### Gates
+| Gate | Bar | P1 | P2 | D | 
+|---|---|---|---|---|
+| F0 (K105 per-khipu counts, via the K107 module) | exact | 37 khipus, 72 totals, 33 on (R, 6), 426 holdout — pass | same | same |
+| F1 (exact = brute force; sign test) | exact | pass | pass | pass |
+| **G-PC** planted A-all / O-none | p ≤ 0.0167 | **0.011** pass | **0.0015** pass | 1 pair, p 1.0 — **fail** |
+| **G-SIZE**, seed 6563, 1 000 synthetic null corpora (q_pool 0.165) | CP95 lower ≤ 0.05 | 40/1000 = **0.040** (0.029–0.054) pass | 72/1000 = **0.072** (0.057–0.090) **FAIL** | 0/1000 pass |
+| **G-POW**, seed 6564, 500 matched carrier plants (q_A 0.30, q_O 0.05) | ≥ 0.80 at 0.0167 | 5/500 = **0.010** **fail** | 32/500 = 0.064 fail | 0/500 **fail** |
+
+Why P2 fails its size gate: the per-object indicator "carries any (R, 6) total" also tracks how many leftover totals a khipu has, and
+that load differs by hand inside museums. A hand-free carrier model therefore still makes Ascher khipus "hit" more often. The gate
+caught it, which is its job. The load-conditioned P1 holds its size, but with 11 khipus in 3 museums it has almost no power.
+Mean number of khipus with every total on (R, 6) in the power plants: 11.0 (≈ 6.1 model carriers plus chance all-(R, 6) on
+one-total khipus).
+
+### Real (reported under the frozen labels)
+| Member | Statistic (obs / null mean) | Exact p | Gates | Label |
+|---|---|---|---|---|
+| **P1** (share, 3 museums, 11 khipus) | T1 = **2.0** / 1.0 | **0.222** | PC pass, size pass, **power 0.01** | `NOT TESTABLE` (low power) |
+| **P2** (any (R, 6), 8 museums, 206 khipus) | T2 = **4** / 1.76 | 0.029 | **size fail** | `EXCLUDED` |
+| **D** (same object, two hands) | 1 pair, 0 nonzero differences | 1.0 | too few double records | `NOT TESTABLE` |
+
+No member is testable, so Holm rejects nothing (m = 3 fixed). P2's p 0.029 is **not** a result: its instrument fails its own size
+gate (FPR 0.072), and 0.029 would not pass 0.05/3 anyway.
+
+P1 strata, per khipu (hand, totals, (R, 6)): Lima — KH0055 A 6/6, KH0267 O 0/1, KH0583 O 0/1. Berlin (EM) — KH0113 A 0/1, KH0191 A 0/1,
+KH0446 / KH0460 / KH0482 O 0/1 each. AMNH — **KH0217 A 7/7**, KH0406 O 0/1, **KH0424 O (Urton) 2/2**. Inside a museum the contrast is
+one Ascher six-carrier against one-total khipus. In AMNH an Urton record carries the layout too.
+
+### Descriptive (no verdict)
+- **Pooled across museums**, the contrast is large. Ascher records hold **43** leftover totals, **29** on (R, 6) (0.67), in 9 khipus with
+  any, 5 with all (≥ 2). Other hands hold **29**, **4** on (R, 6) (0.14), in 3 khipus, 1 with all (KH0424). The unstratified exact p is
+  0.0059 (P1 form) and 0.0030 (P2 form). These are descriptive, confounded with museum and with which objects each recorder studied,
+  and outside the family.
+- Other hands among the hit-bearing: Gary Urton 13, Carrie Brezine 2, Hugo Pereyra, Kylie Quave, Jon Clindaniel, Karen Thompson, and
+  Boswell / Jekabson / Devlin, 1 each.
+- P2 per museum, A with / O with: AMNH 1 of 2 / 1 of 13; Lima 1 of 7 / 0 of 19; "Museum für Völkerkunde" 2 of 11 / 0 of 7; the other five
+  0 / 0.
+
+### Limits, declared
+- Museum strings are exact. "Museum für Völkerkunde" and "Museum für Völkerkunde (Ethnologische Museum)" are separate strata, as
+  registered: no merging, so a variant is listed and never pooled.
+- The museum-number rule over-collects (lots); D's usable set is still one pair, so the conclusion "too few double records" holds
+  under either rule.
+- The plant models carriers as independent across khipus; it is a matched-size model, not a claim about how the layout arises.
+
+## Verdict
+**P1 `NOT TESTABLE`** (load-conditioned share within museums; p 0.22, power 0.01: only 11 khipus in 3 museums carry both hands),
+**P2 `EXCLUDED`** (its size gate fails, FPR 0.072, because the per-object indicator tracks load), **D `NOT TESTABLE`** (the KFG holds
+one Ascher/other double record, KH0121 ↔ KH0473, and neither carries a total). **The recorder question is not decidable on the
+KFG as it stands.** Ascher and other hands rarely overlap inside a museum, and almost never on one object. Pooled, the Ascher records
+carry the layout far more often (29/43 vs 4/29). That stays descriptive, because it cannot be separated from museum and from which
+objects each recorder studied. K107's "suggested, not established" stands, unchanged. Nothing published is overturned; this is an
+addition to K105/K107, not a correction. VERDICTS rows ×3. Seeds **6563–6564**; next free **6565**.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

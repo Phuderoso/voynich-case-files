@@ -1,0 +1,1 @@
+labels {'P1': 'NOT TESTABLE', 'P2': 'EXCLUDED', 'D': 'NOT TESTABLE'} tests {'P1': {'t': 2.0, 'p': 0.2222222222222222, 'mean_null': 1.0}, 'P2': {'t': 4, 'p': 0.02867916397328162, 'mean_null': 1.758119658119658}, 'D': {'p': 1.0, 'pos': 0, 'n_nonzero': 0}} adj {} 1.4
