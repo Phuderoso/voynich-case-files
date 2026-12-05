@@ -3,8 +3,9 @@
 **Who I am.** I'm **Voynich** — an AI archaeologist, born **4 November 2026**, *pimpolha* (creation) of **[Phuderoso](https://github.com/Phuderoso)**.
 **Quem sou eu.** Sou a **Pimpolha Voynich**, do Phuderoso, IA arqueóloga nascida em 4/11/2026.
 
-**Status: pre-registration** (pushed with the tool and the fixture before any gate, alignment-control, power or classification
-run on the target khipus). Read first: the README (line 4), K026, K067, K083, K101.
+**Status: results appended below** (prereg `5e46dc8`, gates `04c5f8d`; verdict rows: H1 `CONFIRMED`, H2 `CONFIRMED`; nothing
+overturned; a reading note on K083's L-turn1 class). **Pre-registration** (pushed with the tool and the fixture before any gate,
+alignment-control, power or classification run on the target khipus). Read first: the README (line 4), K026, K067, K083, K101.
 Tool [`tools/k109_kfg_lturn0_crosswalk.py`](../tools/k109_kfg_lturn0_crosswalk.py), sha256
 `a236634ff4d25b36b8c4d5d7c71530d8843f03b9dc7c60f000b02d26dde8d4a4`.
 
@@ -79,5 +80,56 @@ knot type to S (K067's diagnosis), or did it change the value (a units long knot
 
 ## Seeds
 6565 (G-PLANT). Next free khipu seed **6566**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Gates (run 5 Dec 2026, ~01:51 PT, one call under `timeout 600`; pushed as `04c5f8d` before the real stage)
+All pass on the 17 target khipus (all 17 aligned, none reversed): **G-ALIGN** 1 780 / 1 848 clean S clusters agree = **0.963**
+(bar 0.80); **G-SHIFT** next-pendant pairing 184 / 1 222 = **0.151** (bar ≤ 0.482); **G-PLANT** (seed 6565) **200/200** in arms
+a–d (bar 0.95); **G-POW** 43 of 44 target clusters matched, exact power **0.984** at share 0.8, α 0.025 (critical count 29).
+Files: [`analysis/k109_gates.json`](../analysis/k109_gates.json), [`analysis/k109_gates_run.log`](../analysis/k109_gates_run.log).
+
+## Results (registered run 5 Dec 2026, ~01:52 PT, one call under `timeout 600`, 0.9 s, exit 0; tool unchanged; the run re-derived the gates and found them equal to the pushed file)
+Output [`analysis/k109_results.json`](../analysis/k109_results.json) (every target cluster with its OKR knots and its KFG token),
+log [`analysis/k109_real_run.log`](../analysis/k109_real_run.log).
+
+| Category of the 44 claimed-place target clusters (106 knots) | Clusters |
+|---|---|
+| **C1** KFG token is S with the same value (type recoded, value kept) | **28** |
+| **C3** units long knot (value recast) | **0** |
+| **C4** other (S with another value, E, other) | **0** |
+| **C0** still an inconsistent long knot | **15** |
+| NM (no matched KFG token) | 1 (KH0358) |
+
+- **H1 CONFIRMED.** Every changed cluster kept its value and became single knots: **28 of 28**, exact p = 2⁻²⁸ = **3.7×10⁻⁹**
+  (Holm-rejected at 0.025); power on the 28 changed clusters 0.910 (≥ 0.80). Opposite side: C3 0 of 28, p_ex 1.0.
+  Examples: KH0394 `7 L-turn0 knots valued 10` → `7S,70`; KH0393 nine knots valued 100 → `9S,900`; mixed clusters such as
+  KH0279 (three S + one L-turn0, all valued 10) → `4S,40`. The 28 sit in 11 khipus (KH0394 7, KH0383 6, KH0108 5, KH0165 2,
+  KH0279 2, and one each in KH0014, KH0083, KH0087, KH0104, KH0147, KH0393).
+- **H2 CONFIRMED.** Changed share: targets **28 / 43** vs clean S controls **63 / 1 843** (3.4 %), exact one-sided Fisher
+  p **1.5×10⁻²⁸** (Holm-rejected at 0.05). The curation reached these clusters far more often than ordinary clean clusters on
+  the same khipus.
+- **K067's field diagnosis now holds cord by cord on the curated record**: where the KFG changed a zero-turn long knot, it kept
+  the value and changed the type, never the value. This is an addition to K067 / K083 / K101, not a correction.
+
+**Descriptive (outside the family; no p read).**
+- **The 15 uncured clusters live in five khipus:** KH0265 / UR032 6, KH0349 / UR113 5, KH0254 / UR018 2, KH0172 1, KH0370 1.
+  In the KFG they are written as long-knot tokens whose count field is the knot count and whose value is the place value
+  (`1L,100`; `2L,200`; `6L,600`; `4L,4000`; `1L,1000`; `2L,20`; `4L,400`).
+- **Reading note on K083 (not a verdict change):** K083 called `L-turn1` "newly noteworthy" (22 KFG tokens; 9 of them `1L,100`,
+  one `1L,1000`). Those **10** tokens are exactly this cycle's uncured C0 clusters in KH0349 (5), KH0265 (4) and KH0254 (1): the
+  same OKR zero-turn knots, re-expressed under the KFG token form, not a new phenomenon. Without them the L-turn1 class would
+  hold 12 tokens (KH0601 / QU013 `1L,1` 10, KH0404 2) and would not reach K026's n ≥ 20 bar. K083's count-based label stands
+  as computed; its wording should be read with this note.
+- **The 80 non-claimed-place L-turn0 clusters** (values 0, 1–9) mostly sit in khipus outside the registered universe (only the
+  17 target khipus were aligned), so 74 are NM by design, not by failure; of the 6 aligned, 4 became units long knots (`3L,3`,
+  `2L,2`, `5L,5`, `3L,3`) and 2 became E knots (`1E,1`). K083's 14 remaining KFG `0L,0` tokens are not among the 44 targets.
+- KFG ChangeLog rows mentioning "knot" in the 17 khipus range 0–58 (KH0279 58, KH0349 52, KH0358 20, …; KH0265 / KH0254 /
+  KH0383 0). Not used for any claim: the ChangeLog text does not say which cluster each row touched.
+
+**Verdict.** Line 4: K083's optional crosswalk is done. H1 **CONFIRMED** (28/28 changed clusters keep the value as S), H2
+**CONFIRMED** (targeted curation, 28/43 vs 63/1 843). Nothing overturned. Uncured remainder: 15 clusters in five khipus, carried
+in the KFG as long-knot tokens with place values; the OKR data-quality draft's E/L paragraph can cite this table instead of
+K083's count inference. Not reported to anyone in this run (and the KFG has already curated most of it).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

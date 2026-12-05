@@ -1,0 +1,2314 @@
+{
+ "cycle": "K109",
+ "mode": "real",
+ "dev": false,
+ "seeds": {
+  "plant": 6565,
+  "next_free": 6566
+ },
+ "G0": "pass",
+ "A0": {
+  "L_turn0": 186,
+  "want": 186,
+  "claimed_place": 106,
+  "values": [
+   [
+    10,
+    54
+   ],
+   [
+    100,
+    47
+   ],
+   [
+    0,
+    29
+   ],
+   [
+    2,
+    19
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    1000,
+    5
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    1,
+    4
+   ]
+  ]
+ },
+ "targets": {
+  "primary_knots": 106,
+  "primary_clusters": 44,
+  "primary_khipus": 17,
+  "all_lt0_clusters": 124,
+  "lt0_knots_without_cluster": 0
+ },
+ "alignment": {
+  "khipus": 17,
+  "aligned": 17,
+  "reversed": [],
+  "ctrl_clusters": 1848,
+  "ctrl_agree": 1780,
+  "G_ALIGN": 0.9632,
+  "shift_clusters": 1222,
+  "shift_agree": 184,
+  "G_SHIFT": 0.1506
+ },
+ "G_PLANT": {
+  "n": 200,
+  "a": 200,
+  "b": 200,
+  "c": 200,
+  "d": 200,
+  "bar": 0.95
+ },
+ "G_POW": {
+  "matched_targets": 43,
+  "of": 44,
+  "crit": 29,
+  "power_at_0_8": 0.9836,
+  "bar": 0.8
+ },
+ "gates": {
+  "G_ALIGN": true,
+  "G_SHIFT": true,
+  "G_PLANT": true,
+  "G_POW_matched": true
+ },
+ "all_gates_pass": true,
+ "real": {
+  "counts": {
+   "C0": 15,
+   "C1": 28,
+   "NM": 1
+  },
+  "matched": 43,
+  "changed": 28,
+  "power_changed": 0.91,
+  "H1": {
+   "stat": "C1 among changed",
+   "k": 28,
+   "n": 28,
+   "p": 3.725290298461914e-09,
+   "p_exact": "1/268435456",
+   "holm_reject": true,
+   "label": "CONFIRMED"
+  },
+  "H1_opposite": {
+   "stat": "C3 among C1+C3",
+   "k": 0,
+   "n": 28,
+   "p": 1.0
+  },
+  "H2": {
+   "target_changed": 28,
+   "target_matched": 43,
+   "ctrl_changed": 63,
+   "ctrl_matched": 1843,
+   "p": 1.47559262630907e-28,
+   "holm_reject": true,
+   "label": "CONFIRMED"
+  }
+ },
+ "descriptive": {
+  "all186_clusters": {
+   "C0": 15,
+   "NM": 75,
+   "C1": 28,
+   "C4": 2,
+   "C3": 4
+  },
+  "nonprimary": {
+   "NM": 74,
+   "C4": 2,
+   "C3": 4
+  },
+  "by_khipu": {
+   "KH0014": {
+    "C1": 1
+   },
+   "KH0083": {
+    "C1": 1
+   },
+   "KH0087": {
+    "C1": 1
+   },
+   "KH0104": {
+    "C1": 1
+   },
+   "KH0108": {
+    "C1": 5
+   },
+   "KH0147": {
+    "C1": 1
+   },
+   "KH0165": {
+    "C1": 2
+   },
+   "KH0172": {
+    "C0": 1
+   },
+   "KH0254": {
+    "C0": 2
+   },
+   "KH0265": {
+    "C0": 6
+   },
+   "KH0279": {
+    "C1": 2
+   },
+   "KH0349": {
+    "C0": 5
+   },
+   "KH0358": {
+    "NM": 1
+   },
+   "KH0370": {
+    "C0": 1
+   },
+   "KH0383": {
+    "C1": 6
+   },
+   "KH0393": {
+    "C1": 1
+   },
+   "KH0394": {
+    "C1": 7
+   }
+  },
+  "c4_tokens": [],
+  "changelog_knot_rows": {
+   "KH0254": 0,
+   "KH0147": 1,
+   "KH0165": 5,
+   "KH0172": 2,
+   "KH0014": 3,
+   "KH0279": 58,
+   "KH0083": 1,
+   "KH0349": 52,
+   "KH0358": 20,
+   "KH0370": 4,
+   "KH0104": 6,
+   "KH0108": 9,
+   "KH0265": 0,
+   "KH0087": 2,
+   "KH0394": 6,
+   "KH0383": 0,
+   "KH0393": 11
+  }
+ },
+ "rows": [
+  {
+   "cl": 1000092,
+   "kh": "KH0254",
+   "kfg_cord": "p10",
+   "V": 4000,
+   "m": 4,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     1000
+    ],
+    [
+     "L",
+     0.0,
+     1000
+    ],
+    [
+     "L",
+     0.0,
+     1000
+    ],
+    [
+     "L",
+     0.0,
+     1000
+    ]
+   ],
+   "kfg_tok": "4L(5.0),4000"
+  },
+  {
+   "cl": 1000139,
+   "kh": "KH0254",
+   "kfg_cord": "p10s1",
+   "V": 1000,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     1000
+    ]
+   ],
+   "kfg_tok": "1L(5.5),1000"
+  },
+  {
+   "cl": 1009569,
+   "kh": "KH0147",
+   "kfg_cord": "p146s1",
+   "V": 100,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1S(9.0),100"
+  },
+  {
+   "cl": 1013119,
+   "kh": "KH0165",
+   "kfg_cord": "p54",
+   "V": 600,
+   "m": 6,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "6S(14.5),600"
+  },
+  {
+   "cl": 1013120,
+   "kh": "KH0165",
+   "kfg_cord": "p54",
+   "V": 70,
+   "m": 7,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "7S(19.5),70"
+  },
+  {
+   "cl": 1013606,
+   "kh": "KH0172",
+   "kfg_cord": "p19",
+   "V": 20,
+   "m": 2,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "2L(17.5),20"
+  },
+  {
+   "cl": 1016912,
+   "kh": "KH0014",
+   "kfg_cord": "p55",
+   "V": 10,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "1S(9.0),10"
+  },
+  {
+   "cl": 1019511,
+   "kh": "KH0279",
+   "kfg_cord": "p138",
+   "V": 40,
+   "m": 4,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "4S(12.5),40"
+  },
+  {
+   "cl": 1019696,
+   "kh": "KH0279",
+   "kfg_cord": "p93s2",
+   "V": 10,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "1S(2.5),10"
+  },
+  {
+   "cl": 1022663,
+   "kh": "KH0083",
+   "kfg_cord": "p7s1",
+   "V": 20,
+   "m": 2,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "2S(9.0),20"
+  },
+  {
+   "cl": 1024935,
+   "kh": "KH0349",
+   "kfg_cord": "p317",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(4.0),100"
+  },
+  {
+   "cl": 1024940,
+   "kh": "KH0349",
+   "kfg_cord": "p319",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(3.0),100"
+  },
+  {
+   "cl": 1024953,
+   "kh": "KH0349",
+   "kfg_cord": "p323s2s1",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(2.0),100"
+  },
+  {
+   "cl": 1024956,
+   "kh": "KH0349",
+   "kfg_cord": "p323s2s1s1",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(2.0),100"
+  },
+  {
+   "cl": 1024973,
+   "kh": "KH0349",
+   "kfg_cord": "p332",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(5.5),100"
+  },
+  {
+   "cl": 1025330,
+   "kh": "KH0358",
+   "kfg_cord": null,
+   "V": 30,
+   "m": 3,
+   "cat": "NM",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": null
+  },
+  {
+   "cl": 1026059,
+   "kh": "KH0370",
+   "kfg_cord": "p5",
+   "V": 400,
+   "m": 4,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "S",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "4L(4.5),400"
+  },
+  {
+   "cl": 1026856,
+   "kh": "KH0104",
+   "kfg_cord": "p17",
+   "V": 10,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "1S(6.5),10"
+  },
+  {
+   "cl": 1027085,
+   "kh": "KH0108",
+   "kfg_cord": "p10",
+   "V": 30,
+   "m": 3,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "3S(16.0),30"
+  },
+  {
+   "cl": 1027120,
+   "kh": "KH0108",
+   "kfg_cord": "p27",
+   "V": 40,
+   "m": 4,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "4S(18.5),40"
+  },
+  {
+   "cl": 1027213,
+   "kh": "KH0108",
+   "kfg_cord": "p66s1",
+   "V": 40,
+   "m": 4,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "4S(16.5),40"
+  },
+  {
+   "cl": 1027226,
+   "kh": "KH0108",
+   "kfg_cord": "p72",
+   "V": 30,
+   "m": 3,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "3S(15.0),30"
+  },
+  {
+   "cl": 1027234,
+   "kh": "KH0108",
+   "kfg_cord": "p76",
+   "V": 50,
+   "m": 5,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "5S(24.0),50"
+  },
+  {
+   "cl": 1029153,
+   "kh": "KH0265",
+   "kfg_cord": "p29",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(4.0),100"
+  },
+  {
+   "cl": 1029154,
+   "kh": "KH0265",
+   "kfg_cord": "p30",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(5.0),100"
+  },
+  {
+   "cl": 1029160,
+   "kh": "KH0265",
+   "kfg_cord": "p35",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(2.5),100"
+  },
+  {
+   "cl": 1029161,
+   "kh": "KH0265",
+   "kfg_cord": "p36",
+   "V": 100,
+   "m": 1,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1L(2.0),100"
+  },
+  {
+   "cl": 1029163,
+   "kh": "KH0265",
+   "kfg_cord": "p37",
+   "V": 200,
+   "m": 2,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "2L(2.0),200"
+  },
+  {
+   "cl": 1029165,
+   "kh": "KH0265",
+   "kfg_cord": "p38",
+   "V": 600,
+   "m": 6,
+   "cat": "C0",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "6L(4.0),600"
+  },
+  {
+   "cl": 1033284,
+   "kh": "KH0087",
+   "kfg_cord": "p1",
+   "V": 20,
+   "m": 2,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "2S(8.5),20"
+  },
+  {
+   "cl": 1036877,
+   "kh": "KH0394",
+   "kfg_cord": "p2",
+   "V": 200,
+   "m": 2,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "2S(3.0),200"
+  },
+  {
+   "cl": 1036880,
+   "kh": "KH0394",
+   "kfg_cord": "p4",
+   "V": 300,
+   "m": 3,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "3S(4.0),300"
+  },
+  {
+   "cl": 1036897,
+   "kh": "KH0394",
+   "kfg_cord": "p12",
+   "V": 70,
+   "m": 7,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "7S(8.5),70"
+  },
+  {
+   "cl": 1036899,
+   "kh": "KH0394",
+   "kfg_cord": "p13",
+   "V": 90,
+   "m": 9,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ],
+    [
+     "S",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "9S(10.0),90"
+  },
+  {
+   "cl": 1036904,
+   "kh": "KH0394",
+   "kfg_cord": "p17",
+   "V": 100,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1S(2.5),100"
+  },
+  {
+   "cl": 1036905,
+   "kh": "KH0394",
+   "kfg_cord": "p18",
+   "V": 100,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "1S(2.5),100"
+  },
+  {
+   "cl": 1036906,
+   "kh": "KH0394",
+   "kfg_cord": "p18",
+   "V": 10,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "1S(9.0),10"
+  },
+  {
+   "cl": 1036966,
+   "kh": "KH0383",
+   "kfg_cord": "p2s1",
+   "V": 20,
+   "m": 2,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "2S(23.0),20"
+  },
+  {
+   "cl": 1036979,
+   "kh": "KH0383",
+   "kfg_cord": "p3",
+   "V": 200,
+   "m": 2,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "2S(21.5),200"
+  },
+  {
+   "cl": 1036980,
+   "kh": "KH0383",
+   "kfg_cord": "p3",
+   "V": 10,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "1S(29.0),10"
+  },
+  {
+   "cl": 1036989,
+   "kh": "KH0383",
+   "kfg_cord": "p4",
+   "V": 200,
+   "m": 2,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "2S(21.5),200"
+  },
+  {
+   "cl": 1037204,
+   "kh": "KH0383",
+   "kfg_cord": "p13s5",
+   "V": 10,
+   "m": 1,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "1S(9.0),10"
+  },
+  {
+   "cl": 1037221,
+   "kh": "KH0383",
+   "kfg_cord": "p15s2",
+   "V": 70,
+   "m": 7,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ],
+    [
+     "L",
+     0.0,
+     10
+    ]
+   ],
+   "kfg_tok": "7S(23.5),70"
+  },
+  {
+   "cl": 1037373,
+   "kh": "KH0393",
+   "kfg_cord": "p44",
+   "V": 900,
+   "m": 9,
+   "cat": "C1",
+   "okr_knots": [
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ],
+    [
+     "L",
+     0.0,
+     100
+    ]
+   ],
+   "kfg_tok": "9S(6.0),900"
+  }
+ ],
+ "rows_all186": [
+  {
+   "cl": 1000092,
+   "kh": "KH0254",
+   "V": 4000,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "4L(5.0),4000"
+  },
+  {
+   "cl": 1000139,
+   "kh": "KH0254",
+   "V": 1000,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(5.5),1000"
+  },
+  {
+   "cl": 1001098,
+   "kh": "KH0249",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1003683,
+   "kh": "KH0242",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1006683,
+   "kh": "KH0121",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1009569,
+   "kh": "KH0147",
+   "V": 100,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(9.0),100"
+  },
+  {
+   "cl": 1011032,
+   "kh": "KH0082",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1011616,
+   "kh": "KH0034",
+   "V": 1,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1013119,
+   "kh": "KH0165",
+   "V": 600,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "6S(14.5),600"
+  },
+  {
+   "cl": 1013120,
+   "kh": "KH0165",
+   "V": 70,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "7S(19.5),70"
+  },
+  {
+   "cl": 1013606,
+   "kh": "KH0172",
+   "V": 20,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "2L(17.5),20"
+  },
+  {
+   "cl": 1014206,
+   "kh": "KH0186",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1016203,
+   "kh": "KH0091",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1016264,
+   "kh": "KH0069",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1016912,
+   "kh": "KH0014",
+   "V": 10,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(9.0),10"
+  },
+  {
+   "cl": 1018631,
+   "kh": "KH0094",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1018633,
+   "kh": "KH0094",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1018634,
+   "kh": "KH0094",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1018635,
+   "kh": "KH0094",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1018637,
+   "kh": "KH0094",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1018639,
+   "kh": "KH0094",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1019511,
+   "kh": "KH0279",
+   "V": 40,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "4S(12.5),40"
+  },
+  {
+   "cl": 1019671,
+   "kh": "KH0279",
+   "V": 1,
+   "primary": false,
+   "cat": "C4",
+   "kfg_tok": "1E(9.0),1"
+  },
+  {
+   "cl": 1019696,
+   "kh": "KH0279",
+   "V": 10,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(2.5),10"
+  },
+  {
+   "cl": 1020180,
+   "kh": "KH0310",
+   "V": 1,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1020835,
+   "kh": "KH0283",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1021419,
+   "kh": "KH0324",
+   "V": 6,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1021575,
+   "kh": "KH0327",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1021586,
+   "kh": "KH0327",
+   "V": 6,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1021838,
+   "kh": "KH0323",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1022169,
+   "kh": "KH0326",
+   "V": 6,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1022239,
+   "kh": "KH0325",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1022277,
+   "kh": "KH0325",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1022413,
+   "kh": "KH0325",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1022435,
+   "kh": "KH0325",
+   "V": 4,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1022663,
+   "kh": "KH0083",
+   "V": 20,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "2S(9.0),20"
+  },
+  {
+   "cl": 1023499,
+   "kh": "KH0083",
+   "V": 3,
+   "primary": false,
+   "cat": "C3",
+   "kfg_tok": "3L(15.0),3"
+  },
+  {
+   "cl": 1024935,
+   "kh": "KH0349",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(4.0),100"
+  },
+  {
+   "cl": 1024940,
+   "kh": "KH0349",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(3.0),100"
+  },
+  {
+   "cl": 1024953,
+   "kh": "KH0349",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(2.0),100"
+  },
+  {
+   "cl": 1024956,
+   "kh": "KH0349",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(2.0),100"
+  },
+  {
+   "cl": 1024973,
+   "kh": "KH0349",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(5.5),100"
+  },
+  {
+   "cl": 1025330,
+   "kh": "KH0358",
+   "V": 30,
+   "primary": true,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1025505,
+   "kh": "KH0350",
+   "V": 4,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1025514,
+   "kh": "KH0352",
+   "V": 7,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1025518,
+   "kh": "KH0352",
+   "V": 6,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1025520,
+   "kh": "KH0352",
+   "V": 7,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1026059,
+   "kh": "KH0370",
+   "V": 400,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "4L(4.5),400"
+  },
+  {
+   "cl": 1026681,
+   "kh": "KH0100",
+   "V": 11,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1026856,
+   "kh": "KH0104",
+   "V": 10,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(6.5),10"
+  },
+  {
+   "cl": 1027085,
+   "kh": "KH0108",
+   "V": 30,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "3S(16.0),30"
+  },
+  {
+   "cl": 1027120,
+   "kh": "KH0108",
+   "V": 40,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "4S(18.5),40"
+  },
+  {
+   "cl": 1027213,
+   "kh": "KH0108",
+   "V": 40,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "4S(16.5),40"
+  },
+  {
+   "cl": 1027226,
+   "kh": "KH0108",
+   "V": 30,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "3S(15.0),30"
+  },
+  {
+   "cl": 1027234,
+   "kh": "KH0108",
+   "V": 50,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "5S(24.0),50"
+  },
+  {
+   "cl": 1027402,
+   "kh": "KH0108",
+   "V": 0,
+   "primary": false,
+   "cat": "C3",
+   "kfg_tok": "2L(35.0),2"
+  },
+  {
+   "cl": 1027405,
+   "kh": "KH0108",
+   "V": 0,
+   "primary": false,
+   "cat": "C3",
+   "kfg_tok": "5L(21.0),5"
+  },
+  {
+   "cl": 1027632,
+   "kh": "KH0373",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1029153,
+   "kh": "KH0265",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(4.0),100"
+  },
+  {
+   "cl": 1029154,
+   "kh": "KH0265",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(5.0),100"
+  },
+  {
+   "cl": 1029160,
+   "kh": "KH0265",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(2.5),100"
+  },
+  {
+   "cl": 1029161,
+   "kh": "KH0265",
+   "V": 100,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "1L(2.0),100"
+  },
+  {
+   "cl": 1029163,
+   "kh": "KH0265",
+   "V": 200,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "2L(2.0),200"
+  },
+  {
+   "cl": 1029165,
+   "kh": "KH0265",
+   "V": 600,
+   "primary": true,
+   "cat": "C0",
+   "kfg_tok": "6L(4.0),600"
+  },
+  {
+   "cl": 1031188,
+   "kh": "KH0088",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1032229,
+   "kh": "KH0347",
+   "V": 4,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1032825,
+   "kh": "KH0280",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1033284,
+   "kh": "KH0087",
+   "V": 20,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "2S(8.5),20"
+  },
+  {
+   "cl": 1033317,
+   "kh": "KH0087",
+   "V": 0,
+   "primary": false,
+   "cat": "C3",
+   "kfg_tok": "3L(7.5),3"
+  },
+  {
+   "cl": 1033882,
+   "kh": "KH0080",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1035747,
+   "kh": "KH0288",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1036098,
+   "kh": "KH0282",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1036877,
+   "kh": "KH0394",
+   "V": 200,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "2S(3.0),200"
+  },
+  {
+   "cl": 1036880,
+   "kh": "KH0394",
+   "V": 300,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "3S(4.0),300"
+  },
+  {
+   "cl": 1036897,
+   "kh": "KH0394",
+   "V": 70,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "7S(8.5),70"
+  },
+  {
+   "cl": 1036899,
+   "kh": "KH0394",
+   "V": 90,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "9S(10.0),90"
+  },
+  {
+   "cl": 1036904,
+   "kh": "KH0394",
+   "V": 100,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(2.5),100"
+  },
+  {
+   "cl": 1036905,
+   "kh": "KH0394",
+   "V": 100,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(2.5),100"
+  },
+  {
+   "cl": 1036906,
+   "kh": "KH0394",
+   "V": 10,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(9.0),10"
+  },
+  {
+   "cl": 1036966,
+   "kh": "KH0383",
+   "V": 20,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "2S(23.0),20"
+  },
+  {
+   "cl": 1036979,
+   "kh": "KH0383",
+   "V": 200,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "2S(21.5),200"
+  },
+  {
+   "cl": 1036980,
+   "kh": "KH0383",
+   "V": 10,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(29.0),10"
+  },
+  {
+   "cl": 1036989,
+   "kh": "KH0383",
+   "V": 200,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "2S(21.5),200"
+  },
+  {
+   "cl": 1037024,
+   "kh": "KH0383",
+   "V": 1,
+   "primary": false,
+   "cat": "C4",
+   "kfg_tok": "1E(18.5),1"
+  },
+  {
+   "cl": 1037204,
+   "kh": "KH0383",
+   "V": 10,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "1S(9.0),10"
+  },
+  {
+   "cl": 1037221,
+   "kh": "KH0383",
+   "V": 70,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "7S(23.5),70"
+  },
+  {
+   "cl": 1037373,
+   "kh": "KH0393",
+   "V": 900,
+   "primary": true,
+   "cat": "C1",
+   "kfg_tok": "9S(6.0),900"
+  },
+  {
+   "cl": 1037822,
+   "kh": "KH0389",
+   "V": 6,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1037892,
+   "kh": "KH0389",
+   "V": 5,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038201,
+   "kh": "KH0397",
+   "V": 7,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038553,
+   "kh": "KH0239",
+   "V": 6,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038554,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038559,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038560,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038566,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038568,
+   "kh": "KH0239",
+   "V": 4,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038570,
+   "kh": "KH0239",
+   "V": 4,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038571,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038574,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038578,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038579,
+   "kh": "KH0239",
+   "V": 3,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038580,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038581,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038599,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038602,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038611,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038612,
+   "kh": "KH0239",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1038622,
+   "kh": "KH0239",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1041877,
+   "kh": "KH0404",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1042411,
+   "kh": "KH0422",
+   "V": 3,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1042888,
+   "kh": "KH0001",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1043144,
+   "kh": "KH0415",
+   "V": 3,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1043646,
+   "kh": "KH0426",
+   "V": 7,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1044750,
+   "kh": "KH0428",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1045457,
+   "kh": "KH0435",
+   "V": 3,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1045843,
+   "kh": "KH0438",
+   "V": 8,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1046369,
+   "kh": "KH0441",
+   "V": 8,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1047481,
+   "kh": "KH0436",
+   "V": 3,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1047731,
+   "kh": "KH0442",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1047759,
+   "kh": "KH0442",
+   "V": 0,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1048284,
+   "kh": "KH0448",
+   "V": 4,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1050028,
+   "kh": "KH0466",
+   "V": 8,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1051606,
+   "kh": "KH0478",
+   "V": 2,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  },
+  {
+   "cl": 1051920,
+   "kh": "KH0481",
+   "V": 7,
+   "primary": false,
+   "cat": "NM",
+   "kfg_tok": null
+  }
+ ],
+ "sec": 0.86
+}
