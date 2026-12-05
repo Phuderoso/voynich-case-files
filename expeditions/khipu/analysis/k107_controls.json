@@ -1,0 +1,83 @@
+{
+ "G_P": {
+  "pair": [
+   "KH0502",
+   "KH0514"
+  ],
+  "provenance": [
+   "Incahuasi",
+   "Incahuasi"
+  ],
+  "museum": [
+   "Proyecto Arqueológico Incahuasi",
+   "Proyecto Arqueológico Incahuasi"
+  ],
+  "contributors": [
+   "Gary Urton",
+   "Gary Urton"
+  ],
+  "pair_shared_known": true,
+  "planted_group": [
+   "KH0502",
+   "KH0514",
+   "KH0491",
+   "KH0492",
+   "KH0494",
+   "KH0498"
+  ],
+  "pair_in_holdout": true,
+  "reference": "holdout",
+  "concentration": {
+   "k_known": 6,
+   "n_unknown": 0,
+   "N_ref_known": 280,
+   "N_ref_unknown": 146,
+   "modal_count": 6,
+   "modal_values": [
+    "Incahuasi"
+   ],
+   "modal_value_ref_count": {
+    "Incahuasi": 28
+   },
+   "values": {
+    "Incahuasi": 6
+   },
+   "p_exact": 7.248127090808687e-05,
+   "p_if_all_shared": 7.248127090808687e-05,
+   "n_categories_ref": 66
+  },
+  "test_recovers": true,
+  "passed": true
+ },
+ "G_R": {
+  "page": {
+   "url": "https://www.khipufieldguide.com/catalog/KH0616.html",
+   "sha256": "96c9e770009382086cfcf11e3453470c201dd89123b574a540c19f50628f807e",
+   "bytes": 30014,
+   "fields": {
+    "Aliases": "JC009",
+    "Contributors": "Jon Clindaniel",
+    "Museum": "Proyecto Arqueológico Incahuasi, Lunahuana, Cañete, Lima, Peru",
+    "Museum Number": "PAI-007-2016",
+    "Provenance": "Incahuasi",
+    "Region": "Unknown",
+    "# of Groups & Cords": "8 Groups, 95 Cords -  (76p, 19s)",
+    "# of Unique Cord Colors": "26",
+    "# of Banded vs/#Seriated Groups": "0/8",
+    "# Ascher Sums (pps, ips, cps, sps,...)": "35 (25, 3, 3, 2,...)",
+    "Benford Match": "0.9493",
+    "Similar Khipu": [
+     "Previous (KH0620)",
+     "Next (KH0618)"
+    ],
+    "relation_words_outside_bibliography": [
+     "Benford Match:"
+    ],
+    "relation_words_in_bibliography": []
+   }
+  },
+  "names_partner": true,
+  "passed": true
+ },
+ "passed": true
+}
