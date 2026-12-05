@@ -1,0 +1,16 @@
+ZL3b FPR {'n': 1000, 'rej05_upper': 66, 'cp95_upper': [0.0514, 0.0832], 'rej05_lower': 43, 'cp95_lower': [0.0313, 0.0575], 'rej025_upper': 27} [5.3s]
+ZL3b calib {'phi_full': 1.0, 'gain_full': 0.021182833674414196, 'reached_full': False, 'phi_half': 0.8585205078125, 'gain_half': 0.017781256730408635, 'reached_half': True, 'reach_tol': 0.95} [7.7s]
+ZL3b pow_full {'phi': 1.0, 'n': 200, 'rej05': 197, 'rej025': 192, 'lower_rej05': 0} [8.4s]
+ZL3b pow_half {'phi': 0.8585205078125, 'n': 200, 'rej05': 190, 'rej025': 180, 'lower_rej05': 0} [9.1s]
+ZL3b reversed {'phi': 1.0, 'n': 200, 'rej05': 0, 'rej025': 0, 'lower_rej05': 196} [9.7s]
+ZL3b gates {'G_FPR_PAGE': True, 'G_POW': False, 'G_DIR': True} [9.7s]
+IT2a FPR {'n': 1000, 'rej05_upper': 68, 'cp95_upper': [0.0532, 0.0854], 'rej05_lower': 58, 'cp95_lower': [0.0443, 0.0743], 'rej025_upper': 32} [12.6s]
+IT2a calib {'phi_full': 1.0, 'gain_full': 0.018957348283185217, 'reached_full': False, 'phi_half': 0.9415283203125, 'gain_half': 0.017805201341415493, 'reached_half': True, 'reach_tol': 0.95} [14.9s]
+IT2a pow_full {'phi': 1.0, 'n': 200, 'rej05': 199, 'rej025': 194, 'lower_rej05': 0} [15.3s]
+IT2a pow_half {'phi': 0.9415283203125, 'n': 200, 'rej05': 188, 'rej025': 184, 'lower_rej05': 0} [15.7s]
+IT2a reversed {'phi': 1.0, 'n': 200, 'rej05': 0, 'rej025': 0, 'lower_rej05': 199} [16.2s]
+IT2a gates {'G_FPR_PAGE': True, 'G_POW': False, 'G_DIR': True} [16.2s]
+
+real	0m16.396s
+user	0m33.896s
+sys	0m13.121s

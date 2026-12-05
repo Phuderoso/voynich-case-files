@@ -1,0 +1,128 @@
+{
+ "ZL3b": {
+  "counts": {
+   "n_P": 946,
+   "n_F": 314,
+   "n_ke": 3559,
+   "n_te": 1413,
+   "pages": 185,
+   "K": 9,
+   "blocks": 285,
+   "mixed_blocks": 133,
+   "tokens_in_mixed": 943,
+   "informative_frac": 0.7484
+  },
+  "fpr_page": {
+   "n": 1000,
+   "rej05_upper": 66,
+   "cp95_upper": [
+    0.0514,
+    0.0832
+   ],
+   "rej05_lower": 43,
+   "cp95_lower": [
+    0.0313,
+    0.0575
+   ],
+   "rej025_upper": 27
+  },
+  "calibration": {
+   "phi_full": 1.0,
+   "gain_full": 0.021182833674414196,
+   "reached_full": false,
+   "phi_half": 0.8585205078125,
+   "gain_half": 0.017781256730408635,
+   "reached_half": true,
+   "reach_tol": 0.95
+  },
+  "pow_full": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 197,
+   "rej025": 192,
+   "lower_rej05": 0
+  },
+  "pow_half": {
+   "phi": 0.8585205078125,
+   "n": 200,
+   "rej05": 190,
+   "rej025": 180,
+   "lower_rej05": 0
+  },
+  "reversed": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 0,
+   "rej025": 0,
+   "lower_rej05": 196
+  },
+  "gates": {
+   "G_FPR_PAGE": true,
+   "G_POW": false,
+   "G_DIR": true
+  }
+ },
+ "IT2a": {
+  "counts": {
+   "n_P": 941,
+   "n_F": 326,
+   "n_ke": 3537,
+   "n_te": 1410,
+   "pages": 185,
+   "K": 10,
+   "blocks": 285,
+   "mixed_blocks": 135,
+   "tokens_in_mixed": 984,
+   "informative_frac": 0.7766
+  },
+  "fpr_page": {
+   "n": 1000,
+   "rej05_upper": 68,
+   "cp95_upper": [
+    0.0532,
+    0.0854
+   ],
+   "rej05_lower": 58,
+   "cp95_lower": [
+    0.0443,
+    0.0743
+   ],
+   "rej025_upper": 32
+  },
+  "calibration": {
+   "phi_full": 1.0,
+   "gain_full": 0.018957348283185217,
+   "reached_full": false,
+   "phi_half": 0.9415283203125,
+   "gain_half": 0.017805201341415493,
+   "reached_half": true,
+   "reach_tol": 0.95
+  },
+  "pow_full": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 199,
+   "rej025": 194,
+   "lower_rej05": 0
+  },
+  "pow_half": {
+   "phi": 0.9415283203125,
+   "n": 200,
+   "rej05": 188,
+   "rej025": 184,
+   "lower_rej05": 0
+  },
+  "reversed": {
+   "phi": 1.0,
+   "n": 200,
+   "rej05": 0,
+   "rej025": 0,
+   "lower_rej05": 199
+  },
+  "gates": {
+   "G_FPR_PAGE": true,
+   "G_POW": false,
+   "G_DIR": true
+  }
+ }
+}
