@@ -1,0 +1,40 @@
+{
+ "F0": {
+  "pass_": true,
+  "got": {
+   "T_S": 49.85,
+   "T_I": 120.87,
+   "calib_S": 0.02,
+   "calib_I": 0.0,
+   "rec_S": 0.23,
+   "rec_I": 0.0,
+   "n_sig_S": 5,
+   "n_sig_I": 2
+  },
+  "published": {
+   "R": 200,
+   "T_S": 49.85,
+   "T_I": 120.87,
+   "calib_S": 0.02,
+   "calib_I": 0.0,
+   "planted_recovery_S": 0.23,
+   "planted_recovery_I": 0.0,
+   "planted_S_median": 38.81,
+   "n_sig_S": 5,
+   "n_sig_I": 2,
+   "seconds": 89.2
+  },
+  "sigS": {
+   "KH0301\u00b7KH0305": 77.24,
+   "KH0128\u00b7KH0137": 117.15,
+   "KH0140\u00b7KH0483": 86.98,
+   "KH0303\u00b7KH0304": 58.0,
+   "KH0049\u00b7KH0362": 140.17
+  },
+  "sigI": {
+   "KH0140\u00b7KH0483": 161.62,
+   "KH0049\u00b7KH0362": 157.43
+  }
+ },
+ "secs": 33.3
+}
