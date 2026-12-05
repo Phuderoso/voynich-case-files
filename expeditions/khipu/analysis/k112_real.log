@@ -1,0 +1,80 @@
+{
+ "N": 496,
+ "M": 122760,
+ "real_blocks": 7444,
+ "real_discoveries": 12,
+ "share_p_lt_001": 0.002973281199087651,
+ "null40_ge_real": 0,
+ "null40_range": [
+  0,
+  0
+ ],
+ "size1000_ge_real": 0,
+ "size1000_p": 0.000999000999000999,
+ "runlen_agree": 10,
+ "lead": {
+  "eligible": true,
+  "L": 9,
+  "p": 1.3588814673270016e-08,
+  "bh": true,
+  "rank": 5,
+  "block": [
+   1,
+   2,
+   1,
+   2,
+   3,
+   1,
+   2,
+   1,
+   3
+  ],
+  "runlen_a": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "runlen_b": [
+   1,
+   1,
+   3,
+   1,
+   1,
+   2,
+   1,
+   1,
+   1
+  ]
+ },
+ "H2_lead": "REPLICATED",
+ "calibrated": true,
+ "planted_power": 0.315,
+ "verdict": "REPLICATED (calibrated, power < 0.5: short matches not testable)"
+}
+KH0049·KH0362 {'eligible': True, 'L': 12, 'p': 8.335161116536857e-24, 'bh': True, 'rank': 1}
+KH0128·KH0137 {'eligible': True, 'L': 10, 'p': 5.789809086157009e-18, 'bh': True, 'rank': 2}
+KH0303·KH0304 {'eligible': True, 'L': 7, 'p': 4.009529516048228e-07, 'bh': True, 'rank': 8}
+KH0301·KH0305 {'eligible': True, 'L': 8, 'p': 4.774902004812991e-06, 'bh': True, 'rank': 11}
+KH0377·KH0590 {'eligible': True, 'L': 7, 'p': 2.2261507577537457e-08, 'bh': True, 'rank': 6}
+KH0358·KH0602 {'eligible': True, 'L': 6, 'p': 3.4238301276722068e-09, 'bh': True, 'rank': 4}
+KH0450·KH0682 {'eligible': True, 'L': 7, 'p': 1.1482364927945497e-09, 'bh': True, 'rank': 3}
+KH0240·KH0496 {'eligible': True, 'L': 9, 'p': 1.3588814673270016e-08, 'bh': True, 'rank': 5}
+KH0284·KH0285 {'eligible': True, 'L': 6, 'p': 3.130276679955502e-06, 'bh': True, 'rank': 10}
+KH0049 KH0362 12 8.34e-24 RLA K010 pair [1856, 2578, 89, 974, 1146, 1095, 849, 790, 6485, 875]
+KH0128 KH0137 10 5.79e-18 RLA K010 pair [40, 9, 57, 30, 56, 80, 21, 8, 22, 12]
+KH0450 KH0682 7 1.15e-09 RLA K073 candidate [11, 16, 3, 10, 5, 3, 12]
+KH0358 KH0602 6 3.42e-09 RLA K073 candidate [16, 105, 55, 239, 31, 52]
+KH0240 KH0496 9 1.36e-08  K012 lead [1, 2, 1, 2, 3, 1, 2, 1, 3]
+KH0377 KH0590 7 2.23e-08 RLA K073 candidate [22, 24, 28, 12, 14, 8, 1]
+KH0147 KH0690 5 1.82e-07 RLA  [52, 87, 65, 45, 192]
+KH0303 KH0304 7 4.01e-07 RLA K010 pair [22, 3, 9, 2, 156, 13, 12]
+KH0147 KH0689 5 4.99e-07 RLA  [44, 38, 33, 26, 18]
+KH0284 KH0285 6 3.13e-06  K012 same object (UR053B/C) [63, 16, 63, 17, 74, 16]
+KH0301 KH0305 8 4.77e-06 RLA K010 pair [8, 1, 3, 1, 57, 5, 6, 2]
+KH0132 KH0456 4 4.87e-06 RLA  [474, 319, 453, 492]

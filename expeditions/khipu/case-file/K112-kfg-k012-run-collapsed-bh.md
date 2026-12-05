@@ -112,3 +112,53 @@ on any KFG number; the gate files are published unchanged with this disclosure. 
 registered. The `real` stage has not been run.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `e83d64e`, amendment A1 `8db3eda`, gates `e26f889` + `475c062`)
+Run 2026-12-05 ~13:47–13:53 PT (UTC−7), each stage one run under `timeout 600`: F0 8 s, gates 10 s, A1 re-check 8 s, size 41 s,
+power 41 s, real < 1 s. Outputs `analysis/k112_f0.json/.log`, `k112_a1.log`, `k112_gates.json/.log`, `k112_size.json`, `k112_power.json`,
+`k112_secondary.log` (size + power stdout), `k112_real.json/.log`. One amendment (A1, fixture precision, above); no re-run of any stage.
+
+**Gates (pushed before the real stage).** G0 pass (both hashes). **F0:** the registered check reports `pass_: false` on one item only
+(`planted_p`, stored at 3 significant digits); under A1 **F0 PASS, exact on every item**: N 433, m 93 528, 5 323 collapsed blocks, the 40
+null counts all 0 (0/40), null share p < 0.01 = 0.0007104824223761868 (identical), planted power 0.25, 200/200 planted p equal at the
+stored precision (24/200 equal even at full precision), median planted p 1.481019207499948·10⁻⁴ (identical), 6 real rows identical
+(pairs, inventory numbers, L, blocks, run lengths, museums, p to 1e-12), 4 run-length agreements. The engine is K012's.
+
+**KFG calibration and power (K012's rules verbatim; 496 eligible khipus, m = 122 760 pairs; seeds 6571 null, 6572 plants):**
+| Check | Rule | KFG | OKR (K012) | Verdict |
+|---|---|---|---|---|
+| (a) Null corpora with any BH discovery | ≤ 6 of 40 | **0 of 40** | 0 of 40 | passes |
+| (b) Share of all null pairs with p < 0.01 | ≤ 0.02 | 0.00074 | 0.0007 | passes |
+| Planted 6-cord copies found by BH | ≥ 0.5 | **0.315** (63/200, median p 7.1·10⁻⁵) | 0.25 | target missed |
+
+**Secondary (1 000 draws each, verdict-neutral).** Size (seed 6573): **0 of 1 000** null corpora give a BH discovery (Clopper–Pearson
+95 % upper bound 0.0037), pooled share p < 0.01 = 0.00072. Power (seed 6574): **308 of 1 000** plants found (0.308, CP95 0.279–0.338),
+median planted p 3.3·10⁻⁵. Both intervals sit on the same side as the 40/200 decisions: **no SIZE-DISAGREE, no POWER-DISAGREE**.
+
+**Verdicts (frozen rules).**
+- **H1 `REPLICATED`** — the run-collapsed per-pair p + BH stays **calibrated** on the KFG (0/40, 0/1 000), and short cross-khipu
+  matches stay **NOT TESTABLE** with it (power 0.315; 1 000-plant interval 0.279–0.338, well below 0.5). The KFG power is a little higher
+  than the OKR's 0.25 (more khipus to paste from, KFG values), but the 1 000-draw interval excludes 0.5 by a wide margin.
+- **H2 `REPLICATED`** — K012's lead **KH0240 (UR004, Centro Mallqui, Leymebamba) · KH0496 (UR260, Proyecto Incahuasi)** is again a BH
+  discovery, rank 5 of 12, same collapsed block `1 2 1 2 3 1 2 1 3` (L 9), p 1.36·10⁻⁸ (OKR 1.31·10⁻⁸). One data change: KH0240's run
+  lengths in the block are now `1 1 1 1 1 1 1 1 1` on the KFG (OKR `4 1 1 1 1 1 1 1 1`); KH0496 keeps `1 1 3 1 1 2 1 1 1`. Run lengths
+  still disagree, so the reading stays K012's: the two khipus share the order in which small values (1–3) change, not the same numbers.
+  It remains a **lead only** (K014: no literature found); no claim of a link.
+
+**The real KFG list (12 BH discoveries; 7 444 pairs with a collapsed block).** D2: the four K010 pairs rank 1 (KH0049·KH0362, L 12,
+8.3·10⁻²⁴), 2 (KH0128·KH0137, L 10), 8 (KH0303·KH0304, L 7) and 11 (**KH0301·KH0305, L 8**, the Puruchuco pair K012 missed on the OKR);
+K073's three candidates rank 3 (KH0450·KH0682, L 7), 4 (KH0358·KH0602, L 6) and 6 (KH0377·KH0590, L 7); K012's lead rank 5; UR053B/UR053C
+(KH0284·KH0285, parts of one object, ATE 3517) rank 10. K012's KH0140·KH0483 cannot recur (merged in the KFG). The other three are pairs
+already met in this expedition: **KH0147·KH0690** (rank 7, L 5) and **KH0147·KH0689** (rank 9, L 5) — Berlin VA42510 with two members of
+the Basel Gaffron lot IVc.366.03, the K094 side-lead studied in K096 (its selected pair rejected post hoc, no extension to the lot) — and
+**KH0132·KH0456** (rank 12, L 4), K061's lead A, replicated on KFG in K097. **No new lead.** D1: 10 of 12 blocks also agree on run lengths
+(only KH0240·KH0496 and KH0284·KH0285 do not; K012: 4 of 6). Descriptive: the 12 real discoveries exceed all 40 registered null corpora and
+all 1 000 size corpora (every null count 0; rank p = 1/1 001 = 0.001, the floor). With a calibrated tool this is the expected picture —
+known copies and related pieces stand out — and it is not a new claim.
+
+**Nothing in a published khipu result is overturned.** K012's verdict (calibrated tool; short matches not testable) and its lead
+KH0240·KH0496 replicate on the KFG; the KFG list adds K010's fifth pair and K073's three candidates, all already reported elsewhere.
+K013 (run-length-aware symbols) is next. Seeds 6571 (null), 6572 (plants), 6573 (size), 6574 (power); F0 used K012's 20121105.
+Next free **6575**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
