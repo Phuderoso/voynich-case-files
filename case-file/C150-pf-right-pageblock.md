@@ -37,4 +37,36 @@ Per transcription: C_R under C145's PF-SWAP strata (Currier × section × top li
 ## 6. Tool and run plan
 `tools/c150_pf_right_pageblock.py` sha256 **`7b424a863b58ee76caa0ff2abd8c768fefb910b39c8740f6bf368143a1fe33f7`** (imports `tools/c145_pf_substitution.py` sha256 `9eee594f…`, unchanged). Stages `prep` (done), `gates`, `real`; each under `timeout 600`, `OPENBLAS_NUM_THREADS=1`, 7 workers. Gates are recorded (and pushed) before the real stage. No amendment after this push unless committed and pushed before the number it touches.
 
+
+## 7. Results (run 2026-12-04, ~20:26–20:28 PT America/Vancouver; prereg c178d93, gates 12dca14 pushed before the real stage; tool sha256 `7b424a86…`; no amendment)
+*Appended after the freeze; §0–§6 above are unchanged.* Files: [C150_gates.json](../analysis/C150_gates.json) (sha256 `1976d916…`), [C150_gates.log](../analysis/C150_gates.log), [C150_real.json](../analysis/C150_real.json), [C150_real.log](../analysis/C150_real.log). Compute ≈ 20 s in total.
+
+**Gates.**
+| gate | ZL3b | IT2a | bar | result |
+|---|---|---|---|---|
+| G-FPR-PAGE, upper tail at 0.05 | 66/1000 (CP95 0.051–0.083) | 68/1000 (0.053–0.085) | ≤ 75 | PASS |
+| G-FPR-PAGE, lower tail at 0.05 | 43/1000 (0.031–0.058) | 58/1000 (0.044–0.074) | ≤ 75 | PASS |
+| calibration: gain at φ = 1 (full substitution) | 0.0212 | 0.0190 | ≥ 0.95 × 0.0356 = 0.0338 | **not reached** |
+| G-POW at φ = 1, p_up ≤ 0.025 | 192/200 | 194/200 | ≥ 160 and reached | **FAIL by rule** (size unreachable) |
+| half size 0.0178 (φ 0.859 / 0.942), p_up ≤ 0.025 | 180/200 | 184/200 | reported | — |
+| G-DIR, reversed plants, upper at 0.05 | 0/200 | 0/200 | ≤ 20 | PASS |
+
+The page-block null holds its size on the right side (C145's PF-SWAP did not: 81/1000 in ZL3b). The power gate failed for a reason the prereg did not foresee: **the registered size cannot exist on this side.** Even if every p carried a `ke` right context and every f a `te` one, C_R would rise by only 0.021 / 0.019 over a null draw, because the right contexts of `ke` and `te` are themselves very similar (both mostly `e`, `d`, `o`, `y`), so the crossed statistic has a low ceiling here. The left effect (0.0356) was a realistic size for the left side, not for the right. I do not lower the bar after seeing the gate.
+
+**Real (Holm over 2).**
+| | C_R | null mean (SD) | excess | z | p_up | Holm | p_low | label |
+|---|---|---|---|---|---|---|---|---|
+| ZL3b | +0.00086 | +0.00047 (0.00182) | +0.00038 | +0.21 | 0.414 | 0.827 | 0.587 | **NOT TESTABLE (not detected, low power)** |
+| IT2a | −0.00087 | +0.00195 (0.00192) | −0.00281 | −1.46 | 0.932 | 0.932 | 0.068 | **NOT TESTABLE (not detected, low power)** |
+
+**Case-level: NOT TESTABLE** by the frozen rule (no transcription earns CONFIRMED; EXCLUDED needs G-POW). No ANTI-ALIGNED flag (p_low 0.587, 0.068 > 0.025).
+
+**What can be said, descriptively and with the right weight.** The crossed right-side alignment is absent in both transcriptions under a null that holds its size (z +0.21, −1.46). A plant at the **largest effect the statistic can carry** here (full literal substitution, φ = 1) was found 192/200 and 194/200 times, and a plant at half the left effect 180/200 and 184/200 times. So a right-side alignment as strong as literal substitution would very likely have been seen. That is a power statement about plants, not the registered certification, so the label stays NOT TESTABLE and is not upgraded to EXCLUDED.
+
+**Registered descriptives (seed 12029).** C145's PF-SWAP null on the same C_R: p_up 0.411 (ZL3b), 0.843 (IT2a), so the null choice barely moves the real p on this side. Currier A / B under the page-block null (R 2,000): ZL3b A z −1.10 (p_up 0.86), B z +0.86 (0.20); IT2a A z +0.32 (0.38), B z −0.41 (0.65). Top right contexts (ZL3b): after p `ch` 568, `a` 138, `o` 91, `y` 52, `sh` 39, word end 27 of 946 (`ch`+`sh` 64 %); after f `ch` 158, `a` 55, `o` 43 of 314 (`ch`+`sh` 54 %); after the `e` of `ke`: `e` 2,003, `d` 646, `o` 472, `y` 268, `ch` 68 of 3,559 (`ch`+`sh` 2.6 %); after `te`: `e` 626, `d` 388, `o` 224, `y` 116, `ch` 23 of 1,413. IT2a differs by at most a dozen tokens per cell. P and F sit about equally far from both references (JSD ≈ 0.42–0.45 to each), which is why C_R sits at zero: the right neighbours of p/f look like **neither** `ke` nor `te`. This is the asymmetry Stolfi and Pelling describe ("they step to the left but not to the right"; Cipher Mysteries, 2 Dec 2026), now measured under a size-checked null. It does not test Pelling's ech-avoidance reading (p written instead of `ke` before `ch`/`sh`), which predicts exactly this right-side failure; that needs its own planted test (`kech` → `pch`).
+
+**Reading.** F-SUBST now stands as: left side reversed-aligned (p~t, f~k; C145 post hoc, replicated C146/C147); right side not aligned in the crossed sense, not certifiable as absent with this statistic because its ceiling is below the left-side size. **Lesson:** a "realistic" planted size has to be checked against the statistic's ceiling on that side (gain at φ = 1) before the freeze; the C147 debug disclosure had already shown this risk (an unreachable size in the even − T cells), and I did not carry it over. Next time the plant size is registered as min(Δ_ref, 0.8 × gain(φ = 1)), with gain(1) computed on scrambled labels before the freeze and disclosed.
+
+Seeds used: 12025 (FPR), 12026 (calibration), 12027 (plants), 12028 (real), 12029 (descriptives). **Next free 12030.** `VERDICTS.csv`: 2 rows (C150, ZL3b / IT2a, NOT TESTABLE), schema PASS (225 rows).
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
