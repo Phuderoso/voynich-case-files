@@ -38,4 +38,38 @@ Per transcription: C_L on the **non-bench** subset under the same null (R 2,000)
 ## 6. Tool and run plan
 `tools/c151_pf_kech_left.py` sha256 **`600c8cb3eb9ec96e3477dcb44ebdbc279c4763d58a20bbcb7e6131b880e8dd2d`** (imports `tools/c145_pf_substitution.py` sha256 `9eee594f…`, unchanged). Stages `prep` (done), `gates`, `real`; each under `timeout 600`, `OPENBLAS_NUM_THREADS=1`, 7 workers. Gates are recorded (and pushed) before the real stage. No amendment after this push unless committed and pushed before the number it touches.
 
+
+## 7. Results (run 2026-12-05, ~00:40–00:45 PT America/Vancouver; prereg 446f87d, gates e5524b2 pushed before the real stage; tool sha256 `600c8cb3…`; no amendment)
+*Appended after the freeze; §0–§6 above are unchanged.* Files: [C151_prep.json](../analysis/C151_prep.json), [C151_gates.json](../analysis/C151_gates.json) (sha256 `eede4e59…`), [C151_gates.log](../analysis/C151_gates.log), [C151_real.json](../analysis/C151_real.json) (sha256 `ba533fc8…`), [C151_real.log](../analysis/C151_real.log); sums in `analysis/C151_SHA256SUMS`. Compute ≈ 15 s in total.
+
+**Gates.**
+| gate | ZL3b | IT2a | bar | result |
+|---|---|---|---|---|
+| G-FPR-PAGE, upper tail at 0.05 | 55/1000 (CP95 0.042–0.071) | 47/1000 (0.035–0.062) | ≤ 75 | PASS |
+| G-FPR-PAGE, lower tail at 0.05 | 48/1000 (0.036–0.063) | 47/1000 (0.035–0.062) | ≤ 75 | PASS |
+| size: gain at φ = 1 (seed 12032) | 0.0486 | 0.0565 | Δ 0.0356 reachable | reached (φ 0.701 / 0.641) |
+| G-POW, `kech`→`pch` plants at Δ, p_up ≤ 0.025 | 137/200 (164 at 0.05) | 153/200 (174 at 0.05) | ≥ 160 | **FAIL** (power, not size) |
+| half size Δ/2, p_up ≤ 0.025 | 50/200 | 43/200 | reported | — |
+| G-DIR, reversed plants, upper at 0.05 | 0/200 (lower 171) | 0/200 (lower 166) | ≤ 20 | PASS |
+
+The cap check of §0.3 did its job: this time the size exists on this side. The power gate failed for an ordinary reason: the bench subset is small on the f side (170 / 180 tokens, 78 / 85 mixed blocks), so a plant of the realistic size is found about 7 times in 10, not 8. EXCLUDED is therefore unavailable by the frozen rule.
+
+**Real (Holm over 2).**
+| | C_L^B | null mean (SD) | excess | z | p_up | Holm | p_low | label |
+|---|---|---|---|---|---|---|---|---|
+| ZL3b | −0.0307 | −0.0056 (0.0072) | −0.0251 | −3.47 | 0.9998 | 1.00 | **0.0003** | **NOT TESTABLE (not detected, low power) + ANTI-ALIGNED** |
+| IT2a | −0.0312 | −0.0054 (0.0078) | −0.0258 | −3.29 | 0.9998 | 1.00 | **0.0003** | **NOT TESTABLE (not detected, low power) + ANTI-ALIGNED** |
+
+**Case-level: NOT TESTABLE** by the frozen rule (no CONFIRMED; EXCLUDED needs G-POW). Both transcriptions carry the registered **ANTI-ALIGNED** flag (p_low 0.0003 ≤ 0.025), under a null whose lower tail holds its size (48 and 47 of 1000).
+
+**What this says, with the right weight.** Pelling's reading predicts that before a bench, p's left neighbours side with the k of `ke` and f's with the t of `te`. The bench subset does the opposite, as clearly as the whole set did in C145–C147: the excess (−0.025) is about 0.7 of the registered size, in the wrong direction, in both transcriptions. The reversed pairing is **not** a property of the non-bench tokens that the reading leaves unexplained: it is at least as strong where the rewrite is supposed to happen. That is evidence against the `kech` → `pch` rewrite **as I operationalised it** (left neighbour of the hidden k = left neighbour of a k in `ke`). It is not the registered certification (EXCLUDED), and it does not touch the count fact that `ech` is rare.
+
+**Where the signal sits (descriptive, from `parts`).** Mostly on the f side: f before a bench is much closer to the k-of-`ke` left profile than to the t-of-`te` one (JSD 0.051 vs 0.079 ZL3b; 0.053 vs 0.075 IT2a), driven by `l` (f-bench `l` 15 %, k-of-`ke` 13 %, t-of-`te` 3 %) and word start. p before a bench is about equally far from both, slightly nearer t (0.0255 ke / 0.0219 te ZL3b; 0.0303 / 0.0213 IT2a): its left profile is `o` 54 %, word start 21 %, `y` 10 % (k-of-`ke`: `o` 64 %, `l` 13 %, start 11 %; t-of-`te`: `o` 69 %, start 13 %, `y` 12 %). So the p half of the reading (p = ke, Pelling's own claim) gets no support on the left, but is not pushed toward t as strongly as f is pushed toward k.
+
+**Registered descriptives (seed 12035).** Non-bench subset under the same null: ZL3b C_L −0.0241 (z −2.32), IT2a −0.0251 (z −2.23): also reversed. Bench − non-bench: −0.0066 / −0.0061 (the reading predicts > 0; the bench subset is, if anything, the more reversed one; no test registered on this difference). Against the bench-restricted references (`ke`/`te` followed by `ch`/`sh`; 93 / 24 and 98 / 25 tokens, so few `te` that this is fragile): z −5.89 / −4.96, same direction. Currier A: z −2.09 / −2.00; Currier B: z −2.74 / −2.74 (same sign in both languages; A has only 15 / 19 mixed blocks).
+
+**Reading.** F-SUBST now stands as: left side reversed-aligned for all p/f (C145–C147) **and** for the bench subset where the ech-avoidance rewrite would act (C151, flag, not certified); right side not crossed-aligned (C150). Pelling's ech-avoidance count fact stands; the specific mapping p = ke before benches does not get support from the left neighbours. What is **not** tested: any reading in which the hidden glyph's left neighbour changes because of the rewrite itself, and the reversed orientation (p ~ te, f ~ ke) as a hypothesis in its own right: C145 found it post hoc and this cycle only flags it; a confirmatory test of it would need its own prereg.
+
+Seeds used: 12030 (ceiling), 12031 (FPR), 12032 (calibration), 12033 (plants), 12034 (real), 12035 (descriptives). **Next free 12036.** `VERDICTS.csv`: 2 rows (C151, ZL3b / IT2a, NOT TESTABLE, notes "not detected, low power, +ANTI-ALIGNED"), schema PASS (230 rows).
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
