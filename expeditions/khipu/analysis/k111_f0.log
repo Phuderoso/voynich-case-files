@@ -1,0 +1,100 @@
+null 10 10 1.2
+null 20 20 2.1
+null 30 30 3.0
+null 40 40 3.8
+plant 50 0.6 7.9
+plant 100 0.67 11.9
+plant 150 0.673 15.8
+plant 200 0.63 19.7
+{
+ "pass_": true,
+ "checks": {
+  "N": true,
+  "M": true,
+  "real_blocks": true,
+  "null_list": true,
+  "any": true,
+  "share": true,
+  "power": true,
+  "median_p": true,
+  "real_disc": true,
+  "top10": true
+ },
+ "got": {
+  "N": 433,
+  "M": 93528,
+  "real_blocks": 7573,
+  "null_any_discovery": 1.0,
+  "null_mean_discoveries": 68.4,
+  "null_min": 37,
+  "null_max": 137,
+  "null_share_p_lt_001": 0.011189162603712258,
+  "planted_power": 0.63,
+  "planted_median_p": 1.971177185265209e-06,
+  "real_discoveries": 72,
+  "null_ge_real": 11
+ },
+ "published": {
+  "N": 433,
+  "M": 93528,
+  "null_corpora": 40,
+  "null_any_discovery": 1.0,
+  "null_mean_discoveries": 68.4,
+  "null_share_p_lt_001": 0.011189162603712258,
+  "calibrated": false,
+  "planted": 200,
+  "planted_power": 0.63,
+  "planted_median_p": 1.971177185265209e-06,
+  "real_blocks": 7573,
+  "real_discoveries": 72,
+  "seconds": 32.1
+ },
+ "null_discoveries": [
+  67,
+  61,
+  117,
+  57,
+  63,
+  46,
+  50,
+  47,
+  69,
+  66,
+  99,
+  54,
+  48,
+  69,
+  54,
+  61,
+  39,
+  103,
+  85,
+  45,
+  49,
+  63,
+  67,
+  50,
+  102,
+  52,
+  50,
+  123,
+  88,
+  93,
+  123,
+  99,
+  64,
+  41,
+  47,
+  137,
+  44,
+  64,
+  43,
+  37
+ ],
+ "n_R5": 3069,
+ "null_disc_run_dominated": [
+  2298,
+  2736
+ ]
+}
+exit 0

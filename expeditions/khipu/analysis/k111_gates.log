@@ -1,0 +1,69 @@
+null 10 10 1.0
+null 20 20 1.8
+null 30 30 2.6
+null 40 40 3.5
+plant 50 0.46 7.5
+plant 100 0.52 11.5
+plant 150 0.56 15.5
+plant 200 0.58 19.6
+{
+ "null_any": 40,
+ "null_corpora": 40,
+ "rule_a": false,
+ "null_share_p_lt_001": 0.00846326164874552,
+ "rule_b": true,
+ "calibrated": false,
+ "null_discoveries": [
+  14,
+  35,
+  23,
+  29,
+  27,
+  23,
+  34,
+  37,
+  15,
+  43,
+  39,
+  38,
+  65,
+  18,
+  10,
+  30,
+  36,
+  39,
+  34,
+  30,
+  16,
+  10,
+  56,
+  16,
+  32,
+  39,
+  15,
+  37,
+  32,
+  39,
+  29,
+  64,
+  39,
+  32,
+  17,
+  21,
+  54,
+  54,
+  29,
+  43
+ ],
+ "null_mean": 32.325,
+ "null_min": 10,
+ "null_max": 65,
+ "null_disc_run_dominated": [
+  1016,
+  1293
+ ],
+ "planted_power": 0.58,
+ "planted_hits": 116,
+ "planted_median_p": 3.1813523293814836e-06
+}
+exit 0
