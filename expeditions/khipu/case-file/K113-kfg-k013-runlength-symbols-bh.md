@@ -71,3 +71,49 @@ D3: which K112 (K012) discoveries are absent from the K113 list (those whose run
 2.5 s; output kept outside the repo; showed only corpus shape and cost. Tool sha256 at prereg: `44234273fb4ff26d104d925eee967e9ca3db0ceac544e5180a7b7adf87b4cf54`.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `be8aa94a8d00aa1352dc8b130c62be1e1f37488e`, gates `1b32453` + `704fc53`)
+Run 2026-12-05 ~17:51–17:55 PT (UTC−7), each stage one run under `timeout 600`: F0 8.5 s, gates 10 s, size 34 s and power 34 s (in parallel),
+real < 1 s. Outputs `analysis/k113_f0.json/.log`, `k113_gates.json/.log`, `k113_size.json`, `k113_power.json`, `k113_secondary.log`,
+`k113_real.json/.log`. **No amendment, no re-run of any stage, no deviation**: F0 was run alone, read, and only then the KFG gates were launched.
+
+**Gates (pushed before the real stage).** G0 pass (both hashes). **F0 PASS, exact on every item** (all 12 registered checks true,
+including all 200 planted p at 1e-12 — the file stores them at full precision, as I verified before registering): N 433, m 93 528, 2 566 blocks,
+40 null counts all 0, null share 0.0006337674279360191, power 0.32, median planted p 1.2845834523145557·10⁻⁵, 6 real rows identical, 6 run-length
+agreements. The engine is K013's.
+
+**KFG calibration and power (K013's rules verbatim; 496 eligible, m = 122 760; seeds 6575 null, 6576 plants):**
+| Check | Rule | KFG | OKR (K013) | Verdict |
+|---|---|---|---|---|
+| (a) Null corpora with any BH discovery | ≤ 6 of 40 | **0 of 40** | 0 of 40 | passes |
+| (b) Share of all null pairs with p < 0.01 | ≤ 0.02 | 0.00069 | 0.00063 | passes |
+| Planted 6-cord copies found by BH | ≥ 0.5 | **0.315** (63/200, median p 2.4·10⁻⁵) | 0.32 | target missed |
+
+**Secondary (1 000 draws each, verdict-neutral).** Size (seed 6577): **2 of 1 000** null corpora give a BH discovery (0.002, Clopper–Pearson
+95 % 0.0002–0.0072; each with 1 discovery), pooled share 0.00067. Power (seed 6578): **318 of 1 000** plants found (0.318, CP95 0.289–0.348),
+median planted p 3.4·10⁻⁵. Both on the same side as the 40/200 decisions: **no SIZE-DISAGREE, no POWER-DISAGREE**.
+
+**Verdicts (frozen rules).**
+- **H1 `REPLICATED`** — the run-length-symbol per-pair p + BH stays **calibrated** on the KFG (0/40; 2/1 000 in the size run, upper bound 0.0072,
+  far under the 0.15 rule), and short cross-khipu matches stay **NOT TESTABLE** (power 0.315; 1 000-plant interval 0.289–0.348). Power is
+  the same as K112's for K012 (0.315 vs 0.308–0.318 in the big runs): on the KFG, adding run lengths back does **not** raise power (OKR: 0.25 → 0.32).
+- **H2 `REPLICATED`** — K013's lead **KH0616 (JC009) · KH0620 (JC013)** (Proyecto Incahuasi) is a BH discovery on the KFG, **rank 10 of 10**, L 6,
+  block `10 1 2 10 30 28` (all run lengths 1 in both), p 2.69·10⁻⁶ (OKR 2.69·10⁻⁶: identical block and p). It is the last discovery above the BH
+  bar, so the weakest of the list. It remains a **lead only**; no claim of a link.
+
+**The real KFG list (10 BH discoveries; 3 587 pairs with a block).** D2: K010's four pairs rank 1 (KH0049·KH0362, L 12, 8.3·10⁻²⁴), 2
+(KH0128·KH0137, L 10), 8 (KH0303·KH0304, L 7) and 9 (**KH0301·KH0305, L 8**, the Puruchuco pair, recovered as in K013 on the OKR); K073's
+three candidates rank 3 (KH0450·KH0682, L 7), 4 (KH0358·KH0602, L 6) and 5 (KH0377·KH0590, L 7); KH0147·KH0690 (rank 6, L 5) and
+KH0147·KH0689 (rank 7, L 5), the Berlin/Basel pairs of K096; the K013 lead rank 10. K013's KH0140·KH0483 cannot recur (merged in the KFG).
+D1: all 10 blocks agree on run lengths, as they must (the symbol contains the run length). D3 versus K112's K012 list of 12: absent here are
+**KH0240·KH0496** (K012 lead: L 3, p 0.193 in this symbol space, run lengths differ), **KH0284·KH0285** (UR053B/C, L 3, p 0.065) and
+**KH0132·KH0456** (K061 lead A: L 4 with equal run lengths, rank 11 with p 4.87·10⁻⁶, just above the rank-11 BH bar 4.48·10⁻⁶; a post-hoc read-out of the real stage's own p-values, no new random numbers); K112 did not list KH0616·KH0620 at all, so the K013 lead is the one pair
+that the run-length symbols add. Descriptive: the 10 real discoveries exceed all 40 registered null corpora and all 1 000 size corpora
+(rank p = 1/1 001 = 0.001, the floor). Expected picture for a calibrated tool: known copies and related pieces stand out. Not a new claim.
+
+**Nothing in a published khipu result is overturned.** K013's verdict (calibrated; short matches not testable; power ≈ 0.3) and its lead
+KH0616·KH0620 replicate on the KFG. One data change only: KH0140·KH0483 no longer exists as a pair (K068). K014 (power curve by planted copy
+length for K012, K013 and the combined detector) is next. Seeds 6575 (null), 6576 (plants), 6577 (size), 6578 (power); F0 used K013's 20131105.
+Next free **6579**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

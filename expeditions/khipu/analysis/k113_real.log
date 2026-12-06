@@ -1,0 +1,70 @@
+{
+ "N": 496,
+ "M": 122760,
+ "real_blocks": 3587,
+ "real_discoveries": 10,
+ "share_p_lt_001": 0.001946888237210818,
+ "null40_ge_real": 0,
+ "null40_range": [
+  0,
+  0
+ ],
+ "size1000_ge_real": 0,
+ "size1000_p": 0.000999000999000999,
+ "runlen_agree": 10,
+ "lead": {
+  "eligible": true,
+  "L": 6,
+  "p": 2.6913524457035536e-06,
+  "bh": true,
+  "rank": 10,
+  "block": [
+   10,
+   1,
+   2,
+   10,
+   30,
+   28
+  ],
+  "runlen_a": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "runlen_b": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "H2_lead": "REPLICATED",
+ "calibrated": true,
+ "planted_power": 0.315,
+ "verdict": "REPLICATED (calibrated, power < 0.5: short matches not testable)"
+}
+KH0049·KH0362 {'eligible': True, 'L': 12, 'p': 8.335161116536857e-24, 'bh': True, 'rank': 1}
+KH0128·KH0137 {'eligible': True, 'L': 10, 'p': 2.4018938907675477e-19, 'bh': True, 'rank': 2}
+KH0303·KH0304 {'eligible': True, 'L': 7, 'p': 4.009529516048228e-07, 'bh': True, 'rank': 8}
+KH0301·KH0305 {'eligible': True, 'L': 8, 'p': 8.341066382475179e-07, 'bh': True, 'rank': 9}
+KH0377·KH0590 {'eligible': True, 'L': 7, 'p': 1.0402103444950334e-08, 'bh': True, 'rank': 5}
+KH0358·KH0602 {'eligible': True, 'L': 6, 'p': 3.4238301276722068e-09, 'bh': True, 'rank': 4}
+KH0450·KH0682 {'eligible': True, 'L': 7, 'p': 4.855812397587882e-10, 'bh': True, 'rank': 3}
+KH0240·KH0496 {'eligible': True, 'L': 3, 'p': 0.19271828897281346, 'bh': False, 'rank': None}
+KH0616·KH0620 {'eligible': True, 'L': 6, 'p': 2.6913524457035536e-06, 'bh': True, 'rank': 10}
+KH0284·KH0285 {'eligible': True, 'L': 3, 'p': 0.06488498863987628, 'bh': False, 'rank': None}
+KH0049 KH0362 12 8.34e-24 RLA K010 pair [1856, 2578, 89, 974, 1146, 1095, 849, 790, 6485, 875]
+KH0128 KH0137 10 2.40e-19 RLA K010 pair [40, 9, 57, 30, 56, 80, 21, 8, 22, 12]
+KH0450 KH0682 7 4.86e-10 RLA K073 candidate [11, 16, 3, 10, 5, 3, 12]
+KH0358 KH0602 6 3.42e-09 RLA K073 candidate [16, 105, 55, 239, 31, 52]
+KH0377 KH0590 7 1.04e-08 RLA K073 candidate [22, 24, 28, 12, 14, 8, 1]
+KH0147 KH0690 5 1.48e-07 RLA  [52, 87, 65, 45, 192]
+KH0147 KH0689 5 3.10e-07 RLA  [44, 38, 33, 26, 18]
+KH0303 KH0304 7 4.01e-07 RLA K010 pair [22, 3, 9, 2, 156, 13, 12]
+KH0301 KH0305 8 8.34e-07 RLA K010 pair [8, 1, 3, 1, 57, 5, 6, 2]
+KH0616 KH0620 6 2.69e-06 RLA K013 lead [10, 1, 2, 10, 30, 28]
