@@ -1,0 +1,102 @@
+null 10 0 0.7
+null 20 0 0.9
+null 30 0 1.2
+null 40 0 1.5
+plant 50 0.36 2.9
+plant 100 0.33 4.4
+plant 150 0.32 5.9
+plant 200 0.32 7.3
+{
+ "pass_": true,
+ "checks": {
+  "N": true,
+  "M": true,
+  "real_blocks": true,
+  "null_list": true,
+  "any": true,
+  "share": true,
+  "power": true,
+  "planted_p": true,
+  "median_p": true,
+  "real_disc": true,
+  "runlen_agree": true,
+  "rows": true
+ },
+ "got": {
+  "N": 433,
+  "M": 93528,
+  "null_any_discovery": 0.0,
+  "null_mean_discoveries": 0.0,
+  "null_share_p_lt_001": 0.0006337674279360191,
+  "planted_power": 0.32,
+  "planted_median_p": 1.2845834523145557e-05,
+  "real_blocks": 2566,
+  "real_discoveries": 6,
+  "real_runlen_agree": 6
+ },
+ "published": {
+  "N": 433,
+  "M": 93528,
+  "null_corpora": 40,
+  "null_any_discovery": 0.0,
+  "null_mean_discoveries": 0.0,
+  "null_share_p_lt_001": 0.0006337674279360191,
+  "calibrated": true,
+  "planted": 200,
+  "planted_power": 0.32,
+  "planted_median_p": 1.2845834523145557e-05,
+  "real_blocks": 2566,
+  "real_discoveries": 6,
+  "real_runlen_agree": 6,
+  "seconds": 9.4
+ },
+ "null_discoveries": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "n_R5": 3069
+}
+KH0362 UR122 KH0049 AS038/HP036 12 4.28e-24 True [1856, 2578, 89, 974, 1146, 1095, 849, 790, 6485, 875]
+KH0128 UR1114 KH0137 UR1123 10 5.62e-19 True [40, 9, 57, 30, 56, 80, 21, 8, 22, 12]
+KH0140 AS125 KH0483 UR247 12 2.92e-14 True [1517, 2373, 6291, 3495, 4213, 6323, 4122, 2220, 4377, 1292]
+KH0304 UR067 KH0303 UR066 7 2.56e-07 True [22, 3, 9, 2, 156, 13, 12]
+KH0305 UR068 KH0301 UR064 8 7.51e-07 True [8, 1, 3, 1, 57, 5, 6, 2]
+KH0616 JC009 KH0620 JC013 6 2.69e-06 True [10, 1, 2, 10, 30, 28]
