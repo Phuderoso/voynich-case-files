@@ -32,3 +32,9 @@ C154 showed that overwriting the first two units with a *random* cluster stem de
 `tools/c155_additive_plant.py` sha256 `70e56c3f76f9fe066930451efb796125f30e942fa872a4a750a7b1138cf22277`; imports unchanged `tools/c154_generator_strat.py` (`378d6da1…`), `tools/c153_context_spelling_strat.py` (`57069245…`) and their C154 imports. Stages `gates` then `real`, each under `timeout 600`, 8 workers. Gates pushed before `real`. Any change after this push → committed and pushed amendment before the stage it affects.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## 6. Status 2026-12-09 16:43 PT (UTC−7): gates stopped by the hang guard, no gate value exists
+The `gates` stage started 16:30 PT under `timeout 600` (tool sha256 `70e56c3f…`, unchanged). G0(a) **passed** (C154 reference runs 0–3 reproduced exactly). The 400-run reference finished in 279 s (400/400 computed), but the box was shared with other heavy jobs (load average 169–175 on 8 cores), and the held-out stage was killed at 600 s. The tool writes its JSON only at the end, so **no reference, gate or Voynich value was written or seen**. Log: [C155_gates.log](../analysis/C155_gates.log).
+**Consequence:** C155 has **no verdict** (not even NOT TESTABLE): the test did not run. The pre-registration stays frozen. Next cycle (C156) reruns `gates` with the **same seeds 12071–12076** (no value was seen, so they are still blind), after a committed amendment that adds only per-stage checkpoints and a longer wall budget, with no change to the science. Seeds 12071–12076 reserved for this rerun; next free **12077**.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
