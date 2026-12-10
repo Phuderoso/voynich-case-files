@@ -204,3 +204,13 @@ or"); it does not change the size figure, any verdict or the decision above. Rea
 sees real structure the nulls never reach.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Erratum (K116b, 2026-12-10; the text above is left as written)
+1. **Timings in the K116 Results paragraph.** It says F0 32.7 s, gates 46.8 s, size 273.2 s and power 273.0 s. The `secs` fields of the committed outputs are the
+   authority: **F0 32.9 s, gates 47.4 s, size 273.7 s, power 273.6 s** (real 0.6 s as written). Wall-clock figures only; no statistic is affected.
+2. **Sums.** `analysis/k116_SHA256SUMS` pins this case file at the K116 results commit (sha256 `70d3a00d…`). K116b appended sections afterwards, so that one line no
+   longer verifies (the other eight do); the sum is **not rewritten**. The K116 version is the file as of the results commit, and `analysis/k116b_SHA256SUMS` pins
+   the present file (as the C119 sums addendum did).
+3. **Commit size.** The K116 gates commit touches **4 files** (`k116_f0.json`, `k116_gates.json`, `k116_size.json`, `k116_power.json`), not the "at most 2" said when it was handed to the gate.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
