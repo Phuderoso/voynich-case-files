@@ -79,3 +79,45 @@ detector comparison was computed or seen. The rules above were written from K030
 Tool sha256 at prereg: `9191eb01796e4b469c4e8fa795a2abb211d1ba2e729dfaf4b89e3994b078d9aa` (K030 tool sha `bc610f74…`, unchanged).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `d4dc412`, gates `05a480a`)
+Run 2026-12-10 ~09:56–09:59 PT (UTC−7), each stage one run under `timeout 600`, sequential, no fallback: unit 0.5 s, F0 23.5 s, size 67 s, pipeline 27 s,
+power 33 s, decide < 1 s (≈ 2.5 min in total; no stage hit a stop). Tool unchanged since the prereg (sha256 `9191eb01…`). **No amendment.** F0 was read
+(PASS) before `size` was launched; `size` was read (gate values) before `pipeline` was launched.
+
+**Pre-gates.** `unit` PASS: 40 synthetic sequences, q_k(x) by full enumeration against `tables()` worst relative error 4.6·10⁻¹⁵ (820 entries), p_k 4.8·10⁻¹⁵,
+0 score and 0 min-p mismatches against the naive loops; big-integer q on 10 KFG khipus 1.2·10⁻¹³. **F0 PASS, exact**: with K030's seeds 3030/3031 on the OKR the
+wrapped engine reproduces **every field** of `analysis/k030_results.json` (0 differences: 444 khipus in both stages, the 13 capped, all dev rates, D9 chosen, all eval
+rates, 22 against 79, McNemar 1.0·10⁻⁸, gain −0.076, not adopted, K003 bar not met). `decide` recomputed every number from the per-test rows; all agree with the stored summaries.
+
+| Check (KFG: 695 khipus, 512 eligible, 13 capped, 435 with ≥ 20 pendants) | Rule | OKR (K030) | **KFG (K118)** |
+|---|---|---|---|
+| G-SIZE-MATCH: pooled FPR, ≥ 20 pendants, 12 fresh copies (5 220 trials each) | D5 and chosen ≤ 0.06 | — | D5 **0.0531** (CP95 0.0471–0.0595), D8 **0.0475** (0.0419–0.0536) — **pass**; D7 0.0454, D9 0.0511; no token |
+| H1 decision (dev seed 6601 K 300; eval seed 6602 K 500) | not adopted | D9 chosen, not adopted | **D8 chosen, not adopted** (gain −0.117) — **REPLICATED** |
+| H2 eval head-to-head (868 paired plants) | D5-only > chosen-only, McNemar p < 0.05 | 79 vs 22, p 1.0·10⁻⁸ | **172 D5-only vs 70 D8-only, p 4.4·10⁻¹¹** — **REPLICATED** |
+| H3 dev selection (one calibration copy per khipu, 512) | D7, D8 FPR > 0.05 and D9 chosen | D7 0.054, D8 0.052, D9 0.050 → D9 | D7 **0.043**, D8 **0.043** pass, D9 **0.057** fails → **D8** chosen — **NOT REPLICATED** |
+
+Dev rates (FPR, A, B): D5 0.061, 0.62, 0.55; D7 0.043, 0.38, 0.50; D8 0.043, 0.43, 0.50 (mean 0.460); D9 0.057, 0.62, 0.47. Eval (FPR, A, B, mean): **D5 0.043, 0.65, 0.57, 0.608**;
+**D8 0.031, 0.48, 0.51, 0.491**. K003's bar (A ≥ 0.80, B ≥ 0.60) is met by neither.
+
+**Verdict: H1 REPLICATED, H2 REPLICATED, H3 NOT REPLICATED.** K030's headline holds on the KFG: **exact per-hit odds do not beat D5; D5 stays, and it wins
+significantly** (now against D8). The dev-stage detail "D7/D8 failed FPR ≤ 0.05, D9 was chosen" is **OKR-only**: on the KFG the single-copy dev bar let D7 and D8 through
+and stopped D9. Under the correction rule this adds a CORRECTIONS.md line (detail only; the headline is untouched).
+
+**Reading of H3 (descriptive).** The dev bar uses one calibration copy per khipu, so its standard error at 0.05 is about 0.010; the OKR values 0.054/0.052/0.050 and
+the KFG values 0.043/0.043/0.057 all sit within about one SE of the bar. With 12 copies per khipu (6 144 trials, all 512 khipus) the four detectors are at D5 0.049,
+D7 0.042, D8 0.044, D9 0.048: on the KFG none of the exact-odds detectors is miscalibrated. Which candidate goes to eval is therefore close to a coin toss, and the
+OKR sentence "D7/D8 failed calibration" should be read as "D7/D8 sat just above the bar in one draw". It does not matter for the conclusion: every candidate loses to D5 (below).
+
+**Secondary (descriptive, never deciding).**
+- *Eval, the two non-chosen detectors scored on the same nulls*: D9 FPR 0.037, A 0.60, B 0.48 (mean 0.540); D7 0.029, 0.43, 0.50. D9's numbers are close to its OKR eval (0.60, 0.47).
+- *3 further plant pairs per khipu (seed 6604, 2 601 plants, K 500)*: D5 0.584; D7 0.466 (203 vs 510, Holm p 7·10⁻³¹), D8 0.493 (192 vs 430, Holm 1·10⁻²¹), D9 0.536
+  (91 vs 216, Holm 7·10⁻¹³). By spec: A — D5 0.63, D9 0.59, D8 0.48, D7 0.43; B — D5 0.54, D8 0.51, D7 0.51, D9 0.48. D5 leads on both specs against all three.
+- *K117 re-check (GK117-1)*: `analysis/k118_k117_recheck.json` recomputes K117's verdict from its stored rows (audit 20/20 from exact/mc/se; W FPR 0.0469; size 0.0473;
+  power 0.448 vs 0.352, 61 vs 19, p 2.7·10⁻⁶) → REPLICATED, equal to the stored decision.
+
+**Not done / limits.** No real-khipu statistic (K030 had none). The OKR dev FPRs were not re-measured with many copies (that would say whether D7/D8 were ever
+miscalibrated on the OKR; KFG only here). No R5-masked loader. The plants are K003's (sums of the khipu's own values at ordinary sizes), so K030's hunch that exact
+odds over-weight rare large coincidences is neither tested nor contradicted.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
