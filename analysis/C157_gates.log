@@ -1,0 +1,15 @@
+checkpoint saved g0
+G0 ref True ctx True 4.1
+checkpoint saved gen
+gen done 179.8
+G0 hold base True
+checkpoint saved sref
+sref done 285.6
+checkpoint saved shold
+shold done 397.0
+L50 {"G_OLD": {"mean": 0.003280093932183267, "ci95": [0.0026121434871362995, 0.003948044377230235], "sd": 0.004310703613207251, "ok": true}, "G_CTRL_GEN": {"hits": "30/160", "cp95": [0.1302258088343286, 0.25671948217623974], "mean_gain": 0.017815050744244634, "negative": "7/160", "ok": false}, "ladder_gain": {"0": 0.0, "5": 0.008894509096267688, "10": 0.009652083942075462, "25": 0.017815050744244634, "50": 0.013232616738988423}, "ladder_hits": {"5": "5/40", "10": "5/40", "25": "30/160", "50": "2/40"}, "ceiling_ge_delta": false, "H_VALID": {"mean": -0.0006419073415566933, "sd": 0.006996441752882318, "q9875": 0.0160244428087258, "ok": true}, "G_SIZE_SH": {"hits": "5/160", "rate": 0.03125, "cp95": [0.010223138164233864, 0.07141770158254657], "ok": false}, "G_CAL": {"hits": "154/160", "cp95": [0.9201678902888596, 0.986115923759606], "mean_gain": 0.03510128839254038, "sd_gain": 0.009396751139057836, "negative": "0/160", "gain_over_ref_sd": 5.0170200270844445, "ok": true}, "G_SIZE_C155": "4/160", "size_ok_C155": true, "delta": 0.04}
+L25 {"G_OLD": {"mean": 0.00307338704597339, "ci95": [0.002433010189315638, 0.003713763902631142], "sd": 0.004132753934485014, "ok": true}, "G_CTRL_GEN": {"hits": "38/160", "cp95": [0.17388086674882455, 0.31110372040991474], "mean_gain": 0.01689547102467922, "negative": "9/160", "ok": false}, "ladder_gain": {"0": 0.0, "5": 0.007538078176929941, "10": 0.009115994494815458, "25": 0.01689547102467922, "50": 0.01205251051554718}, "ladder_hits": {"5": "5/40", "10": "5/40", "25": "38/160", "50": "2/40"}, "ceiling_ge_delta": false, "H_VALID": {"mean": -0.0004862811492751132, "sd": 0.006268606220311216, "q9875": 0.013700224472356028, "ok": true}, "G_SIZE_SH": {"hits": "6/160", "rate": 0.0375, "cp95": [0.013884076240393957, 0.07983210971114044], "ok": false}, "G_CAL": {"hits": "156/160", "cp95": [0.9372293920453443, 0.9931472572664563], "mean_gain": 0.033044084379282246, "sd_gain": 0.008806307470815322, "negative": "0/160", "gain_over_ref_sd": 5.271360684966062, "ok": true}, "G_SIZE_C155": "4/160", "size_ok_C155": true, "delta": 0.04}
+diag (b) {'pairs_planted': 25.0, 'pairs_in_top200': 25.0, 'new_types_in_top200': 50.0, 'ctx_pct_median': 0.9254145728643216, 'spell_pct_median': 0.9911809045226131} {'pairs_planted': 25.0, 'pairs_in_top200': 25.0, 'new_types_in_top200': 50.0, 'ctx_pct_median': 0.9270728643216081, 'spell_pct_median': 0.9978266331658292}
+reading {'L50': 'NOT TESTABLE (calibration host invalid: no calibration evidence)', 'L25': 'NOT TESTABLE (calibration host invalid: no calibration evidence)'}
+gates 397.7
+exit 0

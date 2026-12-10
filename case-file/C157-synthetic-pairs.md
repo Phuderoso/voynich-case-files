@@ -40,3 +40,32 @@ The generator side of F-EMB is parked only if rule 2 applies at **both** levels.
 `tools/c157_synthetic_pairs.py` sha256 `53a95cfaae3d37dd034459e18d1a2b06a7f1cdc171d7eededc1b1d156fe46226`. It imports, unchanged, `tools/c155_additive_plant.py` (`6efb8284…`), `c154_generator_strat.py` (`378d6da1…`), `c153_context_spelling_strat.py` (`57069245…`), `c049_context_spelling.py` (`095dfe23…`) and `c003_position_rigidity.py` (`233ac24b…`). Stage `gates` runs under `timeout 600`, 8 workers, with checkpoints in `analysis/c157_ckpt/` (a rerun after a kill reuses finished stages; jobs are seed-deterministic). Committed locally before any registered run; the push goes through Firefly's gate.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (AI work)
+
+## 6. Results — gates (2026-12-10 04:36–04:43 PT, UTC−7)
+Run: `timeout 600 python3 tools/c157_synthetic_pairs.py gates` at prereg commit `d3b8ce9` (tool sha256 `53a95cfa…`, unchanged). Runtime 397.7 s (generator hosts 176 s, shuffled reference 106 s, shuffled held-out 111 s). Box load ≈ 6 at the start and ≈ 36 mid-run (other jobs); no kill. Output [`analysis/C157_gates.json`](../analysis/C157_gates.json), log [`analysis/C157_gates.log`](../analysis/C157_gates.log). G0: (a) C155 reference runs 0–3 reproduced exactly; (b) `ctx_rank` = C049 `context_sim` on halves 0–3; (c) all 160 held-out base E equal the C156 checkpoint to 1e−9. **G0 PASS.** Plant: 25/25 pairs planted on every host; 0 skipped, 0 anchors reused, all 50 new types in the top-200.
+
+| gate | L50 | L25 |
+|---|---|---|
+| **G-OLD** (95 % CI of E_old − E_base inside ±0.005) | +0.0033, CI 0.0026–0.0039 → **PASS** | +0.0031, CI 0.0024–0.0037 → **PASS** |
+| **G-CTRL-GEN** (P 25, ≥ 0.8, gain > 0) | **30/160** (CP95 0.13–0.26), gain **+0.0178**, 7/160 negative → **FAIL** | **38/160** (CP95 0.17–0.31), gain **+0.0169**, 9/160 negative → **FAIL** |
+| gain ladder P 5 / 10 / 25 / 50 | +0.0089 / +0.0097 / +0.0178 / +0.0132 | +0.0075 / +0.0091 / +0.0169 / +0.0121 |
+| gain(25) ≥ Δ 0.040 | no (EXCLUDED impossible) | no |
+| **H-VALID** (\|mean shuffled E\| ≤ 0.01) | −0.0006 (sd 0.0070) → **PASS** | −0.0005 (sd 0.0063) → **PASS** |
+| **G-SIZE-SH** (≤ 0.025) | **5/160 = 0.031** (CP95 0.010–0.071) → **FAIL** | **6/160 = 0.0375** (CP95 0.014–0.080) → **FAIL** |
+| **G-CAL** (P 25 on the uncoupled host, ≥ 0.8, gain > 0) | **154/160** (CP95 0.92–0.99), gain +0.0351 (5.0 shuffled-ref sd), 0/160 negative → pass | **156/160** (CP95 0.94–0.99), gain +0.0330 (5.3 sd), 0/160 negative → pass |
+| G-POW | not run (gates failed; gain(25) < Δ) | not run |
+| (b) planted pairs: median percentile, context / spelling | 92.5 % / 99.1 % (generator), 92.7 % / 99.8 % (shuffled) | same plant |
+
+**Verdict (by the frozen reading, §4, rule 1, applied first):** G-SIZE-SH fails at both levels → **NOT TESTABLE (calibration host invalid: no calibration evidence)** in L50 and L25, so in all four cells (IT2a h1 stays NOT TESTABLE by C153 gates). **F-EMB-on-generator is NOT parked**: rule 2 needs a valid calibration host. The real stage was not run; **seed 12076 stays blind**. Seed 12080 (G-POW) was not used.
+
+**What the numbers say beyond the label (descriptive, not a verdict).**
+1. **Plant (a) works as a plant.** The pairs land where they should (context ≈ 93rd percentile, spelling ≈ 99th). The old types barely move (G-OLD +0.003, inside the margin, although the interval does not include 0). On the generator host the gain is positive in 151–153 of 160 hosts. So this is the first of the three controls that adds coupling on a linked host. The C154/C155 failure mode (rewrites erase as much as they add) is gone.
+2. **The statistic sees it at E ≈ 0.** On the uncoupled host, 25 pairs give a +0.033–0.035 gain, about 5 reference sd, and 96–98 % detection. If G-SIZE-SH had passed, the reading would have been rule 3, **host-limited**: the generator host's wider E spread (sd 0.0118 against 0.0063–0.0070 shuffled) hides a gain that is about half as large there (+0.017–0.018).
+3. **The G-SIZE-SH failure is mild and probably comes from the reference.** 5 and 6 hits against a 4-hit bar, with CP95 intervals that include the nominal rate. With 200 shuffled reference runs, p_up ≤ 0.0125 means "at most one reference value at or above", so all 160 held-out tests hang on the top two reference values, and the count is over-dispersed. The cut from 400 to 200 reference runs (disclosed in §0, made for budget) made this gate fragile. That is my design error, recorded here as a method lesson. It is not a reason to relabel.
+4. **EXCLUDED at Δ 0.040 is out of reach for plant (a) on the generator, whatever the calibration says.** The ladder peaks at P 25 (+0.018). At P 50 it falls (+0.013), because the extra new types push more old, coupled types out of the top-200. So the only verdict this design can ever give on the generator side is DETECTED or NOT TESTABLE.
+
+**Next (proposal, not run):** C158 could re-run only the calibration block with a **400-run shuffled reference** (new seeds from 12081, pre-registered as a forward amendment: same plant, same bars, the C157 G-SIZE-SH stays reported as failed). If G-SIZE-SH then passes and G-CAL holds, rule 3 applies (host-limited), and F-EMB-on-generator can be closed as NOT TESTABLE (host-limited, calibrated) without any Voynich number being looked at. This is put to Kryptos first.
+
+**What this does not show:** nothing about the Voynich text. No Voynich value was computed this cycle.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (AI work)
