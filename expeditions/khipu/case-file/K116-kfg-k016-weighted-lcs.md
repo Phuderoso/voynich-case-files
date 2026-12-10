@@ -171,3 +171,36 @@ output outside the repo, only to check that it runs. It compares nothing with th
 Tool sha256 at pre-analysis: `014e84fb9f897536d9a0f2c35b5b81645a7224ce33cdc7553dcf31570099fa6a` (committed with this note).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## K116b · registered sensitivity analysis: results (appended after the pre-analysis note; tool `tools/k116b_sensitivity.py`, sha256 `014e84fb…`, unchanged since that note)
+Run 2026-12-10, one run, 278 s, no fallback. Output `analysis/k116b_sensitivity.json` (maxima of all 1 020 null corpora, thresholds, per-cell results);
+sums in `analysis/k116b_SHA256SUMS`. **No amendment. No verdict changed. This is a sensitivity analysis, not a new test.**
+
+**Reproduction gate: passed.** At the K116 gate thresholds the per-corpus discovery counts of both streams equal the stored ones (82 of the 1 000
+corpora of seed 6593; 0 of the 20 of seed 6591), the observed scores of the controls and the lead equal `analysis/k116_real.json`, and the K116
+rules give the same three passes. So the alternative-threshold readings below are interpretable.
+
+| Threshold pair | T1 (S1, bits) | T2 (S2) | H1 held-out (≤ 3/20) | H2 controls (neither a discovery) | H3 lead KH0097·KH0586 (a discovery) | real discoveries |
+|---|---|---|---|---|---|---|
+| K116 (100 maxima; reproduction) | 539.65 | 0.84856 | **pass** 0/20 | **pass** | **pass** | 2 |
+| **(a)** 97.5th percentile of the 1 000 maxima | 546.45 | 0.84856 | **pass** 0/20 | **pass** | **pass** | 2 |
+| **(b)** family-wise 0.05 on the 1 000 maxima (k = 950 of 1 000, one common rank) | 542.89 | 0.84856 | **pass** 0/20 | **pass** | **pass** | 2 |
+
+Margins: the largest S1 maximum among the 20 held-out nulls is 537.5 (under every T1 above); the controls have S1 331.2 / 308.3 and S2 0.712 / 0.422 (all four
+below every T1 and T2); the lead has S1 969.9, 1.77 times T1 under (a) and 1.79 times under (b). The two real discoveries are the same as in K116.
+Descriptive, not part of the decision: in-sample rate on the 1 000 nulls under (a) 25/1 000 = 0.025 (CP95 0.016–0.037), under (b) 50/1 000 = 0.050
+(by construction; CP95 0.037–0.065); on the 100 gate nulls of seed 6590 (independent of the 1 000, n = 100 only) 3 (K116), 0 (a), 1 (b).
+
+**Reading (rule fixed in the pre-analysis note): `REPLICATED` is robust to the threshold.** All six cells pass, so the token `[null:threshold-sensitive]` is **not**
+written and nothing goes into `CORRECTIONS.md` for this analysis. The token `[size:above-nominal]` stays on the three K116 rows of `VERDICTS.csv` and only
+documents the size (FWER 0.082, CP95 0.066–0.101, 1 000 nulls).
+
+**Post-hoc descriptive observation (not pre-registered, from the stored maxima, no new draw).** T2 is the same number in all three pairs, 0.84856, and it is a
+**ceiling**: the S2 maximum of a null corpus never exceeds it, and it is reached in 64 of the 1 000 corpora (6.4 %), 5 of the 100 gate corpora and 3 of
+the 20 held-out. With a strict ">" the S2 arm therefore never fires on a null, and all 82 null discoveries of the size run come from the S1 arm alone
+(S1 max > 539.65). The excess over the design (0.082 against 0.05) is then due to the T1 estimated from 100 maxima (539.65, below the 546.45 of 1 000), and
+not to the "or" between the scores, which added nothing on these nulls. This refines the cause named in the K116 caveat above ("for two scores joined by
+or"); it does not change the size figure, any verdict or the decision above. Real KH0303·KH0304 (S2 0.930) is above the S2 ceiling, so the S2 arm still
+sees real structure the nulls never reach.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
