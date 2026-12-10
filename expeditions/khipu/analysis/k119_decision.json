@@ -1,0 +1,70 @@
+{
+ "stage": "decide",
+ "design": {
+  "KMAX": 12,
+  "TCAP": 270,
+  "WALL": 560,
+  "NCOPY": 12,
+  "KSIZE": 500,
+  "SIZE_BAR": 0.06,
+  "seeds": {
+   "dev": 6605,
+   "eval": 6606,
+   "size": 6607
+  },
+  "next_free": 6608
+ },
+ "import": {
+  "k031_tool_sha": "a79f77684764872a170d2215fbbab41817f53de5116cea29dd505bfff05d1766",
+  "engine_sha": "f28482a3574e0559b9f126418f3ab496fadbda70efe16f9cbbb5af4daab726cc"
+ },
+ "corpus": {
+  "n_xlsx": 695,
+  "xlsx_hash_mismatch": 0,
+  "partition_fail": 1,
+  "n_partitioned": 694,
+  "n_eligible": 524,
+  "n_pop": 440,
+  "n_large": 147,
+  "size_thirds": [
+   34.333333333333314,
+   86.66666666666663
+  ],
+  "large_pendants": [
+   87,
+   1650
+  ]
+ },
+ "decision": {
+  "fpr_D5w_large": 0.08163265306122448,
+  "fpr_D5_large": 0.061224489795918366,
+  "A_within_D5w": 0.6689655172413793,
+  "B_within_D5w": 0.5714285714285714,
+  "A_within_D5": 0.5172413793103449,
+  "B_within_D5": 0.3877551020408163,
+  "mean_D5w": 0.6201970443349754,
+  "mean_D5": 0.4524982406755806,
+  "gain": 0.16769880365939477,
+  "d5w_only": 57,
+  "d5_only": 8,
+  "mcnemar_p": 3.1632431884368734e-10,
+  "n_A": 145,
+  "n_B": 147,
+  "adopted": false,
+  "k003_bar_met": false,
+  "summaries_agree": true,
+  "size_fpr": {
+   "D5": 0.047619047619047616,
+   "D5w": 0.05102040816326531
+  },
+  "size_n": 1764,
+  "size_khipus": 147,
+  "G_SIZE_MATCH": true,
+  "labels": {
+   "H1": "NOT REPLICATED",
+   "H2": "REPLICATED",
+   "H3": "REPLICATED"
+  }
+ },
+ "secs": 0.6
+}

@@ -1,0 +1,28 @@
+{
+ "stage": "f0",
+ "design": {
+  "KMAX": 12,
+  "TCAP": 270,
+  "WALL": 560,
+  "NCOPY": 12,
+  "KSIZE": 500,
+  "SIZE_BAR": 0.06,
+  "seeds": {
+   "dev": 6605,
+   "eval": 6606,
+   "size": 6607
+  },
+  "next_free": 6608
+ },
+ "import": {
+  "k031_tool_sha": "a79f77684764872a170d2215fbbab41817f53de5116cea29dd505bfff05d1766",
+  "engine_sha": "f28482a3574e0559b9f126418f3ab496fadbda70efe16f9cbbb5af4daab726cc"
+ },
+ "f0": {
+  "diffs": [],
+  "n_diffs": 0,
+  "pass_": true,
+  "okr_sha": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db"
+ },
+ "secs": 62.0
+}

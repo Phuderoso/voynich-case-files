@@ -53,6 +53,39 @@ fixed; min-p over k calibrated against its own null (K003).
 Seeds 6605–6607; next free **6608**. 
 
 ## Results
-*(filled after the run)*
+
+Run 2026-12-10 ~13:41–13:45 PT (America/Vancouver), stages sequential under `timeout 600`, from the pre-registration commit `14bef53`.
+JSON: [`k119_f0.json`](../analysis/k119_f0.json), [`k119_pipeline.json`](../analysis/k119_pipeline.json), [`k119_size.json`](../analysis/k119_size.json),
+[`k119_decision.json`](../analysis/k119_decision.json).
+
+- **F0 PASS**: the unedited K031 tool on the OKR reproduced every field of `analysis/k031_results.json` (0 diffs). Read before any KFG stage.
+- Corpus as in the smoke: 524 eligible, 440 in the population, large stratum **147** (87–1650 pendants); both stages reached all 524 khipus (no time cap).
+- **G-SIZE-MATCH PASS**: 1764 copies (147 × 12, K 500): D5 **0.048**, D5w **0.051** (bar 0.06).
+
+**Eval, primary stratum (large third, n = 147; seed 6606, K 500, paired).**
+
+| Detector | FPR (one copy per khipu) | A_within | B_within | Mean within |
+|---|---|---|---|---|
+| D5 | 0.061 | 0.517 | 0.388 | 0.452 |
+| D5w | **0.082** (12/147) | **0.669** | **0.571** | **0.620** |
+
+Paired plant outcomes (A_within 145 + B_within 147): **57** found only by D5w, **8** only by D5; exact McNemar **p = 3.2·10⁻¹⁰**; gain **+0.168**.
+K031 adoption rule: (a) FPR ≤ 0.05 **✗** (0.082), (b) gain ≥ 0.03 ✓, (c) McNemar ✓ → **not adopted**. K003 bar (0.80/0.60) not met.
+
+Dev (seed 6605, K 300; whole eligible, descriptive): D5 FPR 0.048, A_within 0.636, B_within 0.536; D5w FPR 0.040, A_within 0.797, B_within 0.701.
+Eval, whole eligible: D5w FPR 0.042, A_within 0.782, B_within 0.680; D5 0.040, 0.629, 0.485. Unrestricted plants: D5w 0.424/0.280 vs D5 0.661/0.570 (as on the OKR, D5w is specialised).
+
+**Labels (frozen rules).** **H1 NOT REPLICATED** (K031's adoption rule fails on criterion (a)). **H2 REPLICATED** (bar not met). **H3 REPLICATED**
+(57 vs 8, p 3.2·10⁻¹⁰, under a passed size gate).
+
+### Reading
+- The substance of K031 holds on the KFG and is stronger than on the OKR: inside cord groups D5w finds far more planted sums than D5 on large
+  khipus, and with 12 copies per khipu D5w is calibrated (0.051).
+- What fails is K031's **decision rule**: criterion (a) uses **one** calibration copy per khipu. For a perfectly calibrated test (P = 25/501),
+  P(more than 5 % of 147 copies hit) = **0.452** (0.441 at the OKR's 126). K031's adoption was close to a coin flip on (a) when it was made; on
+  the KFG the coin fell the other way (12/147). Same class as K118's dev-bar detail and METHODS-LESSONS 15.
+- By the frozen rule, D5w's *adoption* is withdrawn on the KFG (CORRECTIONS entry, dated note in K031) and D5 is again the default for line 1; D5w's
+  advantage (H3) and its calibration at 12 copies are recorded as facts. Re-adopting D5w needs a forward cycle with an FPR criterion specified by
+  P(pass | H0) ≥ 0.95 (multi-copy), pre-registered — not a rewrite here.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
