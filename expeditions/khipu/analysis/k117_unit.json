@@ -1,0 +1,94 @@
+{
+ "stage": "unit",
+ "design": {
+  "R": 1000,
+  "KMAX": 12,
+  "MINP": 10,
+  "CAP": 20000,
+  "NCOPY": 12,
+  "NPL": 3,
+  "RREF": 20000,
+  "seeds": {
+   "gates": 6595,
+   "size": 6596,
+   "power": 6597,
+   "real": 6598,
+   "refine": 6599
+  },
+  "next_free": 6600,
+  "f0_seed": 29029
+ },
+ "brute": {
+  "cases": 40,
+  "worst_relerr": 2.0907189023511777e-16,
+  "pass_": true
+ },
+ "bigint": {
+  "khipus": [
+   {
+    "khipu": "KH0001",
+    "n": 98,
+    "max": 223,
+    "relerr": 3.5336317205647563e-16
+   },
+   {
+    "khipu": "KH0069",
+    "n": 38,
+    "max": 1110,
+    "relerr": 0.0
+   },
+   {
+    "khipu": "KH0158",
+    "n": 12,
+    "max": 15,
+    "relerr": 0.0
+   },
+   {
+    "khipu": "KH0231",
+    "n": 50,
+    "max": 37,
+    "relerr": 1.7074735985240814e-16
+   },
+   {
+    "khipu": "KH0299",
+    "n": 22,
+    "max": 620,
+    "relerr": 2.4763952049692124e-16
+   },
+   {
+    "khipu": "KH0380",
+    "n": 38,
+    "max": 4,
+    "relerr": 0.0
+   },
+   {
+    "khipu": "KH0451",
+    "n": 102,
+    "max": 1486,
+    "relerr": 2.5821352274400416e-16
+   },
+   {
+    "khipu": "KH0522",
+    "n": 22,
+    "max": 96,
+    "relerr": 2.0466939075436039e-16
+   },
+   {
+    "khipu": "KH0595",
+    "n": 91,
+    "max": 39,
+    "relerr": 2.4493542526992195e-16
+   },
+   {
+    "khipu": "KH0702",
+    "n": 98,
+    "max": 30,
+    "relerr": 1.938337118535552e-16
+   }
+  ],
+  "worst_relerr": 3.5336317205647563e-16,
+  "pass_": true
+ },
+ "unit_pass": true,
+ "secs": 0.3
+}
