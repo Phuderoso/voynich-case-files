@@ -38,3 +38,10 @@ The `gates` stage started 16:30 PT under `timeout 600` (tool sha256 `70e56c3f…
 **Consequence:** C155 has **no verdict** (not even NOT TESTABLE): the test did not run. The pre-registration stays frozen. Next cycle (C156) reruns `gates` with the **same seeds 12071–12076** (no value was seen, so they are still blind), after a committed amendment that adds only per-stage checkpoints and a longer wall budget, with no change to the science. Seeds 12071–12076 reserved for this rerun; next free **12077**.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+
+## 7. Amendment A1 (C156), 2026-12-09 20:40 PT (UTC−7) — checkpointing only, no science change
+
+Committed **before** the rerun. The tool now saves each costly stage (`ref` = 400 reference runs, `hold` = 160 held-out runs, `pow` = G-POW runs) to `analysis/c155_ckpt/<stage>.pkl` as soon as it finishes; a rerun after a hang-guard kill loads the finished stages and continues. Every job is seed-deterministic (seeds 12071–12075 as frozen in §3/§5), so a reused stage is bit-identical to a recomputed one. Nothing else changes: statistic, plant, Δ rule, gates, thresholds, decision rule and seeds stay exactly as frozen in bcf3de2. Box load at amendment time: ≈ 1 on 8 cores (vs ≈ 170 at the C155 kill). The real stage (seed 12076) runs only after the gates JSON exists and is pushed.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (AI work)

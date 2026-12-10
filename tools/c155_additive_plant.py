@@ -70,6 +70,14 @@ def cp95(k, n):
     from scipy.stats import beta
     return [float(beta.ppf(0.025, k, n - k + 1)) if k else 0.0, float(beta.ppf(0.975, k + 1, n - k)) if k < n else 1.0]
 
+CKPT = OUT + 'c155_ckpt/'          # C156 amendment: per-stage checkpoints (no science change; jobs are seed-deterministic)
+def ckpt(name, fn):
+    import pickle
+    os.makedirs(CKPT, exist_ok=True); f = CKPT + name + '.pkl'
+    if os.path.exists(f):
+        print('checkpoint reused', name, flush=True); return pickle.load(open(f, 'rb'))
+    v = fn(); pickle.dump(v, open(f + '.tmp', 'wb')); os.replace(f + '.tmp', f); print('checkpoint saved', name, flush=True); return v
+
 def gates():
     t0 = time.time(); R = dict(stage='gates', seeds=dict(ref_jar=12071, ref_perm=12072, hold_jar=12073, hold_gain=12074, pow=12075),
                                NREF=NREF, NHOLD=NHOLD, RG=RG, GLINES=GLINES)
@@ -81,13 +89,13 @@ def gates():
         print('G0 C154 reproduce', R['G0_C154_pass'], flush=True)
         if not R['G0_C154_pass'] and not DEBUG:
             json.dump(R, open(OUT + 'C155_gates.json', 'w'), indent=1, default=float); print('G0 FAIL: stop'); return
-        ref = P.map(job_ref, range(NREF), chunksize=2); print('reference done', round(time.time() - t0, 1), flush=True)
+        ref = ckpt('ref', lambda: P.map(job_ref, range(NREF), chunksize=2)); print('reference done', round(time.time() - t0, 1), flush=True)
         ok = [r for r in ref if r['ok']]; R['ref_usable'] = f'{len(ok)}/{NREF}'; R['ref_short'] = [(r['i'], r['n']) for r in ref if not r['ok']]
         refE = {lv: [r['r'][lv]['E'] for r in ok] for lv in LEVELS}
         R['reference'] = dict(E=refE, rho=[r['r']['L50']['rho'] for r in ok], half=[r['half'] for r in ok])
         q = NHOLD // 4
         jobs = [(i, 'gain', ((PHIS[i // q],) if i < 3 * q else ()) + (1.0,)) for i in range(NHOLD)]
-        hold = [h for h in P.map(job_hold, jobs, chunksize=1) if h['ok']]; print('held-out done', round(time.time() - t0, 1), flush=True)
+        hold = [h for h in ckpt('hold', lambda: P.map(job_hold, jobs, chunksize=1)) if h['ok']]; print('held-out done', round(time.time() - t0, 1), flush=True)
         R['hold_usable'] = f'{len(hold)}/{NHOLD}'; cg = {}
         for lv in LEVELS:
             nh = len(hold); size = sum(pup(h['base'][lv]['E'], refE[lv]) <= ALPHA_H for h in hold)
@@ -109,7 +117,7 @@ def gates():
                           ceiling_ge_delta=delta is not None and gain[1.0] >= delta, phi_star=phis_,
                           mean_changed_phi1=float(np.mean([h['1.0']['changed'] for h in hold])))
             print(lv, {k: v for k, v in cg[lv].items() if k != 'loc_power'}, flush=True)
-        pw = [h for h in P.map(job_hold, [(i, 'pow', {lv: cg[lv]['phi_star'] for lv in LEVELS}) for i in range(NHOLD)], chunksize=1) if h['ok']]
+        pw = [h for h in ckpt('pow', lambda: P.map(job_hold, [(i, 'pow', {lv: cg[lv]['phi_star'] for lv in LEVELS}) for i in range(NHOLD)], chunksize=1)) if h['ok']]
         base = {h['i']: h['base'] for h in hold}
         for lv in LEVELS:
             c = sum(pup(h[lv]['E'], refE[lv]) <= ALPHA_H for h in pw); gs = [h[lv]['E'] - base[h['i']][lv]['E'] for h in pw if h['i'] in base]
