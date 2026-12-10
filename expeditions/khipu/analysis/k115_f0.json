@@ -1,0 +1,143 @@
+{
+ "stage": "f0",
+ "design": {
+  "NNULL": 40,
+  "NPL": 100,
+  "CAP": 300,
+  "NSIZE": 1000,
+  "NPOW": 1000,
+  "LENS": [
+   10,
+   16
+  ],
+  "seeds": {
+   "gate_nulls": 6586,
+   "gate_plants": 6587,
+   "size": 6588,
+   "power": 6589
+  },
+  "next_free": 6590,
+  "f0_seed": 20151105,
+  "rule_a_max": 6,
+  "rule_b_max": 0.02,
+  "rule_b_cut": 0.01,
+  "fdr": 0.05,
+  "swap_prob": 0.3
+ },
+ "F0": {
+  "pass_": true,
+  "n_checks": 11,
+  "n_true": 11,
+  "checks": {
+   "N": true,
+   "M": true,
+   "null_any": true,
+   "null_share": true,
+   "calibrated": true,
+   "power": {
+    "10": true,
+    "16": true
+   },
+   "controls": {
+    "1000608-1000597": true,
+    "1000609-1000598": true
+   },
+   "real_discoveries": true,
+   "real_rows": true
+  },
+  "got": {
+   "N": 433,
+   "M": 93528,
+   "null_any": 1.0,
+   "null_share_p_lt_001": 0.01073956462235908,
+   "calibrated": false,
+   "power_swapped": {
+    "10": 0.4,
+    "16": 0.6
+   },
+   "controls": {
+    "1000608-1000597": {
+     "p": 1.0,
+     "L": 0,
+     "discovery": false
+    },
+    "1000609-1000598": {
+     "p": 1.0,
+     "L": 0,
+     "discovery": false
+    }
+   },
+   "real_discoveries": 227,
+   "null_discoveries": [
+    557,
+    497,
+    433,
+    484,
+    441,
+    474,
+    496,
+    519,
+    555,
+    445,
+    478,
+    444,
+    587,
+    392,
+    455,
+    378,
+    444,
+    377,
+    334,
+    483,
+    422,
+    379,
+    432,
+    512,
+    430,
+    411,
+    557,
+    623,
+    454,
+    557,
+    522,
+    397,
+    576,
+    351,
+    502,
+    511,
+    510,
+    490,
+    545,
+    372
+   ],
+   "null_mean": 470.65
+  },
+  "published": {
+   "N": 433,
+   "M": 93528,
+   "null_any": 1.0,
+   "null_share_p_lt_001": 0.01073956462235908,
+   "calibrated": false,
+   "power_swapped": {
+    "10": 0.4,
+    "16": 0.6
+   },
+   "controls": {
+    "1000608-1000597": {
+     "p": 1.0,
+     "L": 0,
+     "discovery": false
+    },
+    "1000609-1000598": {
+     "p": 1.0,
+     "L": 0,
+     "discovery": false
+    }
+   },
+   "real_discoveries": 227,
+   "seconds": 21.0
+  },
+  "n_R5": 3069
+ },
+ "secs": 13.5
+}
