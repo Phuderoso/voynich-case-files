@@ -100,3 +100,8 @@ for D5w on the large stratum is 0.421 / 0.278 (below D5's 0.524 / 0.484): D5w is
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
 
+**Correction (2026-12-10, from [K119](K119-kfg-k031-within-group-windows.md)).** On the KFG the same pipeline (F0 exact on the OKR) did **not** adopt
+D5w: on the large stratum (n = 147) its one-copy eval FPR was 0.082 (12/147) > 0.05, although its gain (+0.168; 57 vs 8, McNemar p 3.2·10⁻¹⁰) was larger
+than here. With 12 fresh copies per khipu D5w is calibrated on the KFG (0.051). Criterion (a) with one copy per khipu fails a perfectly calibrated test
+with probability ≈ 0.45, so the decision above was fragile when made. D5w's within-group advantage holds; its adoption is withdrawn pending a forward
+cycle with a multi-copy FPR criterion. The text above is left unchanged.
