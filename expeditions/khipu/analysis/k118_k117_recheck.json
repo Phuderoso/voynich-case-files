@@ -1,0 +1,38 @@
+{
+ "stage": "recheck117",
+ "design": {
+  "KMAX": 12,
+  "CAP": 20000,
+  "TCAP": 270,
+  "WALL": 560,
+  "KDEV": 300,
+  "KEVAL": 500,
+  "KSIZE": 500,
+  "NCOPY": 12,
+  "NPL": 3,
+  "seeds": {
+   "dev": 6601,
+   "eval": 6602,
+   "size": 6603,
+   "power": 6604
+  },
+  "next_free": 6605,
+  "f0_seeds": [
+   3030,
+   3031
+  ]
+ },
+ "audit_ok_recomputed": 20,
+ "audit_ok_flags_agree": true,
+ "calW": 0.046875,
+ "size_ge20": 0.04731800766283525,
+ "power_W": 0.4482758620689655,
+ "power_S": 0.35172413793103446,
+ "W_only": 61,
+ "S_only": 19,
+ "mcnemar_p": 2.7318699228822653e-06,
+ "verdict_recomputed": "REPLICATED",
+ "verdict_stored": "REPLICATED",
+ "agree": true,
+ "secs": 0.0
+}
