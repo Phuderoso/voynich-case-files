@@ -1,0 +1,119 @@
+{
+ "stage": "real",
+ "design": {
+  "NTH": 100,
+  "NHO": 20,
+  "NPL": 50,
+  "NSIZE": 1000,
+  "NPOW": 1000,
+  "seeds": {
+   "thresholds": 6590,
+   "heldout": 6591,
+   "plants": 6592,
+   "size": 6593,
+   "power": 6594
+  },
+  "next_free": 6595,
+  "f0_seed": 20161105,
+  "q": 0.975,
+  "heldout_max": 3,
+  "plant_len": 12
+ },
+ "corpus": {
+  "n_khipus": 695,
+  "n_eligible": 496,
+  "n_R5_masked": 2588,
+  "M": 122760,
+  "controls_eligible": {
+   "UR267A-UR255": true,
+   "UR267B-UR256": true
+  },
+  "known_eligible": {
+   "KH0362-KH0049": true,
+   "KH0128-KH0137": true,
+   "KH0140-KH0483": false,
+   "KH0304-KH0303": true,
+   "KH0305-KH0301": true
+  },
+  "lead_eligible": true
+ },
+ "real": {
+  "N": 496,
+  "M": 122760,
+  "T1": 539.6517439853488,
+  "T2": 0.8485557234871051,
+  "calibrated": true,
+  "real_discoveries": 2,
+  "discoveries": [
+   {
+    "a": "KH0097",
+    "a_alias": "UR1084, AS084",
+    "b": "KH0586",
+    "b_alias": "HP055",
+    "S1": 969.8844262683111,
+    "S2": 0.5990177560610395,
+    "by": "S1"
+   },
+   {
+    "a": "KH0303",
+    "a_alias": "UR066",
+    "b": "KH0304",
+    "b_alias": "UR067",
+    "S1": 103.65206510277562,
+    "S2": 0.9299630147388104,
+    "by": "S2"
+   }
+  ],
+  "controls": {
+   "UR267A-UR255": {
+    "S1": 331.24998959785495,
+    "S2": 0.7119535800378114,
+    "discovery": false
+   },
+   "UR267B-UR256": {
+    "S1": 308.3044892421037,
+    "S2": 0.421956659464447,
+    "discovery": false
+   }
+  },
+  "control_rank_S1": {
+   "UR267A-UR255": 54,
+   "UR267B-UR256": 79
+  },
+  "control_rank_S2": {
+   "UR267A-UR255": 14,
+   "UR267B-UR256": 954
+  },
+  "known_pairs": {
+   "KH0362-KH0049": {
+    "S1": 463.02990375653496,
+    "S2": 0.47557695892542573,
+    "discovery": false
+   },
+   "KH0128-KH0137": {
+    "S1": 104.03630962314097,
+    "S2": 0.14241868419961293,
+    "discovery": false
+   },
+   "KH0140-KH0483": "not in analysed set",
+   "KH0304-KH0303": {
+    "S1": 103.65206510277562,
+    "S2": 0.9299630147388104,
+    "discovery": true
+   },
+   "KH0305-KH0301": {
+    "S1": 194.59995210704804,
+    "S2": 0.7422890822556037,
+    "discovery": false
+   }
+  },
+  "lead": {
+   "S1": 969.8844262683111,
+   "S2": 0.5990177560610395,
+   "discovery": true
+  },
+  "lead_rank_S1": 1,
+  "accepted": false
+ },
+ "secs": 0.6
+}

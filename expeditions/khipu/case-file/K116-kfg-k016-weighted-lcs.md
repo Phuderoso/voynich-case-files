@@ -80,3 +80,46 @@ before this commit: `size`/`power` defaults raised from 300/200 to 1 000/1 000 o
 Tool sha256 at prereg: `7a09dcf847a76514d8920a3130d6f8500e9c8021b326f0a0a9302100b734640a` (committed with this case file). `tools/k016_wlcs.c` sha256 `07183d016fbda1c23e2bcad8610546540d9b9969b1fa04f40f30a18bf69b2a3a` (unchanged from K016).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `9b2b826`, gates `59b4de4`)
+Run 2026-12-10 ~01:50–01:56 PT (UTC−7), box load ≈ 1.8–3.4 on 8 cores (no fallback needed), each stage one run under `timeout 600`: F0 32.7 s,
+gates 46.8 s, size 273.2 s and power 273.0 s (in parallel), real 0.6 s. Outputs `analysis/k116_f0.json`, `k116_gates.json`, `k116_size.json`,
+`k116_power.json`, `k116_real.json`. Tool unchanged since the prereg (sha256 `7a09dcf8…`). **No amendment.** One disclosed slip in the prereg
+text: it said "15 checks" for F0, but the items it lists are **16** (N, m, T1, T2, held-out rate, calibrated, power, 2 controls, 5 known pairs,
+discovery count, rows); the tool checks all 16 and nothing about the test changes.
+
+| Gate / check | Rule | KFG result | Verdict |
+|---|---|---|---|
+| G0 | both hashes | pass | — |
+| F0 (OKR, seed 20161105) | 16 checks, rel. 1e-12 | **16/16**, T1 and T2 **bit-identical** (543.3087375254106, 0.8792207147720656), held-out 1/20, power 0/50, 3 rows | pass |
+| Thresholds (100 nulls, seed 6590) | 97.5th pct of null max | T1 = **539.65** bits, T2 = **0.8486** (OKR 543.31, 0.8792) | set |
+| Held-out null corpora with any discovery (seed 6591) | ≤ 3 of 20 | **0 of 20** | **calibrated** |
+| size, 1 000 held-out nulls (seed 6593) | secondary | **82 of 1 000** = 0.082 (CP95 0.066–0.101) | no SIZE-DISAGREE |
+| Gapped 12-value plants, 50 (seed 6592) | descriptive | **0 of 50** (CP95 0–0.071) | no power |
+| Gapped 12-value plants, 1 000 (seed 6594) | descriptive | **0 of 1 000** (CP95 0–0.0037) | no power |
+| Control KH0503 UR267A · KH0491 UR255 | must be a discovery | S1 331.2 (rank 54 of 122 760), S2 0.712 (rank 14) | **not found** |
+| Control KH0504 UR267B · KH0492 UR256 | must be a discovery | S1 308.3 (rank 79), S2 0.422 (rank 954) | **not found** |
+| Lead KH0097 · KH0586 | a discovery | S1 **969.9** (rank **1**), S2 0.599 | **found** |
+
+**H1 `REPLICATED`: the weighted-LCS max-statistic tool is calibrated on the KFG by K016's rule** (0 of 20 held-out, OKR 1 of 20).
+**H2 `REPLICATED`: both published controls are missed again**, so the tool is still **not accepted** ("not shown to see the published kind of
+match"). UR267A·UR255 comes close on S2 (rank 14 of 122 760, 0.712 vs T2 0.849) but is not a discovery.
+**H3 `REPLICATED`: K016's lead KH0097 (Paris) · KH0586 (Lima) is again a discovery**, now the top S1 pair of the whole KFG (969.9 vs T1 539.7;
+OKR 961.9).
+
+**Descriptive.** D1: gapped plants are never found (0/50 and 0/1 000): the "no power" reading of K016 holds with a tight bound (power < 0.004).
+D2: **2** real discoveries (OKR 3): KH0097·KH0586 (by S1) and KH0303·KH0304 (UR066·UR067, Puruchuco, by S2: 0.930). The third OKR discovery,
+KH0140·KH0483, is gone because the KFG merged KH0483 into KH0140 (a data change, K068), not a different reading. D3: of the sanity pairs,
+KH0304·KH0303 passes again and KH0362·KH0049, KH0128·KH0137, KH0305·KH0301 fail again, as on the OKR; KH0140·KH0483 not testable.
+**Caveat on size (secondary, not a verdict).** K016 designed the thresholds for a family-wise error of ≤ 0.05 (0.025 per score). The 1 000-draw
+run puts the realised rate at **0.082 (CP95 0.066–0.101)**, above that nominal 0.05: a 97.5th percentile taken from only 100 null maxima, for two
+scores joined by "or", lets more through than designed. It stays well inside K016's frozen tolerance of 0.15 (no SIZE-DISAGREE), so the label
+does not change; but anyone re-using this tool should read its error rate as about 8 %, not 5 %. With 0 of 20 held-out the gate itself could not
+have shown this.
+
+**Nothing published is overturned.** K016's verdict (calibrated, not accepted; lead KH0097·KH0586 flagged) holds on the curated KFG.
+Seeds 6590–6594; F0 used K016's 20161105. Next free **6595**. Next in the line 9 queue: K029–K039 (the sum-detector block), then K050–K051,
+K059–K061.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
