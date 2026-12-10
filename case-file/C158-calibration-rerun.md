@@ -39,3 +39,27 @@ The generator side is parked only if rule 2 applies at **both** levels. It is cl
 `tools/c158_calibration_rerun.py` (sha256 recorded in the commit message and in `analysis/C158_SHA256SUMS`). It checks the C157 tool's sha256 `53a95cfaae3d37dd034459e18d1a2b06a7f1cdc171d7eededc1b1d156fe46226` at start and imports it unchanged, together with C157's constants, shuffle, plant, `evp`, `diag_b`, `pup` and `cp95`. The job functions are C157's, with only the seed blocks changed. Run: `timeout 600 python3 tools/c158_calibration_rerun.py run`, with 8 workers and checkpoints in `analysis/c158_ckpt/` (g0, sref_a 0–199, sref_b 200–399, shold). Output goes to `analysis/C158_calibration.json`. Committed locally before the run; the push goes through Firefly's gate.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (AI work)
+
+## 6. Results — calibration block (2026-12-10 08:35:41–08:42:24 PT, UTC−7)
+Run: `timeout 600 python3 tools/c158_calibration_rerun.py run`, once, at prereg commit `4190de2` (tool `5624502e…`, C157 tool `53a95cfa…` checked). Runtime 402.8 s (shuffled reference 0–199: 133 s; 200–399: 132 s; shuffled held-out: 133 s). Box load ≈ 8.5 at the start and ≈ 37 at the end (other jobs); no kill, no resume. Output [`analysis/C158_calibration.json`](../analysis/C158_calibration.json), log [`analysis/C158_calibration.log`](../analysis/C158_calibration.log). **G0 PASS:** the frozen C157 `job_sref` reproduced C157's shuffled-reference runs 0–3 to 1e−9 at both levels. Runs ok: 400/400 reference, 160/160 held-out. Plant: 25/25 pairs planted on every host, and all 50 new types reached the top-200.
+
+| gate | L50 | L25 |
+|---|---|---|
+| **H-VALID** (\|mean E\| of 400 shuffled ref ≤ 0.01) | −0.00007 (sd 0.0079) → **PASS** | +0.00014 (sd 0.0074) → **PASS** |
+| **G-SIZE-SH** (≤ 4/160) | **2/160** = 0.0125 (CP95 0.002–0.044) → **PASS** | **0/160** (CP95 0–0.023) → **PASS** |
+| **G-CAL** (P 25, ≥ 0.8, gain > 0) | **155/160** (CP95 0.93–0.99), gain +0.0357 (sd 0.0100; 4.5 shuffled-ref sd), 0/160 negative → **PASS** | **148/160** (CP95 0.87–0.96), gain +0.0334 (sd 0.0097; 4.5 sd), 0/160 negative → **PASS** |
+| G-CTRL-GEN (C157, not recomputed) | 30/160 → FAIL | 38/160 → FAIL |
+| G-OLD (C157) | PASS | PASS |
+| (b) planted pairs on the shuffled host: median context / spelling percentile | 92.5 % / 99.8 % | same plant |
+
+**Verdict (frozen reading, §4, applied in order):** rule 1 does not apply (H-VALID and G-SIZE-SH pass), and neither does rule 2 (G-CAL passes). **Rule 3 applies at both levels: NOT TESTABLE (host-limited)**. Plant (a) is seen at E ≈ 0 (155/160, 148/160) but not against the generator's spread (C157: 30/160, 38/160). So **F-EMB-on-generator is closed as NOT TESTABLE (host-limited, calibrated)** in ZL3b h1, ZL3b h2 (L50) and IT2a h2 (L25). IT2a h1 stays NOT TESTABLE by C153 gates. It is **not parked** (rule 2 did not apply) and it is **not EXCLUDED**. No real stage was run, no Voynich value was computed, and **seed 12076 stays blind**. C157's record is unchanged: its G-SIZE-SH failure stands as reported.
+
+**What the numbers say beyond the label (descriptive).**
+1. **The size counts are ordinary under H0.** 2/160 and 0/160 are inside the null distribution in `C158_null_size_calc.md` (P(0) = 0.185, P(2) = 0.229). The count cannot fail downward, so 0/160 says nothing about conservativeness.
+2. **The calibration matches C157's.** The gain is the same (+0.036 / +0.033 against C157's +0.035 / +0.033). The 400-run shuffled reference is a little wider than C157's 200-run one (sd 0.0079 / 0.0074 against 0.0070 / 0.0063), which is why the gain in sd units is 4.5 rather than 5.0–5.3 and L25 detection is 148 rather than 156.
+3. **Why C157 failed is still open.** The null calculation says depth is not the explanation (P(fail one level) 0.064 at N = 200 and 0.081 at N = 400). C158 changed both the reference and the held-out shuffles, so it cannot tell bad luck in C157 apart from something specific to the 12078/12079 shuffles. I don't relabel anything because of it.
+4. **Host-limited, in numbers:** the generator reference sd (0.0118 L50 / 0.0112 L25, C155) is about 1.5 times the 400-run shuffled sd (0.0079 / 0.0074), and the plant's gain on generator hosts (+0.017–0.018) is about half its gain at E ≈ 0. Both effects push detection below the 80 % bar.
+
+**What this does not show:** nothing about the Voynich text or its meaning. A host-limited closure does not refute copy-and-modify. It says this statistic, with this plant, cannot test it against the Timm–Schinner generator.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (AI work)

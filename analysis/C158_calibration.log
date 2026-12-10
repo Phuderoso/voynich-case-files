@@ -1,0 +1,12 @@
+checkpoint saved g0
+G0 True 3.8
+checkpoint saved sref_a
+sref_a done 136.5
+checkpoint saved sref_b
+sref_b done 268.2
+checkpoint saved shold
+shold done 401.3
+L50 {"H_VALID": {"mean": -6.928342484417315e-05, "sd": 0.007917740969484048, "ok": true}, "G_SIZE_SH": {"hits": "2/160", "rate": 0.0125, "cp95": [0.0015174091031877376, 0.04442303443091137], "ok": true}, "G_CAL": {"hits": "155/160", "cp95": [0.9285822984174534, 0.9897768618357662], "mean_gain": 0.03567678879232101, "sd_gain": 0.009987328125886945, "negative": "0/160", "gain_over_ref_sd": 4.505930281102118, "ok": true}, "from_C157": {"G_OLD_ok": true, "G_CTRL_GEN_ok": false, "G_CTRL_GEN_hits": "30/160", "size_ok_C155": true}, "reading": "NOT TESTABLE (host-limited: detected at E~0, not on the generator host)"}
+L25 {"H_VALID": {"mean": 0.00014023474692730534, "sd": 0.007364493186669459, "ok": true}, "G_SIZE_SH": {"hits": "0/160", "rate": 0.0, "cp95": [0.0, 0.022791749455466522], "ok": true}, "G_CAL": {"hits": "148/160", "cp95": [0.8726553063154325, 0.960647273293946], "mean_gain": 0.03338634406402631, "sd_gain": 0.00974230399311496, "negative": "0/160", "gain_over_ref_sd": 4.533420456476117, "ok": true}, "from_C157": {"G_OLD_ok": true, "G_CTRL_GEN_ok": false, "G_CTRL_GEN_hits": "38/160", "size_ok_C155": true}, "reading": "NOT TESTABLE (host-limited: detected at E~0, not on the generator host)"}
+reading {'L50': 'NOT TESTABLE (host-limited: detected at E~0, not on the generator host)', 'L25': 'NOT TESTABLE (host-limited: detected at E~0, not on the generator host)'} runtime 402.8
+exit 0

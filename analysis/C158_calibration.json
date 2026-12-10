@@ -1,0 +1,102 @@
+{
+ "stage": "calibration",
+ "tool_C157": "53a95cfaae3d37dd034459e18d1a2b06a7f1cdc171d7eededc1b1d156fe46226",
+ "NREF_S": 400,
+ "NHOLD": 160,
+ "debug": false,
+ "seeds": {
+  "shuf_ref": 12081,
+  "shuf_hold": 12082,
+  "jar_ref": 12071,
+  "jar_hold": 12073
+ },
+ "G0_c157_sref_reproduced": true,
+ "n_ok": {
+  "sref": "400/400",
+  "shold": "160/160"
+ },
+ "diag_b_shuf": {
+  "pairs_planted": 25.0,
+  "pairs_in_top200": 25.0,
+  "new_types_in_top200": 50.0,
+  "ctx_pct_median": 0.9252010050251256,
+  "spell_pct_median": 0.9979396984924623
+ },
+ "gates": {
+  "L50": {
+   "H_VALID": {
+    "mean": -6.928342484417315e-05,
+    "sd": 0.007917740969484048,
+    "ok": true
+   },
+   "G_SIZE_SH": {
+    "hits": "2/160",
+    "rate": 0.0125,
+    "cp95": [
+     0.0015174091031877376,
+     0.04442303443091137
+    ],
+    "ok": true
+   },
+   "G_CAL": {
+    "hits": "155/160",
+    "cp95": [
+     0.9285822984174534,
+     0.9897768618357662
+    ],
+    "mean_gain": 0.03567678879232101,
+    "sd_gain": 0.009987328125886945,
+    "negative": "0/160",
+    "gain_over_ref_sd": 4.505930281102118,
+    "ok": true
+   },
+   "from_C157": {
+    "G_OLD_ok": true,
+    "G_CTRL_GEN_ok": false,
+    "G_CTRL_GEN_hits": "30/160",
+    "size_ok_C155": true
+   },
+   "reading": "NOT TESTABLE (host-limited: detected at E~0, not on the generator host)"
+  },
+  "L25": {
+   "H_VALID": {
+    "mean": 0.00014023474692730534,
+    "sd": 0.007364493186669459,
+    "ok": true
+   },
+   "G_SIZE_SH": {
+    "hits": "0/160",
+    "rate": 0.0,
+    "cp95": [
+     0.0,
+     0.022791749455466522
+    ],
+    "ok": true
+   },
+   "G_CAL": {
+    "hits": "148/160",
+    "cp95": [
+     0.8726553063154325,
+     0.960647273293946
+    ],
+    "mean_gain": 0.03338634406402631,
+    "sd_gain": 0.00974230399311496,
+    "negative": "0/160",
+    "gain_over_ref_sd": 4.533420456476117,
+    "ok": true
+   },
+   "from_C157": {
+    "G_OLD_ok": true,
+    "G_CTRL_GEN_ok": false,
+    "G_CTRL_GEN_hits": "38/160",
+    "size_ok_C155": true
+   },
+   "reading": "NOT TESTABLE (host-limited: detected at E~0, not on the generator host)"
+  }
+ },
+ "reading": {
+  "L50": "NOT TESTABLE (host-limited: detected at E~0, not on the generator host)",
+  "L25": "NOT TESTABLE (host-limited: detected at E~0, not on the generator host)"
+ },
+ "runtime_s": 402.8
+}
