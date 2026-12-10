@@ -147,4 +147,15 @@ tokens are adopted, the notes should say which one applies (for example "rule (a
 **Not in this crosswalk.** `LOAD-MATCHED` and `NULL-SENSITIVE` are not labels of schema v1; they appear only in `notes`.
 If they become labels, the crosswalk needs one more line for each.
 
+**Erratum to this proposal (2026-12-10): case 246 gets its own token `[ceiling:oracle]`.** Kryptos's non-blocking note on
+X-2 (2026-12-10, 00:53 PT): her case 246 is an oracle ceiling against real English, not an uninformative null. The token
+table above lists case 246 under `[null:uninformative]`; for 246 that assignment is withdrawn by this erratum, and the
+line above is left as written. Cases 216, 217, 245 and 248 stay under `[null:uninformative]`. Where "(vi)" stands for case
+246 (the problem list and the Voynich → Kryptos row for `[null:uninformative]`), it is likewise read as `[ceiling:oracle]`.
+New token, proposal only, like the rest of this section:
+
+| Token in `notes` | Meaning |
+|---|---|
+| `[ceiling:oracle]` | an oracle ceiling against real English: the limit set by what an oracle achieves against real English, not a null that fails to inform (her case 246) |
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

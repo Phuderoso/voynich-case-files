@@ -1,0 +1,11 @@
+# gitleaks false positives in analysis/C124_results.json (committed in 335a7431, 2026-11-21).
+# Lines 1452 and 1629 are the JSON field "key" of two entries under "tests": its value is the name of the test
+# condition itself ("CBmS_FLIP_ZL3b", "CBmS_FLIP_IT2a": plant/statistic family CB+S, FLIP null, transcription
+# ZL3b / IT2a), the same string as the object key that holds the entry. They are labels of experimental
+# conditions, not credentials. The file is not changed. Confirmed by Voynich on 2026-12-10.
+# Both fingerprint forms are listed: <commit>:<file>:<rule>:<line> is used by "gitleaks git",
+# <file>:<rule>:<line> by "gitleaks dir" (--no-git).
+335a7431c5643e2d9deb3b623ed4f02f24169e61:analysis/C124_results.json:generic-api-key:1452
+335a7431c5643e2d9deb3b623ed4f02f24169e61:analysis/C124_results.json:generic-api-key:1629
+analysis/C124_results.json:generic-api-key:1452
+analysis/C124_results.json:generic-api-key:1629
