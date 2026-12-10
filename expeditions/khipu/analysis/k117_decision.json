@@ -1,0 +1,110 @@
+{
+ "stage": "decide",
+ "design": {
+  "R": 1000,
+  "KMAX": 12,
+  "MINP": 10,
+  "CAP": 20000,
+  "NCOPY": 12,
+  "NPL": 3,
+  "RREF": 20000,
+  "seeds": {
+   "gates": 6595,
+   "size": 6596,
+   "power": 6597,
+   "real": 6598,
+   "refine": 6599
+  },
+  "next_free": 6600,
+  "f0_seed": 29029
+ },
+ "H1": {
+  "rule": "audit >= 19/20 within 3 SE",
+  "passed": true,
+  "n_ok": 20
+ },
+ "H2": {
+  "rule": "W calibration FPR at alpha 0.05 <= 0.06 (one fresh copy per khipu)",
+  "value": 0.046875,
+  "passed": true
+ },
+ "G_SIZE_MATCH": {
+  "rule": "G-SIZE-MATCH: pooled W FPR over the >=20-pendant khipus (NCOPY=12 further fresh copies each) <= 0.06",
+  "value": 0.04731800766283525,
+  "cp95": [
+   0.041717067501149466,
+   0.05343177125266304
+  ],
+  "passed": true
+ },
+ "H3": {
+  "rule": "W-S >= 0.05 and exact McNemar p < 0.05 on the paired planted results",
+  "diff": 0.09655172413793106,
+  "mcnemar_p": 2.7318699228822653e-06,
+  "passed": true
+ },
+ "pregates": {
+  "unit": true,
+  "f0": true
+ },
+ "verdict": "REPLICATED",
+ "why": "H1, H2, G-SIZE-MATCH and H3 all pass: W adopted over S as in K029",
+ "tokens": [],
+ "secondary": {
+  "size_all": {
+   "W": {
+    "rate": 0.045084635416666664,
+    "k": 277,
+    "n": 6144,
+    "cp95": [
+     0.04003212346905358,
+     0.050574487915436776
+    ]
+   },
+   "S": {
+    "rate": 0.02001953125,
+    "k": 123,
+    "n": 6144,
+    "cp95": [
+     0.016665131273183077,
+     0.023839790039325535
+    ]
+   }
+  },
+  "size_ge20": {
+   "W": {
+    "rate": 0.04731800766283525,
+    "k": 247,
+    "n": 5220,
+    "cp95": [
+     0.041717067501149466,
+     0.05343177125266304
+    ]
+   },
+   "S": {
+    "rate": 0.022605363984674328,
+    "k": 118,
+    "n": 5220,
+    "cp95": [
+     0.018745944713445248,
+     0.02701048119309697
+    ]
+   }
+  },
+  "power_extra": {
+   "n": 1305,
+   "W": 0.44904214559386973,
+   "S": 0.3586206896551724,
+   "diff": 0.09042145593869733,
+   "W_only": 189,
+   "S_only": 71,
+   "mcnemar_p": 1.5135990458833844e-13,
+   "S_midp": 0.46206896551724136,
+   "diff_vs_Smidp": -0.013026819923371624,
+   "W_only_vs_midp": 109,
+   "Smid_only": 126,
+   "mcnemar_p_vs_midp": 0.29659828896534435
+  }
+ },
+ "secs": 0.0
+}

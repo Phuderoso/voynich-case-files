@@ -72,3 +72,43 @@ OKR result (W above S) was visible. The decision rules above were written with K
 No real KFG statistic was computed. Tool sha256 at prereg: `6471f85b12a0396c164a5d32947d4ff9ac71c951ca9f85fb0514fdf2973b2bfe` (K029 tool sha `55ee6f8d…`, unchanged).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `c21ab7b`, gates `353d7a7`, `b44cfaa`)
+Run 2026-12-10 ~05:57–06:02 PT (UTC−7), each stage one run under `timeout 600`, no fallback: unit 0.3 s, F0 26.8 s, gates 23.4 s, size 109 s, power 32 s,
+real 11 s, refine 15 s. Tool unchanged since the prereg (sha256 `6471f85b…`). **No amendment.** Deviation disclosed: `f0` and `gates` were launched in
+parallel, so the gates output was on screen before the F0 result was read (F0 passed, nothing in the rules depended on it).
+
+**Pre-gates.** `unit` PASS: 40 synthetic sequences, brute force against `pk_exact` worst relative error 2.1·10⁻¹⁶; big-integer DP against the float DP on 10 KFG
+khipus, 3.5·10⁻¹⁶. **F0 PASS, 10 of 10 checks exact**: on the OKR with K029's literal seed 29029 the wrapped engine reproduces `analysis/k029_results.json`
+(444 scored, 13 capped, the 20 audit lines, calibration 0.0473 / 0.0203, power 0.456 / 0.355, 56 against 18, p 1.1·10⁻⁵, `adopted`, the nine W BH names, no S name, all 444 rows at relative 1e-12).
+
+| Check (KFG: 695 khipus, 512 eligible, 13 capped, 435 with ≥ 20 pendants) | Rule | OKR (K029) | **KFG (K117)** |
+|---|---|---|---|
+| H1 exactness audit, seed 6595 | ≥ 19 / 20 within 3 SE | 20 / 20 | **20 / 20, pass** |
+| H2 calibration FPR at α 0.05 (one fresh copy) | W ≤ 0.06 | W 0.047, S 0.020 | W **0.0469**, S 0.0293 — **pass** |
+| G-SIZE-MATCH pooled W FPR, ≥ 20 pendants, 12 fresh copies each (5 220 trials) | ≤ 0.06 | — | **0.0473** (CP95 0.0417–0.0534) — **pass**; no `[size:above-nominal]` (lower bound 0.0417 ≤ 0.05) |
+| H3 planted power (435 plants) | W − S ≥ 0.05 and McNemar p < 0.05 | 0.456 vs 0.355 (+0.10); 56 vs 18; p 1.1·10⁻⁵ | W **0.448** vs S 0.352 (+0.097); 61 W-only vs 19 S-only; p **2.7·10⁻⁶** — **pass** |
+
+**Verdict: H1 REPLICATED, H2 REPLICATED, H3 REPLICATED → K029 REPLICATED on the KFG: W is adopted over S under the pre-registered rule, as on the OKR.**
+Nothing published is overturned; no CORRECTIONS entry.
+
+**Secondary (descriptive, never deciding).**
+- *3 further fresh plants per khipu (seed 6597, 1 305 plants)*: W 0.449, S 0.359, 189 against 71, McNemar p 1.5·10⁻¹³ (the plants of the gate and the extra ones agree).
+- *Size, all 512 khipus (6 144 trials)*: W 0.0451 (CP95 0.0400–0.0506), S 0.0200 (0.0167–0.0238). S is conservative because its integer counts tie, as K029 said.
+- *Real, R = 1 000 (seed 6598, BH q 0.05, m = 512)*: **W: 11 names**, **S: 12 names** (K029 on the OKR: W 9, S 0). W: KH0007, KH0217, KH0358, KH0359, KH0405, KH0491,
+  KH0492, KH0503, KH0504, KH0506, KH0514. Eight of K029's nine W names return (KH0486, 19 pendants, drops: p 0.002 at floor ties then 0.0015 at R 20 000); KH0007, KH0217 and
+  KH0358 are new, KH0217 and KH0358 being K069's KFG pendant-count changes. S: KH0217, KH0358, KH0359, KH0405, KH0491, KH0492, KH0503, KH0504, KH0506, KH0507, KH0514, KH0677.
+  K029's remark that BH at R = 1 000 depends on ties stands: p floors at 1/1 001 for 20+ khipus.
+- *Refine (seed 6599, the 25 khipus with p_W ≤ 0.01 at R = 20 000)*: **BH W list 10** (KH0007, KH0217, KH0358, KH0405, KH0491, KH0492, KH0503, KH0504, KH0506, KH0514);
+  KH0359 (p 0.00135) and KH0486 (0.00155) fall outside by a rank, KH0507 is at 0.0022. This list is a descriptive refinement, not a discovery claim.
+
+**Post-hoc, not pre-registered, verdict-neutral (`tools/k117b_posthoc_midp.py`, sha256 `701e3fc9069f62d48ba3a246b8ecb3af7708041c8d29d79bc7c6012363cd2c6e`, seed 6600, next free 6601).** K029 said part of W's +0.10 is S wasting
+α. With ties counted half (mid-p) on the same 1 740 stored plants (435 + 1 305) W has power 0.450 and S **0.462** (W − S −0.012; 150 W-only vs 171 S-only; McNemar p 0.26). Mid-p size on 5 220 fresh
+trials (12 copies × 435 khipus): W 0.0506 (CP95 0.0448–0.0569), S 0.0381 (0.0331–0.0437), so S is still conservative even under mid-p and the comparison is **not exactly size-matched**,
+but S has no power deficit against W once ties are counted. Reading: on K001's own plant spec A the W weighting shows **no measurable advantage over S beyond tie handling**; K029's
+adoption rule (S as a plain count at α 0.05) is replicated, but its sentence "W is a better per-hit weighting than raw counting" is not supported by this check. KFG only: the OKR plants
+were not re-scored here. This does not change the verdict; the K029 caveat is recorded here for a later addendum.
+
+**Not done / limits.** No head-to-head with D5 (K029's own follow-up). No R5-masked loader. The audit rule has one 3-SE tolerance, so 20 of 20 on KFG is the same strength of evidence as on the OKR.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
