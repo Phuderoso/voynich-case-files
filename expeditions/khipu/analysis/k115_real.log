@@ -1,0 +1,106 @@
+{
+ "N": 496,
+ "M": 122760,
+ "calibrated": false,
+ "reported_as_findings": false,
+ "real_discoveries": 350,
+ "null40_ge_real": 38,
+ "size1000_ge_real": 907,
+ "size1000_rank_p": 0.9070929070929071,
+ "controls": {
+  "KH0503-KH0491": {
+   "p": 1.0,
+   "L": 0,
+   "discovery": false,
+   "shared_window_symbols": 4
+  },
+  "KH0504-KH0492": {
+   "p": 1.0,
+   "L": 0,
+   "discovery": false,
+   "shared_window_symbols": 4
+  }
+ },
+ "known_pairs": {
+  "KH0049\u00b7KH0362": {
+   "eligible": true,
+   "p": 3.376934800825617e-24,
+   "L": 10,
+   "discovery": true
+  },
+  "KH0128\u00b7KH0137": {
+   "eligible": true,
+   "p": 5.671085958360923e-23,
+   "L": 8,
+   "discovery": true
+  },
+  "KH0303\u00b7KH0304": {
+   "eligible": true,
+   "p": 8.842710523317499e-09,
+   "L": 5,
+   "discovery": true
+  },
+  "KH0301\u00b7KH0305": {
+   "eligible": true,
+   "p": 7.349590409925012e-12,
+   "L": 6,
+   "discovery": true
+  },
+  "KH0377\u00b7KH0590": {
+   "eligible": true,
+   "p": 3.2997760981146983e-12,
+   "L": 6,
+   "discovery": true
+  },
+  "KH0358\u00b7KH0602": {
+   "eligible": true,
+   "p": 7.902935865140644e-12,
+   "L": 4,
+   "discovery": true
+  },
+  "KH0450\u00b7KH0682": {
+   "eligible": true,
+   "p": 6.814848726210354e-11,
+   "L": 5,
+   "discovery": true
+  },
+  "KH0240\u00b7KH0496": {
+   "eligible": true,
+   "p": 1.0,
+   "L": 0,
+   "discovery": false
+  },
+  "KH0616\u00b7KH0620": {
+   "eligible": true,
+   "p": 2.9033315043342994e-08,
+   "L": 4,
+   "discovery": true
+  },
+  "KH0284\u00b7KH0285": {
+   "eligible": true,
+   "p": 1.0,
+   "L": 0,
+   "discovery": false
+  },
+  "KH0147\u00b7KH0689": {
+   "eligible": true,
+   "p": 7.759425901496221e-09,
+   "L": 4,
+   "discovery": true
+  },
+  "KH0147\u00b7KH0690": {
+   "eligible": true,
+   "p": 3.915396307742449e-06,
+   "L": 3,
+   "discovery": true
+  },
+  "KH0132\u00b7KH0456": {
+   "eligible": true,
+   "p": 1.0,
+   "L": 0,
+   "discovery": false
+  }
+ },
+ "discoveries_are_findings": false,
+ "note": "detector EXCLUDED as a tool on KFG (frozen K015 rule): discoveries counted and listed for transparency (as K015 stored its 227), NOT reported as findings"
+}

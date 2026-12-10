@@ -86,3 +86,46 @@ Tool sha256 at prereg: `226084c32bc3dc7cc21c4844acf001faa185906efd6420a86643a4f5
 gate outputs, unchanged; its hash is frozen here).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `267de470efa1036c01798e7b674cbcabf1723deb`, gates `ef1326a` + `e6c8a68`)
+Run 2026-12-09 ~21:51–21:56 PT (UTC−7), box load ≈ 1–2.4 on 8 cores (no fallback needed), each stage one run under `timeout 600`: F0 13.5 s,
+gates 17.1 s, size 85.2 s and power 191.6 s (in parallel), real 0.3 s. Outputs `analysis/k115_f0.json/.log`, `k115_gates.json/.log`,
+`k115_size.json`, `k115_power.json`, `k115_secondary.log`, `k115_real.json/.log`. Tool unchanged since the prereg (sha256 `226084c3…`).
+**No amendment, no deviation.**
+
+| Gate / check | Rule | KFG result | Verdict |
+|---|---|---|---|
+| G0 | both hashes | pass | — |
+| F0 (OKR, seed 20151105) | 11 exact checks | **11/11** (N 433, m 93 528, 40/40, share 0.01073956462235908, power 0.40/0.60, controls p 1 L 0, 227 rows) | pass |
+| (a) null corpora with any BH discovery | ≤ 6 of 40 | **40 of 40** (CP95 0.912–1); mean 634, range 224–810 per corpus | **fail** |
+| (b) pooled share of null pairs with p < 0.01 | ≤ 0.02 | 0.0105 | pass |
+| size, 1 000 nulls (seed 6588) | secondary | **1 000 of 1 000** (CP95 0.9963–1), share 0.0101, mean 596 (201–1 006) | no SIZE-/SHARE-DISAGREE |
+| Swapped plants L10 / L16, 100 each (seed 6587) | descriptive | 0.29 (0.20–0.39) / 0.50 (0.40–0.60) | uninterpretable |
+| Swapped plants L10 / L16, 1 000 each (seed 6589) | descriptive | 0.376 (0.346–0.407) / 0.550 (0.519–0.581) | uninterpretable |
+| Control KH0503 UR267A · KH0491 UR255 | not a BH discovery | p 1, L 0 (no shared 3-window seed) | not found |
+| Control KH0504 UR267B · KH0492 UR256 | not a BH discovery | p 1, L 0 (no shared 3-window seed) | not found |
+
+**H1 `REPLICATED`: the sorted-window detector is again EXCLUDED as a tool on the KFG.** Every one of 40 (and of 1 000) null corpora gives
+BH discoveries; the overlapping windows break the independence the Poisson formula assumes, on curated data as on the OKR. Rule (b) passes
+again (0.0105 vs OKR 0.011): the per-pair tail is not inflated much, but BH over 122 760 pairs is, which is exactly K015's diagnosis.
+No threshold is near: 40/40 against a cut of 6/40, and the 1 000-draw interval (lower bound 0.996) sits far on the same side. No flag.
+
+**H2 `REPLICATED`: neither published control is found.** Both pairs have p = 1 (no shared aligned run of three sorted windows). Descriptive
+nuance (computed post hoc on both databases, no random numbers): each control pair shares **4 distinct sorted-window symbols** somewhere in
+the two sequences, on the KFG and on the OKR alike, but never three in a row at aligned positions. So K015's table wording "no shared sorted
+window" should be read as "no shared 3-window seed (L = 0)"; the result itself does not change. On the KFG UR255 has 89 pendants (OKR 86);
+the first cords read as K015 quoted (106, 15, 91, 112, 15, 0, 161, … against 106, 0, 15, 0, 100, 0, 15, …): the gapped, ordered relation K015
+pointed to is still there, and still invisible to windows.
+
+**Descriptive.** D1: swapped-plant power is 0.38 / 0.55 at 1 000 plants (OKR 100-plant 0.40 / 0.60), uninterpretable because the tool is
+not calibrated. D2: the real KFG list has **350** BH discoveries (OKR 227). It is **not larger than chance**: 38 of 40 and **907 of 1 000**
+null corpora have at least as many (rank p 0.907; null median 627). On the OKR, F0 shows the same (40 null mean 471 vs 227 real). **Not
+reported as findings**, as K015 did; the list is stored in `analysis/k115_real.json` with `discoveries_are_findings: false` only for
+transparency. D3 (descriptive only, not evidence): the K010 pairs, the three K073 candidates, K013's KH0616·KH0620 and both K096 pairs
+fall in the list; KH0240·KH0496, UR053B/C and KH0132·KH0456 do not (p = 1).
+
+**Nothing published is overturned.** K015's verdict (EXCLUDED as a tool; controls not seen) holds on the curated KFG. One wording
+clarification ("no shared sorted window" = no shared 3-window seed), stated here and in VERDICTS, not a correction of any number.
+Seeds 6586 (gate nulls), 6587 (gate plants), 6588 (size), 6589 (power); F0 used K015's 20151105. Next free **6590**. K016 is next.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
