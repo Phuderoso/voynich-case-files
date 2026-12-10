@@ -1,0 +1,65 @@
+{
+ "N": 496,
+ "M": 122760,
+ "real_K012": 12,
+ "real_K013": 10,
+ "real_combined": 10,
+ "arm_K012": 9,
+ "arm_K013": 9,
+ "null40_ge_real": 0,
+ "size1000_ge_real": 0,
+ "size1000_p": 0.000999000999000999,
+ "calibrated": true,
+ "floor_primary": {
+  "K012": 10,
+  "K013": 10,
+  "combined": 10
+ },
+ "floor_1000": {
+  "K012": 8,
+  "K013": 8,
+  "combined": 8
+ },
+ "dropped_from_K013_005": [
+  {
+   "a": "KH0616",
+   "b": "KH0620",
+   "p13": 2.6913524457035536e-06
+  }
+ ],
+ "dropped_from_K012_005": [
+  {
+   "a": "KH0284",
+   "b": "KH0285",
+   "p12": 3.130276679955502e-06
+  },
+  {
+   "a": "KH0132",
+   "b": "KH0456",
+   "p12": 4.86699140653952e-06
+  }
+ ]
+}
+KH0049·KH0362 {'eligible': True, 'combined': True, 'p12': 8.335161116536857e-24, 'p13': 8.335161116536857e-24, 'L12': 12, 'L13': 12, 'in_K012_005': True, 'in_K013_005': True}
+KH0128·KH0137 {'eligible': True, 'combined': True, 'p12': 5.789809086157009e-18, 'p13': 2.4018938907675477e-19, 'L12': 10, 'L13': 10, 'in_K012_005': True, 'in_K013_005': True}
+KH0303·KH0304 {'eligible': True, 'combined': True, 'p12': 4.009529516048228e-07, 'p13': 4.009529516048228e-07, 'L12': 7, 'L13': 7, 'in_K012_005': True, 'in_K013_005': True}
+KH0301·KH0305 {'eligible': True, 'combined': True, 'p12': 4.774902004812991e-06, 'p13': 8.341066382475179e-07, 'L12': 8, 'L13': 8, 'in_K012_005': True, 'in_K013_005': True}
+KH0377·KH0590 {'eligible': True, 'combined': True, 'p12': 2.2261507577537457e-08, 'p13': 1.0402103444950334e-08, 'L12': 7, 'L13': 7, 'in_K012_005': True, 'in_K013_005': True}
+KH0358·KH0602 {'eligible': True, 'combined': True, 'p12': 3.4238301276722068e-09, 'p13': 3.4238301276722068e-09, 'L12': 6, 'L13': 6, 'in_K012_005': True, 'in_K013_005': True}
+KH0450·KH0682 {'eligible': True, 'combined': True, 'p12': 1.1482364927945497e-09, 'p13': 4.855812397587882e-10, 'L12': 7, 'L13': 7, 'in_K012_005': True, 'in_K013_005': True}
+KH0240·KH0496 {'eligible': True, 'combined': True, 'p12': 1.3588814673270016e-08, 'p13': 0.19271828897281346, 'L12': 9, 'L13': 3, 'in_K012_005': True, 'in_K013_005': False}
+KH0616·KH0620 {'eligible': True, 'combined': False, 'p12': 1.7318535816992808e-05, 'p13': 2.6913524457035536e-06, 'L12': 6, 'L13': 6, 'in_K012_005': False, 'in_K013_005': True}
+KH0284·KH0285 {'eligible': True, 'combined': False, 'p12': 3.130276679955502e-06, 'p13': 0.06488498863987628, 'L12': 6, 'L13': 3, 'in_K012_005': True, 'in_K013_005': False}
+KH0147·KH0689 {'eligible': True, 'combined': True, 'p12': 4.989898257384098e-07, 'p13': 3.1017022753322297e-07, 'L12': 5, 'L13': 5, 'in_K012_005': True, 'in_K013_005': True}
+KH0147·KH0690 {'eligible': True, 'combined': True, 'p12': 1.8156696206570236e-07, 'p13': 1.4810391669356593e-07, 'L12': 5, 'L13': 5, 'in_K012_005': True, 'in_K013_005': True}
+KH0132·KH0456 {'eligible': True, 'combined': False, 'p12': 4.86699140653952e-06, 'p13': 4.86699140653952e-06, 'L12': 4, 'L13': 4, 'in_K012_005': True, 'in_K013_005': False}
+KH0049 KH0362 8.34e-24 8.34e-24 arm12 arm13 K010 pair
+KH0128 KH0137 5.79e-18 2.40e-19 arm12 arm13 K010 pair
+KH0450 KH0682 1.15e-09 4.86e-10 arm12 arm13 K073 candidate
+KH0358 KH0602 3.42e-09 3.42e-09 arm12 arm13 K073 candidate
+KH0377 KH0590 2.23e-08 1.04e-08 arm12 arm13 K073 candidate
+KH0240 KH0496 1.36e-08 1.93e-01 arm12  K012 lead
+KH0147 KH0690 1.82e-07 1.48e-07 arm12 arm13 K096 pair
+KH0147 KH0689 4.99e-07 3.10e-07 arm12 arm13 K096 pair
+KH0303 KH0304 4.01e-07 4.01e-07 arm12 arm13 K010 pair
+KH0301 KH0305 4.77e-06 8.34e-07  arm13 K010 pair

@@ -84,3 +84,64 @@ corpus). A second dry run of `powermerge`/`real` on a temporary copy forced to t
 checked that the code paths run; no real KFG statistic was computed. Tool sha256 at prereg: `3fd8c33b8f865ff14b39ae420bf38a90d701f76f96f2fc078b9cc9e463998f73` (one cosmetic edit after the smoke, before this commit: `arm_K012=bool(key in a12)` instead of `key in a12`, because gitleaks flagged the text `arm_K013=key` as a generic API key; smoke re-run, same output).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Results (appended after the freeze; prereg `c46512fd805843c576f092a46937bf10abf1696f`, gates `c40139d` + `277e21b`)
+Run 2026-12-09 ~17:50–17:56 PT (UTC−7), box load ≈ 1–6 on 8 cores (no fallback needed), each stage one run under `timeout 600`: F0 30 s,
+gates 39 s, size and the five power stages in parallel (73 s each), powermerge and real < 1 s. Outputs `analysis/k114_f0.json/.log`,
+`k114_gates.json/.log`, `k114_size.json`, `k114_power.json` (merge of the five raw power files, their sha256 inside), `k114_secondary.log`,
+`k114_real.json/.log`. **No amendment, no re-run of any stage, no deviation**: F0 was run alone, read, and only then the KFG gates.
+
+**Gates (pushed before the real stage).** G0 pass. **F0 PASS, exact on all 26 registered items** (N 433, m 93 528, 0/40, share
+0.0005158882901377127, calibrated, null mean 0, all 15 power cells, floors 8/8/8, real counts 6/6/6, the 6 real rows with p12 and p13).
+The engine is K014's.
+
+**KFG (496 eligible, m = 122 760), primary = K014's design verbatim (seed 6579; 40 nulls, 100 plants per cell):**
+| Copy length | K012 | K013 | Combined | OKR K014 (K012/K013/comb.) |
+|---|---|---|---|---|
+| 6 | 0.24 | 0.27 | 0.24 | 0.26 / 0.32 / 0.31 |
+| 8 | **0.44** | **0.47** | **0.44** | 0.53 / 0.60 / 0.60 |
+| 10 | 0.70 | 0.72 | 0.72 | 0.65 / 0.70 / 0.68 |
+| 12 | 0.75 | 0.81 | 0.79 | 0.72 / 0.79 / 0.78 |
+| 16 | 0.86 | 0.87 | 0.87 | 0.86 / 0.89 / 0.90 |
+Combined calibration: **0 of 40** null corpora with any discovery, share min(p) < 0.005 = 0.00055 (OKR 0.00052). Primary floors **10 / 10 / 10**.
+
+**Secondary (verdict-neutral; 1 000 draws each).** Size (seed 6580): **1 of 1 000** null corpora with a combined discovery (0.001, CP95
+0.00003–0.0056), share 0.00055; single detectors at 0.05: K012 1/1 000, K013 3/1 000. No SIZE-DISAGREE. Power (1 000 plants per length, seeds
+6581–6585; CP95 in brackets):
+| Copy length | K012 | K013 | Combined | Combined − K013 (paired, McNemar) | K013 − K012 (paired, descriptive) |
+|---|---|---|---|---|---|
+| 6 | 0.311 [0.282, 0.341] | 0.325 [0.296, 0.355] | 0.298 [0.270, 0.327] | **−0.027** (8 vs 35, p 4.2·10⁻⁵) | +0.014 (p 0.070) |
+| 8 | 0.505 [0.474, 0.536] | **0.552 [0.521, 0.583]** | **0.533 [0.502, 0.564]** | **−0.019** (5 vs 24, p 5.5·10⁻⁴) | +0.047 (p 9.8·10⁻¹⁰) |
+| 10 | 0.654 [0.624, 0.683] | 0.688 [0.658, 0.717] | 0.674 [0.644, 0.703] | −0.014 (7 vs 21, p 0.013) | +0.034 (p 3.4·10⁻⁶) |
+| 12 | 0.764 [0.736, 0.790] | 0.812 [0.786, 0.836] | 0.800 [0.774, 0.824] | **−0.012** (0 vs 12, p 4.9·10⁻⁴) | +0.048 (p 9.1·10⁻¹⁴) |
+| 16 | 0.873 [0.851, 0.893] | 0.895 [0.874, 0.913] | 0.897 [0.876, 0.915] | +0.002 (4 vs 2, p 0.69) | +0.022 (p 5.9·10⁻⁵) |
+1 000-plant floors **8 / 8 / 8**. Registered flag **FLOOR-DISAGREE: K013 yes, combined yes** (their CP95 at 8 cords lies entirely above 0.5),
+**K012 no** (0.474–0.536 straddles 0.5). For scale: a 100-plant cell at 0.47 has CP95 0.37–0.57, so the primary 8 → 10 shift is inside sampling noise.
+
+**Verdicts (frozen rules).**
+- **H1 `REPLICATED`** — the combined detector stays **calibrated** on the KFG (0/40; 1/1 000 in the size run, upper bound 0.0056).
+- **H2 `CORRECTED` by the frozen 100-plant rule, flagged FLOOR-DISAGREE** — on K014's own design (100 plants per cell) the KFG floor is
+  **10 cords** for all three detectors (8 cords: 0.44/0.47/0.44). The 1 000-plant runs put it back at **8** for all three, with K013 and the
+  combined detector clearly above 0.5 at 8 cords and K012 at the edge (0.505). My reading, stated with the verdict: K014's "floor 8 cords"
+  **holds for K013 (the tool of record) at 1 000 plants**; what does not hold is the precision of a floor read off 100-plant cells — on the same
+  rule it moves by one grid step through sampling alone, on the OKR as on the KFG. For K012 the floor is 8 only marginally. No result that relied
+  on "≥ 8 cords testable" with K013 needs to change; anything relying on K012 alone at exactly 8 cords should be read as borderline.
+- **H3 `REPLICATED`, and sharper** — the combined detector gives **no gain at any length** (no positive McNemar result at α 0.01); it is
+  significantly **worse** than K013 alone at 6, 8 and 12 cords (−0.012 to −0.027), equal at 16. Splitting α in two costs more than the K012 arm
+  adds. K013 stays the tool of record; the combined detector is calibrated but dominated.
+
+**Descriptive.** D1: on 1 000 paired plants K013 beats K012 at 8–16 cords (+0.022 to +0.048, McNemar p ≤ 6·10⁻⁵) but not at 6 cords (+0.014,
+p 0.07), consistent with K112/K113 (both ≈ 0.31 at 6 cords). K014's "≈ +0.05, not distinguishable" was a precision statement; at 1 000 plants
+the difference is measurable from 8 cords up. D2: **real KFG combined list: 10 discoveries** (K012 at 0.05: 12; K013 at 0.05: 10), above all 40
+nulls and all 1 000 size nulls (rank p 1/1 001, the floor): K010 pairs KH0049·KH0362, KH0128·KH0137, KH0303·KH0304, KH0301·KH0305 (via the K013
+arm only, p13 8.3·10⁻⁷); K073 candidates KH0450·KH0682, KH0358·KH0602, KH0377·KH0590; K096 pairs KH0147·KH0690 and KH0147·KH0689; and K012's
+lead **KH0240·KH0496** via the K012 arm only (p12 1.36·10⁻⁸, p13 0.19), exactly as K014 found on the OKR. Dropping out at 0.025, as on the OKR:
+K013's lead **KH0616·KH0620** (p13 2.69·10⁻⁶) and UR053B/C **KH0284·KH0285** (p12 3.13·10⁻⁶); also KH0132·KH0456 (p12 4.87·10⁻⁶). No new
+pair; the two leads keep the status K112/K113 gave them (leads only).
+
+**Nothing in a published khipu result is overturned in substance.** One frozen-rule correction (H2: floor 10 on 100 plants) that the registered
+1 000-plant check contradicts for K013 and the combined detector; it is published as CORRECTED with that flag, and the lesson goes to the method
+list: a floor read from 100-plant cells is not a stable number. Seeds 6579 (gates), 6580 (size), 6581–6585 (power); F0 used K014's 20141105.
+Next free **6586**. K015 is next.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
