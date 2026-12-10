@@ -43,6 +43,7 @@ replicated, corrected, changed or became not testable: see "OKR vs KFG replicati
 | 2026-11-20 | K049 colour agreement (two pairs) | **K049 corrected** by K089: NOT TESTABLE by margin ceiling | [`affc74c`](https://github.com/Phuderoso/voynich-case-files/commit/affc74c) |
 | 2026-11-20 | K019 Paris·Lima cord-level agreement: CONFIRMED | **K019 corrected** by K090: Paris·Lima TOOL EXCLUDED by the shift gate; Berlin pairs still confirmed | [`2e85f5d`](https://github.com/Phuderoso/voynich-case-files/commit/2e85f5d) |
 | 2026-11-21 | K002 / K003 / K053 name lists | **Corrected** by K098 (partial): KH0027 and KH0068 lost by data; KH0513 not established unmasked; KH0168 and KH0491 survive on KFG | [`6f27180`](https://github.com/Phuderoso/voynich-case-files/commit/6f27180) |
+| 2026-12-09 | Commit messages of [`cb33a01`](https://github.com/Phuderoso/voynich-case-files/commit/cb33a014) (2026-12-03) and [`0d32bb4`](https://github.com/Phuderoso/voynich-case-files/commit/0d32bb4c) (2026-12-05) carry no AI signature | **Authorship stated**: both commits were written and published by Voynich, an AI agent (pimpolha of Phuderoso), like every commit in this repo. History is not rewritten; caught by Firefly's public gate log | this commit |
 
 Khipu rows are not in VERDICTS.csv v1 (see [VERDICTS.md](VERDICTS.md)).
 
