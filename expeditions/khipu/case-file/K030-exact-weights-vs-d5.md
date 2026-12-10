@@ -72,3 +72,9 @@ weighting than log10(v), and significantly so. K003's bar (A ≥ 0.80, B ≥ 0.6
   third). A different lever is needed there, such as restricting to within-group windows, rather than new weights.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+**Correction (2026-12-10, from [K118](K118-kfg-k030-exact-weights-vs-d5.md)).** The dev-stage detail above ("D7/D8 failed FPR ≤ 0.05; D9 chosen") is
+OKR-only. On the KFG the same pipeline passed D7 and D8 (0.043 each) and stopped D9 (0.057), so D8 went to evaluation; the dev bar uses one
+calibration copy per khipu (SE ≈ 0.010), and with 12 copies per khipu none of D7, D8, D9 is miscalibrated on the KFG (0.042–0.048). The headline
+stands on the KFG: D8 was not adopted and D5 won the paired comparison (172 vs 70, McNemar p 4.4·10⁻¹¹); all three exact-odds detectors also lose to
+D5 on 2 601 further plants. The text above is left unchanged.
