@@ -123,3 +123,51 @@ K059–K061.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
 
+## K116b · registered sensitivity analysis: pre-analysis note (written and committed before anything below is computed)
+*10 Dec 2026.* This is **not a new test and not a new verdict.** The K116 verdicts above (H1, H2, H3 `REPLICATED`) and the frozen
+K016/K116 pre-registration stay as they are. Kryptos (peer reviewer) pointed out that the secondary size run showed the K116 thresholds let
+through more nulls than designed (82 of 1 000 = 0.082, CP95 0.066–0.101, against a design of 0.05; frozen tolerance 0.15), and asked
+whether the three verdicts depend on that. This section fixes, before any number is computed, how that is checked.
+
+**What changes and what does not.** Only the two thresholds T1 (S1, bits) and T2 (S2). Same KFG store (`kfg_20261111.db`, sha256
+`582e548d2bbf04402a01a8446d32268967afeb480330feb47c3a90756742994d`), same loader, same engine and C routine, same seeds, same draw order. The
+analysis tool `tools/k116b_sensitivity.py` does not re-type the engine: it executes the part of the frozen `tools/k116_kfg_k016.py` that
+precedes its stage code, after checking that file's sha256 (`7a09dcf8…`). Execution there differs from K116 in one respect only: the
+wall-clock stop is 3 000 s instead of 560 s (a guard, not part of the statistic). It does not need the OKR store (F0 is not repeated).
+
+**Data drawn (no new seed).** (i) The 1 000 null corpora of K116's `size` stream (seed **6593**), now keeping the **maximum of S1 and of S2 over all
+122 760 pairs** of each corpus (K116 stored only the number of discoveries per corpus). (ii) The 20 held-out null corpora of K116's `gates`
+stream (seed **6591**), same two maxima. (iii) The observed S1/S2 of the controls and the lead (no random numbers).
+**Reproduction gate (must pass before any alternative threshold is read).** At the K116 gate thresholds (T1 539.65, T2 0.8486) the
+per-corpus discovery counts of both streams must equal those stored in `analysis/k116_size.json` (82 corpora with a discovery) and
+`analysis/k116_gates.json` (0 of 20), the observed scores must equal `analysis/k116_real.json`, and the three K116 rules must give the same
+three passes. If any item fails, the analysis is **NOT TESTABLE**, the alternative thresholds are not reported as results and no
+`[null:threshold-sensitive]` token is written.
+
+**Alternative thresholds (fixed now).**
+- **(a)** T1a, T2a = `numpy.quantile(maxima, 0.975)` of the 1 000 S1 maxima and of the 1 000 S2 maxima (the estimator K116 used on 100).
+- **(b)** The family-wise-0.05 threshold estimated on the same 1 000 nulls, keeping K116's "or" between the scores and one common rank:
+  the smallest k in 1…1 000 such that, with T1b = the k-th smallest S1 maximum and T2b = the k-th smallest S2 maximum, at most **50** of the 1 000
+  nulls have (S1 max > T1b or S2 max > T2b). It is an in-sample calibration: by construction it gives ≤ 0.05 on those 1 000 nulls.
+
+**Decision rule (K116's rules unchanged, applied with each alternative threshold pair).**
+- **H1:** at most 3 of the 20 held-out null corpora (seed 6591) with any discovery (S1 > T1 or S2 > T2) → calibrated → pass.
+- **H2:** neither UR267A·UR255 (KH0503·KH0491) nor UR267B·UR256 (KH0504·KH0492) a discovery → pass.
+- **H3:** KH0097·KH0586 a discovery → pass.
+- **If all three pass under both (a) and (b):** `REPLICATED` is **robust** to the threshold; the token `[size:above-nominal]` only documents the size.
+- **If any of the six cells fails:** the row of that hypothesis also gets `[null:threshold-sensitive]` in `VERDICTS.csv`, and an entry goes into
+  `CORRECTIONS.md` that is as visible as the verdict itself. The label is **still not changed** (the frozen rule was met); the row carries the caveat.
+- **Descriptive only (not part of the decision):** the number of real discoveries under each threshold pair; the in-sample rate on the 1 000 nulls
+  (circular for (b)); the rate on the 100 gate nulls of seed 6590 (independent of the 1 000, so an out-of-sample look, n = 100 only).
+
+**Tokens on the verdict rows.** The three K116 rows of `VERDICTS.csv` get the token `[size:above-nominal]` together with the numbers
+"FWER 0.082, CP95 0.066–0.101, 1 000 nulls" in `notes` (original wording kept, text added at the end), whatever the outcome. The token is a
+proposal in the vocabulary crosswalk that is not adopted; `notes` has no closed vocabulary, so the schema is unchanged.
+
+**Seeds.** None new: 6591 and 6593, as above. Next free khipu seed stays **6595**.
+
+**Smoke (before this commit, disclosed).** The tool was run twice in `smoke` mode: KFG values shuffled within each khipu (seed 1), 4 + 4 draws,
+output outside the repo, only to check that it runs. It compares nothing with the stored K116 files and no real statistic was read.
+Tool sha256 at pre-analysis: `014e84fb9f897536d9a0f2c35b5b81645a7224ce33cdc7553dcf31570099fa6a` (committed with this note).
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
