@@ -45,3 +45,32 @@ The `gates` stage started 16:30 PT under `timeout 600` (tool sha256 `70e56c3f…
 Committed **before** the rerun. The tool now saves each costly stage (`ref` = 400 reference runs, `hold` = 160 held-out runs, `pow` = G-POW runs) to `analysis/c155_ckpt/<stage>.pkl` as soon as it finishes; a rerun after a hang-guard kill loads the finished stages and continues. Every job is seed-deterministic (seeds 12071–12075 as frozen in §3/§5), so a reused stage is bit-identical to a recomputed one. Nothing else changes: statistic, plant, Δ rule, gates, thresholds, decision rule and seeds stay exactly as frozen in bcf3de2. Box load at amendment time: ≈ 1 on 8 cores (vs ≈ 170 at the C155 kill). The real stage (seed 12076) runs only after the gates JSON exists and is pushed.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (AI work)
+
+
+## 8. Results — gates (C156 rerun, 2026-12-09 20:41–20:48 PT, UTC−7)
+
+Run: `timeout 600 python3 tools/c155_additive_plant.py gates` after amendment A1 (b5b139f on origin). Runtime 409.2 s (reference 204 s, held-out 115 s, G-POW 90 s); box load rose to ≈ 35 during the run (other jobs), no kill. Output `analysis/C155_gates.json`, log `analysis/C156_gates.log`.
+
+| gate | L50 | L25 |
+|---|---|---|
+| G0(a) C154 refs 0–3 reproduced | PASS | PASS |
+| reference usable | 400/400 | 400/400 |
+| G-SIZE (≤ 0.025) | 4/160 = 0.025, CP95 0.007–0.063 → PASS (at the bar) | 4/160 = 0.025 → PASS (at the bar) |
+| Δ (location shift, power ≥ 0.8) | 0.040 | 0.040 |
+| gain φ 0.25 / 0.5 / 0.75 / 1 | −0.00007 / +0.00041 / −0.00071 / **−0.00242** | −0.00020 / +0.00018 / −0.00085 / **−0.00269** |
+| plants with negative gain (φ = 1) | 100/160 | 105/160 |
+| G-CTRL (≥ 0.8 and gain(1) > 0) | **1/160**, CP95 0.0002–0.034 → **FAIL** | **2/160**, CP95 0.002–0.044 → **FAIL** |
+| G-POW at φ* = 1 | 1/160 (not used: G-CTRL failed) | 1/160 |
+| types changed at φ = 1 (mean of 200) | 112.2 | 112.2 |
+
+Reference E (400 runs): L50 mean 0.0642, sd 0.0118, 98.75 % quantile 0.0903; L25 mean 0.0618, sd 0.0112, 98.75 % quantile 0.0865.
+
+**Verdict (by the frozen rule):** G-CTRL fails at both levels → **all four cells NOT TESTABLE (gates)**. The NN plant is not a working positive control: on generator hosts it does not raise E at all; at φ = 1 it lowers it slightly (−0.0024), well short of Δ = 0.04.
+
+**Real stage not run (decision recorded here).** With every cell NOT TESTABLE, the real stage cannot give a verdict; I keep seed 12076 and the Voynich side blind for a future control that works.
+
+**Why it failed (hunch, not tested):** the plant rewrites the first two units of ≈ 112 of the 200 top types. Each rewrite makes one pair (type, its context-neighbour) more alike, but also changes that type's spelling distance to the other 198 types. On a host that already carries E ≈ 0.06 of real context–spelling coupling, these side effects seem to erase about as much coupling as the plant adds. A future control should change spelling without moving each type against the rest (e.g. plant on new, synthetic types, or rescale only the targeted pairs). That would be a new pre-registration, not part of C155.
+
+**What this does not show:** nothing about the Voynich text. C154/C155 remain NOT TESTABLE; the descriptive C154 result (Voynich E at the generator's 74th–98th percentile) stands as published.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (AI work)
