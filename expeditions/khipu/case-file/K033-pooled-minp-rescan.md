@@ -150,3 +150,11 @@ silence not testable; rule refined (D5w in small/mid/large, D5 in S0 / unrestric
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
 
+**Correction (2026-12-11, from [K121](K121-kfg-k033-pooled-minp-rescan.md)).** On the KFG the same pipeline (F0 exact on the OKR; seeds 6612–6614)
+**replicates the calibration** of the pooled exchangeable min-p (BH gate 0 of 5 null corpora in F1, F2 and F3; all 12 FPR gates pass), the
+silence verdict (BH power 0.21–0.37) and the rule (D5w in small/mid/large, D5 in S0). It does **not** replicate the named lists: F1 has 16 names,
+with KH0322 in but KH0420 (p 0.0020 vs BH cut 0.0018) and KH0428 out; F2 has 22, with only 12 of the 15 retained names (KH0027, KH0424, KH0428
+out), three of the five withdrawn names back in (KH0143, KH0395, KH0478), and three OKR-shared names outside K003 (KH0079, KH0217, KH0358).
+Most of these moves happen at the adaptive Monte Carlo cut (identical values whose p lands just above 0.01 at K₀ = 1 000 and is not escalated),
+the sensitivity K035 found and K036 removed. The "withdrawn as floor artefacts" reading and the 15-name re-derived K003 list are therefore not
+established; the line-1 reference list is K036's fixed-K list. The text above is left unchanged.
