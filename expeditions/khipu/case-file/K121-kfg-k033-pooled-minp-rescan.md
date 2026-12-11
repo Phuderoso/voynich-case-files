@@ -74,4 +74,73 @@ estimated ~15 s per null-type scan (OKR K033 took 312 s in total), well inside `
 
 Seeds 6612–6614 (null corpora 66130–66134 by K033's formula); next free **6615**.
 
+## Results
+
+Run 2026-12-11 ~05:42–05:53 UTC−7 (box time, America/Dawson_Creek), from the pre-registration commit `bfdf891`; every stage under
+`timeout 600`, sequential. F0 first (05:42–05:47, 298.7 s), read; then `main` (05:47–05:53, 345.8 s compute); then `decide`.
+JSON: [`k121_gatecalc.json`](../analysis/k121_gatecalc.json), [`k121_f0.json`](../analysis/k121_f0.json),
+[`k121_main.json`](../analysis/k121_main.json), [`k121_decision.json`](../analysis/k121_decision.json). Tool sha256 of K033 `dae7cb1c…d5a98`,
+engine `6a09bcb2…ff9bcc`, stage text `319fabca…dd7ad`.
+
+- **F0 PASS**: the unedited K033 tool on the OKR reproduced every field of `analysis/k033_results.json` (0 diffs; 298.5 s vs 312.2 s).
+- Corpus as in the smoke: 524 eligible, pop 440, S0 84 / small 147 / mid 146 / large 147. Every stage reached all 524 khipus (power stage
+  227 s, under the 560 s cap); 41 real-scan khipus escalated to 10 000 draws (OKR 29).
+- **G-SIZE-MATCH PASS**: pooled `all` FPR D5 116 / 2 620 = 0.044, D5w 100 / 2 620 = 0.038 (bar 150, P(pass | H0) 0.952). `decide` recomputed
+  every gate, family, list, rule and power from stored rows and agrees with the stage summaries.
+
+**1. Calibration — the pooled construction holds on the KFG.** Null corpora with any BH discovery: **F1 0/5, F2 0/5, F3 0/5** (as the OKR).
+All 12 FPR gates pass:
+
+| Stratum | n | D5 FPR | D5w FPR | D5 / D5w binomial P(≥x) |
+|---|---|---|---|---|
+| S0 | 420 | 0.045 | 0.031 | 0.70 / 0.98 |
+| small | 735 | 0.030 | 0.035 | 1.00 / 0.98 |
+| mid | 730 | 0.053 | 0.044 | 0.36 / 0.80 |
+| large | 735 | 0.049 | 0.039 | 0.57 / 0.92 |
+| pop | 2 200 | 0.044 | 0.040 | 0.91 / 0.99 |
+| all | 2 620 | 0.044 | 0.038 | 0.92 / 1.00 |
+
+**2. Real scan (pooled, gates passed).** BH cut F1 16/440 × 0.05 = 0.00182 (OKR 0.00146); F2 22/524 × 0.05 = 0.00210 (OKR 0.00164).
+- **F1 (D5w on pop): 16** — KH0143, KH0322, KH0395, KH0478, KH0491, KH0492, KH0502, KH0504, KH0505, KH0506, KH0507, KH0513, KH0514,
+  KH0604A, KH0674, KH0695 (14 large, 2 small). 9 of K033's 11 are in; **KH0420** (p_D5w 0.0020, just above the cut; OKR 0.0005) and
+  **KH0428** (p 0.0110, not escalated; OKR 0.0010) are out. KH0322 is in (p 0.0007).
+- **F2 (D5 on all): 22** — 15 inside K003's 20, but 12 of the 15 retained (KH0027, KH0424, KH0428 out) plus 3 of the 5 withdrawn
+  (KH0143, KH0395, KH0478 back in); 3 OKR-shared names outside K003 (KH0079, KH0217, KH0358) and 4 KFG-only names (KH0007, KH0008,
+  KH0109B, KH0695; not labelled).
+- F3 (D5w on all): 19 (descriptive). Asymmetric descriptive on the same draws: F1 21, F2 29 (K120 had 22 / 29).
+
+**3. Power (seed 6614, BH-level, within plants).** D5w BH power: S0 0.219, small 0.367, mid 0.342, large 0.209 → **range 0.21–0.37** < 0.5
+everywhere (OKR 0.16–0.36). Recovery at p ≤ 0.05, D5 / D5w: S0 0.594 / 0.635, small 0.686 / 0.834, mid 0.616 / 0.771, large 0.421 / 0.599.
+
+**4. Rule (K033's, per stratum).**
+
+| Stratum | within plants | D5w FPR gate | gain | D5w-only / D5-only | McNemar p | Holm (3) | Prefer |
+|---|---|---|---|---|---|---|---|
+| S0 | 96 | ✓ | +0.042 | 5 / 1 | 0.22 | — | **D5** |
+| small | 283 | ✓ | +0.148 | 47 / 5 | 1.3·10⁻⁹ | 2.6·10⁻⁹ | **D5w** |
+| mid | 284 | ✓ | +0.155 | 51 / 7 | 2.4·10⁻⁹ | 2.6·10⁻⁹ | **D5w** |
+| large | 292 | ✓ | +0.178 | 59 / 7 | 2.4·10⁻¹¹ | 7.2·10⁻¹¹ | **D5w** |
+
+(S0 keeps D5 for a different reason than on the OKR: here the gain clears 0.03 but McNemar does not; on the OKR the gain was +0.029.)
+
+**Labels (frozen rules).** **H1a REPLICATED** (F1/F2/F3 0/5). **H1b REPLICATED** (12/12). **H2 NOT REPLICATED** (KH0322 yes, KH0420 no).
+**H3a NOT REPLICATED** (withdrawn KH0143, KH0395, KH0478 are F2 discoveries; KH0079, KH0217, KH0358 outside K003). **H3b NOT REPLICATED**
+(12/15 retained). **H4 REPLICATED** (0.21–0.37). **H5 REPLICATED** (D5 in S0; D5w in small/mid/large, also under Holm).
+
+### Post hoc, descriptive (not labels)
+- Most list changes sit at the **adaptive Monte Carlo cut**: a khipu whose min(p_D5, p_D5w) at K₀ = 1 000 lands just above ESC 0.01 is not
+  escalated and keeps p ≈ 0.011, while one that escalates can fall to ≈ 0.001. KH0428 (same 395 values on both layers) goes 0.0010 → 0.0110;
+  KH0478 (same 206 values) goes 0.0110 → 0.0011; KH0424 (same 58 values) D5 0.0009 → 0.0140. This is the boundary sensitivity K035 found
+  (KH0420↔KH0478 swap) and K036 removed with a fixed K = 10 000.
+- Some changes are the data layer: KH0079, KH0217, KH0358 have more KFG pendants than OKR level-1 cords (171/147, 85/73, 167/145);
+  KH0027 differs in one pendant value.
+- So K033's **calibration** (the pooled min-p) replicates; its **named lists** (F1's 11, F2's 15 and the five withdrawals) are not stable
+  under a new seed and a new data layer at the adaptive cut. The line-1 reference list is K036's fixed-K list; its KFG re-audit (K036 on
+  line 9) is the test that matters for names.
+
+### Reading
+- Calibration, silence and the rule hold on the KFG. The named discovery lists do not replicate; CORRECTIONS row and a dated note at the end
+  of the K033 case file record that (old text left visible).
+- KH0322 (K033's other new name, confirmed in K034) is again an F1 discovery.
+
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
