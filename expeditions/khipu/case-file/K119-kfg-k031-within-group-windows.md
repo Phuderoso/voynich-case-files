@@ -54,7 +54,7 @@ Seeds 6605–6607; next free **6608**.
 
 ## Results
 
-Run 2026-12-10 ~13:41–13:45 PT (America/Vancouver), stages sequential under `timeout 600`, from the pre-registration commit `14bef53`.
+Run 2026-12-10 ~13:41–13:45 box time (UTC−7, America/Dawson_Creek; the house "PT" label in this file means this zone), stages sequential under `timeout 600`, from the pre-registration commit `14bef53`.
 JSON: [`k119_f0.json`](../analysis/k119_f0.json), [`k119_pipeline.json`](../analysis/k119_pipeline.json), [`k119_size.json`](../analysis/k119_size.json),
 [`k119_decision.json`](../analysis/k119_decision.json).
 
