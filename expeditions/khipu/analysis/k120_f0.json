@@ -1,0 +1,38 @@
+{
+ "stage": "f0",
+ "design": {
+  "seeds": {
+   "scan": 6608,
+   "null": 6609,
+   "power": 6610
+  },
+  "tail_seed": 6611,
+  "null_corpus_seeds": [
+   66090,
+   66091,
+   66092
+  ],
+  "next_free": 6612,
+  "tail": {
+   "K": 1000,
+   "copies": 60,
+   "cap_s": 250,
+   "sel": "pop[::6]"
+  }
+ },
+ "import": {
+  "k032_tool_sha": "b4c6c8292dbcc2f7bcd5fb91038786aac2de4cc689a1cd0a5b04fa408d5ccc0c",
+  "engine_sha": "485ea58c8c784e92289113d0ecb0f990b78182ff094616f189515d3f81046c26",
+  "stage_src_sha": "ac876d3f37ad6aa5f2c0e600d4accad27a98a5cd497b3c24137a3668b1f35a54",
+  "tail_tool_sha": "bd21be29715752b2226f6e4470db14e710300393aebad6e81653abc43ea71a05",
+  "pooled_minp_sha": "6daa3cee33fbd87a03575beeac524ca504eb129b98a80bf0a48aaf635436d866"
+ },
+ "f0": {
+  "diffs": [],
+  "n_diffs": 0,
+  "pass_": true,
+  "okr_sha": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db",
+  "tool_secs": 323.0
+ },
+ "secs": 323.3
+}

@@ -67,3 +67,70 @@ copied (seed replaced; sel = pop[::6] = 74 khipus × 60 copies, K 1 000, 250 s c
 - Any NOT REPLICATED label → CORRECTIONS row + dated note at the end of the K032 case file (old text left visible).
 
 Seeds 6608–6611 (null corpora 66090–66092 by K032's formula); next free **6612**.
+
+## Results
+
+Run 2026-12-10 ~21:43–21:56 PT (America/Vancouver), from the pre-registration commit `ebe2f6e`; every stage under `timeout 600`.
+F0 first (21:43–21:48, 323 s), read; then `main` (401.7 s) and `tail` (115.9 s) in parallel; then `decide`.
+JSON: [`k120_f0.json`](../analysis/k120_f0.json), [`k120_main.json`](../analysis/k120_main.json), [`k120_tail.json`](../analysis/k120_tail.json),
+[`k120_decision.json`](../analysis/k120_decision.json). Tool sha256 of K032 `b4c6c829…ccc0c`, engine `485ea58c…6c26`, stage text `ac876d3f…1a54`.
+
+- **F0 PASS**: the unedited K032 tool on the OKR reproduced every field of `analysis/k032_results.json` (0 diffs; 323 s vs 324 s).
+- Corpus as in the smoke: 524 eligible, pop 440, S0 84 / small 147 / mid 146 / large 147. Every stage reached all 524 khipus (power done
+  at 310 s, under the 560 s cap); 48 real-scan khipus escalated to 10 000 draws. Tail audit: all 74 × 60 = 4 440 copies.
+- **G-SIZE-MATCH PASS**: pooled `all` FPR D5 74 / 1 572 = 0.047, D5w 61 / 1 572 = 0.039 (bar 93). `decide` recomputed every gate, family,
+  rule and power from stored rows and agrees with the stage summaries.
+
+**1. Calibration at α 0.05 (3 null corpora, pooled) — all 12 gates pass.**
+
+| Stratum | n | D5 FPR | D5w FPR | D5 / D5w binomial P(≥x) |
+|---|---|---|---|---|
+| S0 | 252 | 0.028 | 0.020 | 0.97 / 1.00 |
+| small | 441 | 0.041 | 0.034 | 0.84 / 0.96 |
+| mid | 438 | 0.046 | 0.043 | 0.69 / 0.77 |
+| large | 441 | 0.066 | 0.050 | 0.083 / 0.53 |
+| pop | 1 320 | 0.051 | 0.042 | 0.47 / 0.91 |
+| all | 1 572 | 0.047 | 0.039 | 0.72 / 0.98 |
+
+(D5's large third is again the closest call, as on the OKR: 0.061, P 0.19 there; 0.066, P 0.083 here.)
+
+**2. BH level.** Null corpora with any BH discovery: **F1 2 of 3** (1, 0, 2 discoveries) → **gate fails**, F1 excluded; F2 0 of 3 (pass);
+F3 1 of 3 (pass; on the OKR F3 failed 2/3 — descriptive, not a label). **All 5 null discoveries sit at the MC floor p = 1/10 001**
+(KH0055 large, KH0393 mid, KH0593 mid). Tail audit (seed 6611, K 1 000, 4 440 permuted copies, floor 1/1 001):
+
+| p-value construction | D5 floor | D5w floor | nominal |
+|---|---|---|---|
+| asymmetric `colrank_p` (K003/K031/K032) | 35 / 4 440 = 0.0079 (7.9×), P 5.2·10⁻²⁰ | 22 / 4 440 = 0.0050 (5.0×), P 2.2·10⁻⁹ | 0.0010 |
+| pooled (observed inside observed + nulls) | 0 / 4 440 | 1 / 4 440 | 0.0010 |
+
+For the record (not discoveries; F1 excluded): the real F1 list on the KFG has 22 khipus (19 large, 3 small); matched by KH number, 14 are in
+K032's 15 (KH0137 not; 8 new). F2 (D5, gate passed): 29 khipus, 16 of K032's 18 — still *tail-calibration pending* as K032 said, since the
+defect in H1b is shared by D5.
+
+**3. Power (seed 6610, BH-level, within plants).** D5w BH power: S0 0.208, small 0.420, mid 0.415, large 0.243 → **range 0.21–0.42**, < 0.5
+everywhere: silence not readable in any stratum (OKR 0.22–0.41). Recovery at p ≤ 0.05, D5 / D5w: S0 0.531 / 0.625, small 0.661 / 0.830,
+mid 0.609 / 0.775, large 0.473 / 0.634.
+
+**4. Rule (K032's, per stratum).**
+
+| Stratum | within plants | D5w FPR gate | gain | D5w-only / D5-only | McNemar p | Holm p | Prefer |
+|---|---|---|---|---|---|---|---|
+| S0 | 96 | ✓ | +0.094 | 9 / 0 | 0.0039 | 0.0039 | **D5w** |
+| small | 283 | ✓ | +0.170 | 52 / 4 | 1.1·10⁻¹¹ | 4.4·10⁻¹¹ | **D5w** |
+| mid | 284 | ✓ | +0.165 | 54 / 7 | 4.3·10⁻¹⁰ | 1.3·10⁻⁹ | **D5w** |
+| large | 292 | ✓ | +0.161 | 59 / 12 | 1.3·10⁻⁸ | 2.7·10⁻⁸ | **D5w** |
+
+Unrestricted cost (D5 − D5w on A/B plants): S0 0.29, small 0.26, mid 0.20, large 0.16 (OKR 0.18–0.33).
+
+**Labels (frozen rules).** **H1a REPLICATED** (F1 gate fails, 2/3). **H1b REPLICATED** (asymmetric floor 7.9× and 5.0×, Holm p ≤ 2.2·10⁻⁹;
+pooled at or below nominal). **H2 REPLICATED** (12/12 gates). **H3 REPLICATED** (D5w in all four strata; also under Holm, which K032's own S0
+would not have passed). **H4 REPLICATED** (BH power 0.21–0.42).
+
+### Reading
+- Every K032 headline holds on the curated KFG, with F0 exact. No CORRECTIONS entry.
+- The BH-gate failure again comes from single permuted khipus at the MC floor, and the pre-registered tail audit now confirms the asymmetric
+  min-p defect on independent data (stronger for D5 here, 7.9×). This is the defect K033 fixed with the pooled min-p; K033 is next on line 9.
+- Note for line 1: K032's rule "D5w for within-group questions" stands on the KFG (K119 withdrew K031's *one-copy adoption*, not the gain);
+  the K032 FPR gates use 3 copies per khipu and pass.
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
