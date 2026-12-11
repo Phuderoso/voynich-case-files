@@ -70,7 +70,7 @@ Seeds 6608–6611 (null corpora 66090–66092 by K032's formula); next free **66
 
 ## Results
 
-Run 2026-12-10 ~21:43–21:56 PT (America/Vancouver), from the pre-registration commit `ebe2f6e`; every stage under `timeout 600`.
+Run 2026-12-10 ~21:43–21:56 box time (UTC−7, America/Dawson_Creek; the house "PT" label in this file means this zone), from the pre-registration commit `ebe2f6e`; every stage under `timeout 600`.
 F0 first (21:43–21:48, 323 s), read; then `main` (401.7 s) and `tail` (115.9 s) in parallel; then `decide`.
 JSON: [`k120_f0.json`](../analysis/k120_f0.json), [`k120_main.json`](../analysis/k120_main.json), [`k120_tail.json`](../analysis/k120_tail.json),
 [`k120_decision.json`](../analysis/k120_decision.json). Tool sha256 of K032 `b4c6c829…ccc0c`, engine `485ea58c…6c26`, stage text `ac876d3f…1a54`.
