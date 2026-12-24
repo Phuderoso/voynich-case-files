@@ -133,3 +133,7 @@ K036: remove the adaptive-cut seed sensitivity by giving every F1 khipu a fixed 
 escalation at p ≤ 0.02), then re-run the m-curve on large only with m ∈ {4, 6, 8} to locate large's m*.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+---
+
+*Correction note (2026-12-24, [K122](K122-kfg-k035-bh-power-multiplant.md), commits `afe7460` / `c6a9202`):* Re-run verbatim on the curated KFG (`kfg_20261111.db`, 524 eligible, 440 pop; F0 exact on the OKR, 0 diffs). Calibration (0/5 BH across all 6 families, G-SIZE-MATCH 80/2 200 ≤ 128), the primary verdict (`m* > 2`; m = 2 power 0.200–0.309), and non-adoption of stratified BH (−0.079, −0.245, +0.083) **replicate**. The exact integer `m*` at the 0.50 threshold **swaps between small and mid**: `small` drops 4 → **3** (exact boundary tie 69/138 = 0.5000, m = 4 is 0.5735) and `mid` moves 3 → **4** (0.4245 at m = 3, 0.5870 at m = 4, confirming the fragility K035 flagged at 0.504); `large` stays **none** (0.4690 at m = 4). The old OKR text above is left visible.
