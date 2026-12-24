@@ -1,0 +1,100 @@
+{
+  "cycle": "C159",
+  "stage": "gates",
+  "tool_sha256": "6a28d3d7c55e70b44a17f1f3c6b6687c2cbd3332aec80ea61280d9cf4312d36d",
+  "params": {
+    "min_occ": 20,
+    "R_gate": 399,
+    "M_hosts": 200,
+    "alpha_holm1": 0.025,
+    "fpr_bar": 9,
+    "fpr_pass_prob_H0": 0.9698,
+    "pow_bar": 160,
+    "phi_primary": 0.08,
+    "phi_sens": 0.06
+  },
+  "seeds": {
+    "G0": 12083,
+    "G_FPR": 12084,
+    "G_FPR_MC": 12085,
+    "G_POW": 12086,
+    "REAL": 12087,
+    "DESC": 12088
+  },
+  "G0": {
+    "replay_diff": 0.0,
+    "reversal_invariance_diff": 0.0,
+    "pass": true
+  },
+  "G_FPR": {
+    "ZL3b": {
+      "K_types": 221,
+      "M_lines": 5356,
+      "hits": 9,
+      "total": 200,
+      "bar": 9,
+      "rate": 0.045,
+      "mean_obs": 0.15728079073030066,
+      "mean_null": 0.1572169902977479,
+      "pass": true
+    },
+    "IT2a": {
+      "K_types": 217,
+      "M_lines": 5192,
+      "hits": 4,
+      "total": 200,
+      "bar": 9,
+      "rate": 0.02,
+      "mean_obs": 0.15221639975463155,
+      "mean_null": 0.15251948615944744,
+      "pass": true
+    }
+  },
+  "G_FPR_MC": {
+    "source": "ZL3b_symmetrized_stationary_MC",
+    "hits": 4,
+    "total": 200,
+    "bar": 9,
+    "rate": 0.02,
+    "mean_K": 223.69,
+    "pass": true
+  },
+  "G_POW": {
+    "ZL3b": {
+      "phi": 0.08,
+      "hits": 200,
+      "total": 200,
+      "bar": 160,
+      "rate": 1.0,
+      "mean_excess": 0.11743894073500463,
+      "min_excess": 0.07932192914794992,
+      "pass": true
+    },
+    "IT2a": {
+      "phi": 0.08,
+      "hits": 200,
+      "total": 200,
+      "bar": 160,
+      "rate": 1.0,
+      "mean_excess": 0.11762283850838717,
+      "min_excess": 0.07600067594929974,
+      "pass": true
+    }
+  },
+  "G_POW_SENS": {
+    "ZL3b": {
+      "phi": 0.06,
+      "hits": 50,
+      "total": 50,
+      "mean_excess": 0.07328312060796312
+    },
+    "IT2a": {
+      "phi": 0.06,
+      "hits": 50,
+      "total": 50,
+      "mean_excess": 0.06928318628026682
+    }
+  },
+  "all_gates_pass": true,
+  "elapsed_sec": 254.1
+}

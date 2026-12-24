@@ -1,0 +1,7 @@
+[G0] pass=True replay_diff=0.00e+00 rev_diff=0.00e+00
+[G-FPR ZL3b] K=221 M=5356 hits=9/200 (bar<=9) pass=True
+[G-POW ZL3b phi=0.08] hits=200/200 (bar>=160) mean_excess=+0.1174 pass=True
+[G-FPR IT2a] K=217 M=5192 hits=4/200 (bar<=9) pass=True
+[G-POW IT2a phi=0.08] hits=200/200 (bar>=160) mean_excess=+0.1176 pass=True
+[G-FPR-MC] hits=4/200 (bar<=9) pass=True
+[GATES DONE] all_pass=True elapsed=254.1s

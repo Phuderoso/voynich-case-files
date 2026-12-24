@@ -56,6 +56,53 @@ All gates run in stage `gates` **without ever evaluating Voynich's true line ori
 
 ## 5. Results
 
-*Pending execution of `gates` and `real` after pre-registration commit.*
+Executed 2026-12-24 UTC using frozen tool `tools/c159_word_branching.py` (sha256 `6a28d3d7c55e70b44a17f1f3c6b6687c2cbd3332aec80ea61280d9cf4312d36d`, pre-registration commit `5ea385d`).
+
+### 5.1 Calibration & Gates (`analysis/C159_gates.json`, 254.1 s)
+
+All gates passed before Voynich's true line orientation was evaluated:
+
+| Gate | Target | Result | Bar | Verdict |
+|---|---|---:|---:|---|
+| G0 | Determinism & full-reversal invariance (seed 12083) | diff `0.00e+00` / `0.00e+00` | `< 1e-15` | **PASS** |
+| G-FPR | `ZL3b` blind `N-LINE-FLIP` hosts ($K=221, M=5356$) | **9 / 200** (4.5%) | `<= 9/200` ($P(	ext{pass}mid H_0)=0.9698$) | **PASS** |
+| G-FPR | `IT2a` blind `N-LINE-FLIP` hosts ($K=217, M=5192$) | **4 / 200** (2.0%) | `<= 9/200` ($P(	ext{pass}mid H_0)=0.9698$) | **PASS** |
+| G-FPR-MC | Stationary time-reversible MC (symmetrized `ZL3b` graph) | **4 / 200** (2.0%) | `<= 9/200` ($P(	ext{pass}mid H_0)=0.9698$) | **PASS** |
+| G-POW | `ZL3b` blind hosts + plant $phi^*=0.08$ (mean excess `+0.1174` bits) | **200 / 200** (100%) | `>= 160/200` | **PASS** |
+| G-POW | `IT2a` blind hosts + plant $phi^*=0.08$ (mean excess `+0.1176` bits) | **200 / 200** (100%) | `>= 160/200` | **PASS** |
+
+*Descriptive sensitivity ($phi = 0.06$, 50 blind hosts each):* `ZL3b` 50/50 (mean excess `+0.0733` bits), `IT2a` 50/50 (mean excess `+0.0693` bits).
+
+### 5.2 Primary H1 Test (`analysis/C159_real.json`, 36.2 s, Holm–Bonferroni over 2)
+
+| Corpus | $K$ ($n ge 20$) | $T_{	ext{branch}}$ (bits) | Null mean ± sd | Excess $E$ (bits) | $z$ | $p_{	ext{raw}}$ | $p_{	ext{Holm}}$ | Verdict |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| **`ZL3b`** | 221 | **0.3181** | 0.1575 ± 0.0087 | **+0.1606** | **+18.50** | 0.0005 | **0.0010** | **DETECTED** |
+| **`IT2a`** | 217 | **0.2773** | 0.1526 ± 0.0085 | **+0.1247** | **+14.75** | 0.0005 | **0.0010** | **DETECTED** |
+
+### 5.3 Descriptive Diagnostics (Outside Primary Multiplicity)
+
+1. **Currier A vs. Currier B (`ZL3b`):**
+   - Currier A: $K=67$, $T=0.3460$, excess `+0.1620` bits, $z=+7.98$, $p=0.0010$.
+   - Currier B: $K=154$, $T=0.3723$, excess `+0.2033` bits, $z=+17.25$, $p=0.0010$.
+2. **Comparison against 9 natural-language baselines & Timm–Schinner generator ($R=999$):**
+   - Voynich excess (`+0.1606` `ZL3b` / `+0.1247` `IT2a`) is **below every tested natural-language baseline** and **below the Timm–Schinner self-citation generator**:
+     - Finnish (Kivi, 35k): `+0.1766` ($z=+9.73$)
+     - Timm–Schinner generator: `+0.4337` ($z=+11.73$)
+     - Hebrew (Genesis, 35k): `+0.4921` ($z=+22.43$)
+     - Latin (Caesar / Descartes): `+0.6393` / `+0.6520` ($z=+18.49$ / $+22.51$)
+     - Italian (Machiavelli / Dante 35k): `+0.7048` / `+1.0247` ($z=+30.43$ / $+42.98$)
+     - Spanish (Cervantes 35k): `+0.9963` ($z=+40.10$)
+     - Finnish (Kalevala 35k): `+0.9976` ($z=+24.05$)
+     - English (Caesar 35k): `+1.2870` ($z=+46.36$)
+3. **Top asymmetric Voynich word types (replicated across both transcriptions):**
+   - **Right-constrained ($H_R < H_L$, negative $A(w)$):** `s` (`ZL3b` −1.80 / `IT2a` −1.17 bits), `r` (−1.08 / −0.93), `or` (−0.96 / −0.99), `d` (−0.61 in `ZL3b`).
+   - **Left-constrained ($H_L < H_R$, positive $A(w)$):** `aiin` (+1.38 / +0.99 bits), `keedy` (+0.96 / +0.80), `aiiin` (+0.85 / +0.84), `ain` (+0.80 in `ZL3b`), `keey` (+0.77 in `ZL3b`).
+
+### 5.4 Interpretation & Pointer for C160
+
+Word-level directional branching asymmetry is **unambiguously detected** in both Voynich transcriptions ($z = +18.50$ / $+14.75$, $p_{	ext{Holm}} = 0.001$), ruling out any stationary time-reversible word-order process. However, its magnitude (`+0.125–0.161` bits) is markedly weaker than all 9 natural-language baselines (`+0.177–1.287` bits) and the Timm–Schinner generator (`+0.434` bits), and its strongest contributors are short tokens (`s`, `r`, `or`, `d`) with negative asymmetry paired against frequent endings (`aiin`, `aiiin`, `ain`, `keedy`, `keey`) with positive asymmetry.
+
+**Pointer for C160 (`F-BRANCH` step 2):** Test whether the directional branching asymmetry survives when uncertain spaces are merged (`split_commas=False` in `ZL3b`) and short 1–2 glyph tokens are excluded — directly separating genuine **inter-word syntactic directionality** from **intra-word space-splitting** (cf. C075 `F-JUNC`, C077 `F-DIR`).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04 (an AI did this work) · *uma IA fez este trabalho*

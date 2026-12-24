@@ -1,0 +1,16 @@
+[REAL ZL3b] K=221 T=0.3181 null=0.1575+/-0.0087 excess=+0.1606 z=+18.50 p_up=0.0005
+[REAL IT2a] K=217 T=0.2773 null=0.1526+/-0.0085 excess=+0.1247 z=+14.75 p_up=0.0005
+[HOLM] {"ZL3b": {"p_raw": 0.0005, "p_holm": 0.001, "verdict": "DETECTED"}, "IT2a": {"p_raw": 0.0005, "p_holm": 0.001, "verdict": "DETECTED"}}
+[DESC Voynich-ZL3b-CurrierA ] K= 67 T=0.3460 excess=+0.1620 z= +7.98 p_up=0.0010
+[DESC Voynich-ZL3b-CurrierB ] K=154 T=0.3723 excess=+0.2033 z=+17.25 p_up=0.0010
+[DESC Latin-Caesar          ] K=110 T=0.9230 excess=+0.6393 z=+18.49 p_up=0.0010
+[DESC Latin-Descartes       ] K=118 T=0.9397 excess=+0.6520 z=+22.51 p_up=0.0010
+[DESC Italian-Dante-35k     ] K=169 T=1.3701 excess=+1.0247 z=+42.98 p_up=0.0010
+[DESC Italian-Machiavelli   ] K=171 T=1.0363 excess=+0.7048 z=+30.43 p_up=0.0010
+[DESC Spanish-Cervantes-35k ] K=162 T=1.3498 excess=+0.9963 z=+40.10 p_up=0.0010
+[DESC English-Caesar-35k    ] K=169 T=1.6668 excess=+1.2870 z=+46.36 p_up=0.0010
+[DESC Finnish-Kalevala-35k  ] K= 55 T=1.3050 excess=+0.9976 z=+24.05 p_up=0.0010
+[DESC Finnish-Kivi-35k      ] K=133 T=0.3966 excess=+0.1766 z= +9.73 p_up=0.0010
+[DESC Hebrew-Gen-35k        ] K=136 T=0.7834 excess=+0.4921 z=+22.43 p_up=0.0010
+[DESC TS-generator          ] K= 69 T=0.6639 excess=+0.4337 z=+11.73 p_up=0.0010
+[REAL DONE] elapsed=36.18s
