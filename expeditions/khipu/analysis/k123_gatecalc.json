@@ -1,0 +1,53 @@
+{
+ "stage": "gatecalc",
+ "design": {
+  "seeds": {
+   "scan": 6618,
+   "null": 6619,
+   "power": 6620
+  },
+  "null_corpus_seeds": [
+   66190,
+   66191,
+   66192,
+   66193,
+   66194
+  ],
+  "next_free": 6621
+ },
+ "gatecalc": {
+  "source": "analysis/k122_main.json null_rows (5 KFG null corpora, pooled exchangeable D5w; published K122) + conservative max with K121 rho_used",
+  "source_sha": "b9b2947e18f4846e8a436074d0b121f69824bd438ed41d35e602aea0974ec123",
+  "estimates_k122": {
+   "pop": {
+    "m": 5,
+    "n_khipu": 440,
+    "mean_rate": 0.03636363636363636,
+    "var": 0.18098985297162967,
+    "rho_moment": 0.008252030773197971
+   },
+   "all": {
+    "m": 5,
+    "n_khipu": 524,
+    "mean_rate": 0.03396946564885496,
+    "var": 0.1756856363025995,
+    "rho_moment": 0.0176866366794588
+   }
+  },
+  "rho_k121": 0.031270646609668884,
+  "rho_k122": 0.0176866366794588,
+  "rho_used": 0.031270646609668884,
+  "scope": "pop",
+  "n_khipu": 440,
+  "copies_per_khipu": 5,
+  "n": 2200,
+  "p0": 0.04999500049995,
+  "bar_count": 128,
+  "p_pass_H0_betabinomial": 0.9532402073820526,
+  "p_pass_H0_at_bar_minus_1": 0.9440480088583774,
+  "binomial_bar": 127,
+  "p_pass_binomial_at_bar": 0.9624752651281201,
+  "mean_count": 109.98900109989
+ },
+ "secs": 0.0
+}
