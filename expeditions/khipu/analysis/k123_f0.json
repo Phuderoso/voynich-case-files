@@ -1,0 +1,33 @@
+{
+ "stage": "f0",
+ "design": {
+  "seeds": {
+   "scan": 6618,
+   "null": 6619,
+   "power": 6620
+  },
+  "null_corpus_seeds": [
+   66190,
+   66191,
+   66192,
+   66193,
+   66194
+  ],
+  "next_free": 6621
+ },
+ "import": {
+  "k036_tool_sha": "20f1113effb11f47f15bdf356319b589f3b32bd145cb83450aafe713791bfea0",
+  "engine_sha": "395edc8b3f8a42c51df21136a1265caf83e9c9895f4ccd45f58bdfdb90830eee",
+  "stage_src_sha": "3fd3e3fed7dc101e4ee7676274bb0517990bb8ba155776a0e5a9a1ab9719748d",
+  "gatecalc_bar": 128,
+  "gatecalc_rho": 0.031270646609668884
+ },
+ "f0": {
+  "diffs": [],
+  "n_diffs": 0,
+  "pass_": true,
+  "okr_sha": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db",
+  "tool_secs": 418.6
+ },
+ "secs": 418.9
+}

@@ -1,0 +1,184 @@
+{
+ "stage": "decide",
+ "design": {
+  "seeds": {
+   "scan": 6618,
+   "null": 6619,
+   "power": 6620
+  },
+  "null_corpus_seeds": [
+   66190,
+   66191,
+   66192,
+   66193,
+   66194
+  ],
+  "next_free": 6621
+ },
+ "import": {
+  "k036_tool_sha": "20f1113effb11f47f15bdf356319b589f3b32bd145cb83450aafe713791bfea0",
+  "engine_sha": "395edc8b3f8a42c51df21136a1265caf83e9c9895f4ccd45f58bdfdb90830eee",
+  "stage_src_sha": "3fd3e3fed7dc101e4ee7676274bb0517990bb8ba155776a0e5a9a1ab9719748d",
+  "gatecalc_bar": 128,
+  "gatecalc_rho": 0.031270646609668884
+ },
+ "corpus": {
+  "n_xlsx": 695,
+  "xlsx_hash_mismatch": 0,
+  "partition_fail": 1,
+  "n_partitioned": 694,
+  "n_eligible": 524,
+  "n_pop": 440,
+  "thirds": [
+   34.333333333333314,
+   86.66666666666663
+  ],
+  "counts": {
+   "S0": 84,
+   "small": 147,
+   "mid": 146,
+   "large": 147
+  }
+ },
+ "decision": {
+  "f0_pass": true,
+  "g_size_match": {
+   "pop_x": 78,
+   "pop_n": 2200,
+   "bar": 128,
+   "pass_": true
+  },
+  "gate_F1": true,
+  "bh_calib": {
+   "F1": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "bh_gate": {
+   "F1": true
+  },
+  "fpr": {
+   "large": {
+    "n": 735,
+    "x": 31,
+    "fpr": 0.0422,
+    "binom_p_above": 0.8558971925071593,
+    "gate_pass": true
+   },
+   "pop": {
+    "n": 2200,
+    "x": 78,
+    "fpr": 0.0355,
+    "binom_p_above": 0.9995722881608371,
+    "gate_pass": true
+   },
+   "S0": {
+    "n": 420,
+    "x": 10,
+    "fpr": 0.0238,
+    "binom_p_above": 0.9977069867265768,
+    "gate_pass": true
+   },
+   "small": {
+    "n": 735,
+    "x": 24,
+    "fpr": 0.0327,
+    "binom_p_above": 0.9910356264798297,
+    "gate_pass": true
+   },
+   "mid": {
+    "n": 730,
+    "x": 23,
+    "fpr": 0.0315,
+    "binom_p_above": 0.9941922256525679,
+    "gate_pass": true
+   }
+  },
+  "n_F1": 23,
+  "F1": [
+   "KH0128/",
+   "KH0143/",
+   "KH0168/",
+   "KH0322/",
+   "KH0395/",
+   "KH0420/",
+   "KH0428/",
+   "KH0478/",
+   "KH0491/",
+   "KH0492/",
+   "KH0502/",
+   "KH0504/",
+   "KH0505/",
+   "KH0506/",
+   "KH0507/",
+   "KH0511/",
+   "KH0513/",
+   "KH0514/",
+   "KH0597/",
+   "KH0604A/",
+   "KH0674/",
+   "KH0677/",
+   "KH0695/"
+  ],
+  "okr14_present": [
+   "KH0322/",
+   "KH0395/",
+   "KH0420/",
+   "KH0428/",
+   "KH0478/",
+   "KH0491/",
+   "KH0492/",
+   "KH0502/",
+   "KH0504/",
+   "KH0506/",
+   "KH0507/",
+   "KH0511/",
+   "KH0513/",
+   "KH0514/"
+  ],
+  "okr14_missing": [],
+  "only_K121": [],
+  "only_K122": [],
+  "only_K123": [
+   "KH0428/",
+   "KH0597/",
+   "KH0677/"
+  ],
+  "power": {
+   "large": {
+    "4": {
+     "n": 145,
+     "hits_bh": 74,
+     "p05": 0.8276,
+     "bh_F1": 0.5103
+    },
+    "6": {
+     "n": 145,
+     "hits_bh": 102,
+     "p05": 0.9448,
+     "bh_F1": 0.7034
+    },
+    "8": {
+     "n": 145,
+     "hits_bh": 113,
+     "p05": 0.9586,
+     "bh_F1": 0.7793
+    }
+   }
+  },
+  "m_star_large": 4,
+  "power_khipus_reached": 147,
+  "power_capped": false,
+  "labels": {
+   "H1": "REPLICATED",
+   "H2a": "REPLICATED",
+   "H2b": "REPLICATED",
+   "H3": "NOT REPLICATED"
+  }
+ },
+ "secs": 1.1
+}
