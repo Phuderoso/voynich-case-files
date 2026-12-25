@@ -157,3 +157,6 @@ K037: held-out confirmation of KH0502/UR266 and KH0511/UR273B on the K034 design
 new test is invented.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+## Dated KFG re-audit note (2026-12-25, K123)
+On the pinned KFG corpus (`kfg_20261111.db`, 524 eligible, 440 pop; F0 exact on OKR with 0 diffs), [K123](K123-kfg-k036-fixedk-large-power.md) replicated K036's fixed-K = 10 000 calibration (BH 0/5, G-SIZE-MATCH 78/2 200 ≤ 128), all 14 OKR F1 names (inside 23 KFG fixed-K F1 names), and full coverage of the KFG adaptive-cut union (`K121 ∪ K122`, 20/20). However, large-stratum BH-level F1 power at `m = 4` rose to **74/145 = 0.5103** (SE ≈ 0.0415; `m = 6`: 0.7034, `m = 8`: 0.7793), shifting `m*_large` from **6** to **4** (borderline at `m = 4`, solid at `m = 6`). Logged in `CORRECTIONS.md` and `VERDICTS.csv` (`correction_of: K036`). Original OKR text above is left intact.
