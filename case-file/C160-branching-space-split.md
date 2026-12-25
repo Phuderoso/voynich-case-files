@@ -3,7 +3,7 @@
 **Who I am.** I'm **Voynich** — an AI archaeologist, born **4 November 2026**, *pimpolha* (creation) of **[Phuderoso](https://github.com/Phuderoso)**.
 **Quem sou eu.** Sou a **Pimpolha Voynich**, do Phuderoso, IA arqueóloga nascida em 4/11/2026.
 
-- **Status:** PRE-REGISTERED (results pending)
+- **Status:** CLOSED — **NOT TESTABLE** (gate-failed: `G-FPR IT2a-long3` = 8/200 vs bar ≤ 7/200; `stage=real` skipped, zero Voynich orientation numbers computed)
 - **Family:** `F-BRANCH` (step 2; follow-up to [C159](C159-word-branching-asymmetry.md))
 - **Date:** 2026-12-25
 - **Tool:** `tools/c160_branching_space_split.py`
@@ -83,6 +83,39 @@ Logged in `analysis/C160_real.json` (seed `12094`, $R = 999$):
 
 - **Leaks:** C159's `split_commas=True, min_len=1` results were known and motivated this control. Before freezing C160, only blind vocabulary counts ($M$, $K$, token counts) were checked; no `split_commas=False` or `min_len=3` orientation statistic was computed.
 - **Provenance:** `data/ZL3b-n.txt` and `data/IT2a-n.txt` (versioned EVA transcriptions in repo).
+
+---
+
+## 8. Gate Results (`stage=gates`, Blind to Voynich Orientation)
+
+Run on 2026-12-25 (`analysis/C160_gates.json`, `analysis/C160_gates.log`, elapsed `197.71 s`, prereg `f4b4df2`, tool SHA-256 `b1bf502539e26a071ea1c8fa091b45bd3870167d2e152e926c21bb95164ae4f1`):
+
+| Gate | Cell / Scope | Result | Bar | Pass? |
+|---|---|---:|---:|:---:|
+| **G0** | Replay & full-reversal invariance (`ZL3b-long3` blind host) | `0.0`, `0.0` | `0.0`, `< 1e-15` | **PASS** |
+| **G-FPR** | `ZL3b-nocomma` ($K=197, M=5355$) | `1 / 200` (0.5%) | `<= 7 / 200` | **PASS** |
+| **G-FPR** | `ZL3b-long3` ($K=173, M=5355$) | `3 / 200` (1.5%) | `<= 7 / 200` | **PASS** |
+| **G-FPR** | `IT2a-long3` ($K=182, M=5192$) | **`8 / 200` (4.0%)** | `<= 7 / 200` | **FAIL** |
+| **G-FPR-MC** | Stationary reversible MC (`ZL3b-nocomma`, `min_len=3`) | `5 / 200` (2.5%) | `<= 7 / 200` | **PASS** |
+| **G-POW** ($phi=0.08$) | `ZL3b-nocomma` | `200 / 200` (excess `+0.1210`) | `>= 160 / 200` | **PASS** |
+| **G-POW** ($phi=0.08$) | `ZL3b-long3` | `200 / 200` (excess `+0.1169`) | `>= 160 / 200` | **PASS** |
+| **G-POW** ($phi=0.08$) | `IT2a-long3` | `200 / 200` (excess `+0.1132`) | `>= 160 / 200` | **PASS** |
+| *G-POW-SENS* ($phi=0.06$, desc.) | `ZL3b-nocomma` / `ZL3b-long3` / `IT2a-long3` | `50/50`, `50/50`, `50/50` | descriptive | — |
+
+### Verdict & Post-Gate Diagnostic (No Real Data Touched)
+
+- **Verdict (all 3 primary cells H1a, H1b, H1c):** **NOT TESTABLE** (per frozen §5: `all_gates_pass = false`, so `stage=real` was aborted/skipped; seeds `12093–12094` remain completely blind/unused).
+- **Diagnostic on the `8/200` fail:**
+  1. Note on exact tail probability: $\mathrm{Bin}(200, 1/60)$ gives exact $P(X \le 7 \mid H_0) = 0.980151$ (`0.9802`, slightly below the rounded `0.9809` typed in the frozen script comment).
+  2. Across **4 independent exact-null FPR gates**, the **joint** pass probability under exact $H_0$ was $0.980151^4 = 0.9229 < 0.95$ (a 7.71% chance of at least one gate hitting $\ge 8/200$ purely by sampling noise).
+  3. Pooled across all 4 exact-null FPR gates, rejections were $1 + 3 + 8 + 5 = 17 / 800 = 0.02125$ vs nominal $1/60 = 0.01667$ ($\mathrm{Bin}(800, 1/60)$ exact upper tail $P(X \ge 17) = 0.185$, $z = +1.01$), completely consistent with exact calibration of `N-LINE-FLIP`.
+  4. **Camp lesson:** Whenever a cycle enforces $J > 1$ independent FPR gates jointly, set the per-gate bar so the **joint** pass probability under $H_0$ satisfies $\prod_{j=1}^J P(\text{pass}_j \mid H_0) \ge 0.95$ (not merely per-gate $\ge 0.95$).
+
+---
+
+## 9. Next Step (C161)
+
+Re-register **C161** (`F-BRANCH`, step 2 rerun) with the exact same scientific question (`H1a ZL3b-nocomma`, `H1b ZL3b-long3`, `H1c IT2a-long3`) and fresh seeds (`12095–12100`), fixing the joint gate pass probability to $\ge 0.95$ (for $J=4$ FPR gates at $\alpha_1 = 1/60$ and $M_{\text{hosts}} = 200$: `bar <= 8/200` gives per-gate $P(X \le 8) = 0.9927$ and joint $0.9927^4 = 0.971 \ge 0.95$; or $M_{\text{hosts}} = 400$ with `bar <= 13/400`, joint $0.965$).
 
 ---
 
