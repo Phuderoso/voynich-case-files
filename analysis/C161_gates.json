@@ -1,0 +1,128 @@
+{
+  "cycle": "C161",
+  "stage": "gates",
+  "tool_sha256": "75c19e28a1ccb956da20a5c5eda3fa6094408dca63b935779e6124321077752c",
+  "params": {
+    "min_occ": 20,
+    "R_gate": 299,
+    "M_hosts": 200,
+    "alpha_holm1": 0.016666666666666666,
+    "fpr_bar": 8,
+    "fpr_pass_prob_H0": 0.9932,
+    "fpr_joint_pass_prob_H0_J4": 0.9729,
+    "pow_bar": 160,
+    "phi_primary": 0.08,
+    "phi_sens": 0.06
+  },
+  "seeds": {
+    "G0": 12095,
+    "G_FPR": 12096,
+    "G_FPR_MC": 12097,
+    "G_POW": 12098,
+    "REAL": 12099,
+    "DESC": 12100
+  },
+  "G0": {
+    "replay_diff": 0.0,
+    "reversal_invariance_diff": 0.0,
+    "pass": true
+  },
+  "G_FPR": {
+    "ZL3b-nocomma": {
+      "K_types": 197,
+      "M_lines": 5355,
+      "hits": 4,
+      "total": 200,
+      "bar": 8,
+      "rate": 0.02,
+      "mean_obs": 0.14623433559399093,
+      "mean_null": 0.14573669983316573,
+      "pass": true
+    },
+    "ZL3b-long3": {
+      "K_types": 173,
+      "M_lines": 5355,
+      "hits": 4,
+      "total": 200,
+      "bar": 8,
+      "rate": 0.02,
+      "mean_obs": 0.14174479105163088,
+      "mean_null": 0.14138630197697416,
+      "pass": true
+    },
+    "IT2a-long3": {
+      "K_types": 182,
+      "M_lines": 5192,
+      "hits": 3,
+      "total": 200,
+      "bar": 8,
+      "rate": 0.015,
+      "mean_obs": 0.14912079976014822,
+      "mean_null": 0.14952491476544216,
+      "pass": true
+    }
+  },
+  "G_FPR_MC": {
+    "source": "ZL3b_nocomma_symmetrized_stationary_MC_min_len_3",
+    "hits": 2,
+    "total": 200,
+    "bar": 8,
+    "rate": 0.01,
+    "mean_K": 169.35,
+    "pass": true
+  },
+  "G_POW": {
+    "ZL3b-nocomma": {
+      "phi": 0.08,
+      "hits": 200,
+      "total": 200,
+      "bar": 160,
+      "rate": 1.0,
+      "mean_excess": 0.1208835568248352,
+      "min_excess": 0.0851207791964585,
+      "pass": true
+    },
+    "ZL3b-long3": {
+      "phi": 0.08,
+      "hits": 200,
+      "total": 200,
+      "bar": 160,
+      "rate": 1.0,
+      "mean_excess": 0.11510664578387003,
+      "min_excess": 0.0671875297804696,
+      "pass": true
+    },
+    "IT2a-long3": {
+      "phi": 0.08,
+      "hits": 200,
+      "total": 200,
+      "bar": 160,
+      "rate": 1.0,
+      "mean_excess": 0.11553416862355259,
+      "min_excess": 0.07906125669471095,
+      "pass": true
+    }
+  },
+  "G_POW_SENS": {
+    "ZL3b-nocomma": {
+      "phi": 0.06,
+      "hits": 50,
+      "total": 50,
+      "mean_excess": 0.0738480634357326
+    },
+    "ZL3b-long3": {
+      "phi": 0.06,
+      "hits": 50,
+      "total": 50,
+      "mean_excess": 0.06860108078801672
+    },
+    "IT2a-long3": {
+      "phi": 0.06,
+      "hits": 50,
+      "total": 50,
+      "mean_excess": 0.07022921584323934
+    }
+  },
+  "all_gates_pass": true,
+  "elapsed_sec": 192.55
+}

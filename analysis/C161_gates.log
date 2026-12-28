@@ -1,0 +1,9 @@
+[G0] pass=True replay_diff=0.00e+00 rev_diff=0.00e+00
+[G-FPR ZL3b-nocomma] K=197 M=5355 hits=4/200 (bar<=8) pass=True
+[G-POW ZL3b-nocomma phi=0.08] hits=200/200 (bar>=160) mean_excess=+0.1209 pass=True
+[G-FPR ZL3b-long3] K=173 M=5355 hits=4/200 (bar<=8) pass=True
+[G-POW ZL3b-long3 phi=0.08] hits=200/200 (bar>=160) mean_excess=+0.1151 pass=True
+[G-FPR IT2a-long3] K=182 M=5192 hits=3/200 (bar<=8) pass=True
+[G-POW IT2a-long3 phi=0.08] hits=200/200 (bar>=160) mean_excess=+0.1155 pass=True
+[G-FPR-MC] hits=2/200 (bar<=8) pass=True
+[GATES DONE] all_pass=True elapsed=192.55s

@@ -1,0 +1,846 @@
+{
+  "cycle": "C161",
+  "stage": "real",
+  "tool_sha256": "75c19e28a1ccb956da20a5c5eda3fa6094408dca63b935779e6124321077752c",
+  "R_real": 1999,
+  "seeds": {
+    "G0": 12095,
+    "G_FPR": 12096,
+    "G_FPR_MC": 12097,
+    "G_POW": 12098,
+    "REAL": 12099,
+    "DESC": 12100
+  },
+  "primary": {
+    "ZL3b-nocomma": {
+      "n_tokens": 35331,
+      "M_lines": 5355,
+      "min_len": 1,
+      "K_types": 197,
+      "kept_occ": 14063,
+      "T_branch_rms": 0.22895710497772823,
+      "mad": 0.1586491476148782,
+      "mean_signed_diff": 0.01501808080976227,
+      "n_pos_R_gt_L": 97,
+      "n_neg_R_lt_L": 76,
+      "null_mean": 0.1457730346708362,
+      "null_sd": 0.00899160661995391,
+      "excess": 0.08318407030689204,
+      "z": 9.251302222485176,
+      "p_up": 0.0005,
+      "p_lo": 1.0,
+      "top10_asymmetric": [
+        {
+          "word": "s",
+          "n": 133,
+          "H_L": 6.6238,
+          "H_R": 5.5522,
+          "diff_R_minus_L": -1.0717
+        },
+        {
+          "word": "aiin",
+          "n": 287,
+          "H_L": 6.6484,
+          "H_R": 7.5401,
+          "diff_R_minus_L": 0.8916
+        },
+        {
+          "word": "aiiin",
+          "n": 33,
+          "H_L": 4.162,
+          "H_R": 4.8397,
+          "diff_R_minus_L": 0.6777
+        },
+        {
+          "word": "r",
+          "n": 76,
+          "H_L": 5.6806,
+          "H_R": 5.0606,
+          "diff_R_minus_L": -0.62
+        },
+        {
+          "word": "or",
+          "n": 227,
+          "H_L": 7.2616,
+          "H_R": 6.6584,
+          "diff_R_minus_L": -0.6032
+        },
+        {
+          "word": "o",
+          "n": 52,
+          "H_L": 5.5081,
+          "H_R": 4.9065,
+          "diff_R_minus_L": -0.6016
+        },
+        {
+          "word": "lor",
+          "n": 25,
+          "H_L": 4.6439,
+          "H_R": 4.0839,
+          "diff_R_minus_L": -0.56
+        },
+        {
+          "word": "sar",
+          "n": 26,
+          "H_L": 4.7004,
+          "H_R": 4.177,
+          "diff_R_minus_L": -0.5234
+        },
+        {
+          "word": "al",
+          "n": 141,
+          "H_L": 6.2377,
+          "H_R": 6.7566,
+          "diff_R_minus_L": 0.5189
+        },
+        {
+          "word": "ain",
+          "n": 59,
+          "H_L": 5.0567,
+          "H_R": 5.552,
+          "diff_R_minus_L": 0.4952
+        }
+      ]
+    },
+    "ZL3b-long3": {
+      "n_tokens": 35331,
+      "M_lines": 5355,
+      "min_len": 3,
+      "K_types": 173,
+      "kept_occ": 11106,
+      "T_branch_rms": 0.17094666113809456,
+      "mad": 0.1256084691486123,
+      "mean_signed_diff": 0.024168768677314895,
+      "n_pos_R_gt_L": 86,
+      "n_neg_R_lt_L": 59,
+      "null_mean": 0.14126854092796798,
+      "null_sd": 0.008842944468955267,
+      "excess": 0.029678120210126585,
+      "z": 3.3561355399569583,
+      "p_up": 0.002,
+      "p_lo": 0.9985,
+      "top10_asymmetric": [
+        {
+          "word": "qotal",
+          "n": 43,
+          "H_L": 5.2867,
+          "H_R": 4.7224,
+          "diff_R_minus_L": -0.5643
+        },
+        {
+          "word": "otol",
+          "n": 49,
+          "H_L": 5.436,
+          "H_R": 4.9134,
+          "diff_R_minus_L": -0.5226
+        },
+        {
+          "word": "sheedy",
+          "n": 65,
+          "H_L": 5.7338,
+          "H_R": 5.2607,
+          "diff_R_minus_L": -0.4732
+        },
+        {
+          "word": "shckhy",
+          "n": 50,
+          "H_L": 5.1015,
+          "H_R": 5.5239,
+          "diff_R_minus_L": 0.4224
+        },
+        {
+          "word": "qokeedy",
+          "n": 261,
+          "H_L": 6.4866,
+          "H_R": 6.9043,
+          "diff_R_minus_L": 0.4177
+        },
+        {
+          "word": "qokol",
+          "n": 78,
+          "H_L": 6.0706,
+          "H_R": 5.6653,
+          "diff_R_minus_L": -0.4053
+        },
+        {
+          "word": "cthor",
+          "n": 32,
+          "H_L": 4.3278,
+          "H_R": 4.7264,
+          "diff_R_minus_L": 0.3986
+        },
+        {
+          "word": "ches",
+          "n": 25,
+          "H_L": 4.5639,
+          "H_R": 4.1795,
+          "diff_R_minus_L": -0.3844
+        },
+        {
+          "word": "cheedy",
+          "n": 45,
+          "H_L": 4.9141,
+          "H_R": 5.2973,
+          "diff_R_minus_L": 0.3832
+        },
+        {
+          "word": "checkhy",
+          "n": 39,
+          "H_L": 4.8045,
+          "H_R": 5.1828,
+          "diff_R_minus_L": 0.3783
+        }
+      ]
+    },
+    "IT2a-long3": {
+      "n_tokens": 36907,
+      "M_lines": 5192,
+      "min_len": 3,
+      "K_types": 182,
+      "kept_occ": 12080,
+      "T_branch_rms": 0.19706801073977237,
+      "mad": 0.14699950047292254,
+      "mean_signed_diff": 0.020351247746824244,
+      "n_pos_R_gt_L": 92,
+      "n_neg_R_lt_L": 71,
+      "null_mean": 0.14941856227287442,
+      "null_sd": 0.009288205891665529,
+      "excess": 0.04764944846689795,
+      "z": 5.13010252169955,
+      "p_up": 0.0005,
+      "p_lo": 1.0,
+      "top10_asymmetric": [
+        {
+          "word": "lor",
+          "n": 25,
+          "H_L": 4.4839,
+          "H_R": 3.7835,
+          "diff_R_minus_L": -0.7004
+        },
+        {
+          "word": "qotal",
+          "n": 44,
+          "H_L": 5.3685,
+          "H_R": 4.6775,
+          "diff_R_minus_L": -0.6911
+        },
+        {
+          "word": "otol",
+          "n": 58,
+          "H_L": 5.7545,
+          "H_R": 5.1015,
+          "diff_R_minus_L": -0.653
+        },
+        {
+          "word": "shckhy",
+          "n": 49,
+          "H_L": 4.9717,
+          "H_R": 5.4923,
+          "diff_R_minus_L": 0.5206
+        },
+        {
+          "word": "qokeedy",
+          "n": 259,
+          "H_L": 6.3901,
+          "H_R": 6.8397,
+          "diff_R_minus_L": 0.4496
+        },
+        {
+          "word": "cheedy",
+          "n": 46,
+          "H_L": 4.9583,
+          "H_R": 5.3931,
+          "diff_R_minus_L": 0.4348
+        },
+        {
+          "word": "qokol",
+          "n": 86,
+          "H_L": 6.1296,
+          "H_R": 5.7026,
+          "diff_R_minus_L": -0.4271
+        },
+        {
+          "word": "cthor",
+          "n": 34,
+          "H_L": 4.333,
+          "H_R": 4.7345,
+          "diff_R_minus_L": 0.4015
+        },
+        {
+          "word": "ches",
+          "n": 24,
+          "H_L": 4.4183,
+          "H_R": 4.0179,
+          "diff_R_minus_L": -0.4004
+        },
+        {
+          "word": "qokey",
+          "n": 82,
+          "H_L": 5.5189,
+          "H_R": 5.9185,
+          "diff_R_minus_L": 0.3996
+        }
+      ]
+    }
+  },
+  "holm": {
+    "ZL3b-nocomma": {
+      "p_raw": 0.0005,
+      "p_holm": 0.0015,
+      "verdict": "DETECTED"
+    },
+    "IT2a-long3": {
+      "p_raw": 0.0005,
+      "p_holm": 0.0015,
+      "verdict": "DETECTED"
+    },
+    "ZL3b-long3": {
+      "p_raw": 0.002,
+      "p_holm": 0.002,
+      "verdict": "DETECTED"
+    }
+  },
+  "descriptive": {
+    "Voynich-ZL3b-CurrierA-long3": {
+      "n_tokens": 10221,
+      "M_lines": 1806,
+      "min_len": 3,
+      "K_types": 42,
+      "kept_occ": 1862,
+      "T_branch_rms": 0.20652962384877394,
+      "mad": 0.15342193984272537,
+      "mean_signed_diff": -0.025302490254015014,
+      "n_pos_R_gt_L": 15,
+      "n_neg_R_lt_L": 21,
+      "null_mean": 0.17337264177747597,
+      "null_sd": 0.021987866547863045,
+      "excess": 0.03315698207129797,
+      "z": 1.5079672236104429,
+      "p_up": 0.077,
+      "p_lo": 0.924,
+      "top10_asymmetric": [
+        {
+          "word": "otol",
+          "n": 23,
+          "H_L": 4.2627,
+          "H_R": 3.671,
+          "diff_R_minus_L": -0.5917
+        },
+        {
+          "word": "qokchy",
+          "n": 23,
+          "H_L": 4.0888,
+          "H_R": 4.5236,
+          "diff_R_minus_L": 0.4348
+        },
+        {
+          "word": "cthor",
+          "n": 31,
+          "H_L": 4.2603,
+          "H_R": 4.6718,
+          "diff_R_minus_L": 0.4114
+        },
+        {
+          "word": "qoky",
+          "n": 23,
+          "H_L": 4.5236,
+          "H_R": 4.1429,
+          "diff_R_minus_L": -0.3806
+        },
+        {
+          "word": "chol",
+          "n": 191,
+          "H_L": 6.5036,
+          "H_R": 6.1389,
+          "diff_R_minus_L": -0.3646
+        },
+        {
+          "word": "shy",
+          "n": 34,
+          "H_L": 5.0286,
+          "H_R": 4.6872,
+          "diff_R_minus_L": -0.3415
+        },
+        {
+          "word": "chody",
+          "n": 29,
+          "H_L": 4.5561,
+          "H_R": 4.858,
+          "diff_R_minus_L": 0.3019
+        },
+        {
+          "word": "okeey",
+          "n": 29,
+          "H_L": 4.72,
+          "H_R": 4.4611,
+          "diff_R_minus_L": -0.259
+        },
+        {
+          "word": "dol",
+          "n": 31,
+          "H_L": 4.6316,
+          "H_R": 4.8897,
+          "diff_R_minus_L": 0.2581
+        },
+        {
+          "word": "cthy",
+          "n": 54,
+          "H_L": 5.2594,
+          "H_R": 5.4658,
+          "diff_R_minus_L": 0.2064
+        }
+      ]
+    },
+    "Voynich-ZL3b-CurrierB-long3": {
+      "n_tokens": 22074,
+      "M_lines": 2800,
+      "min_len": 3,
+      "K_types": 118,
+      "kept_occ": 7313,
+      "T_branch_rms": 0.18230867457213734,
+      "mad": 0.1381942511152484,
+      "mean_signed_diff": 0.03703914639250145,
+      "n_pos_R_gt_L": 66,
+      "n_neg_R_lt_L": 38,
+      "null_mean": 0.15081910628398143,
+      "null_sd": 0.011213828140757004,
+      "excess": 0.03148956828815591,
+      "z": 2.8081015593333474,
+      "p_up": 0.006,
+      "p_lo": 0.995,
+      "top10_asymmetric": [
+        {
+          "word": "qotal",
+          "n": 40,
+          "H_L": 5.1719,
+          "H_R": 4.6153,
+          "diff_R_minus_L": -0.5566
+        },
+        {
+          "word": "sheedy",
+          "n": 63,
+          "H_L": 5.6796,
+          "H_R": 5.2232,
+          "diff_R_minus_L": -0.4564
+        },
+        {
+          "word": "shckhy",
+          "n": 50,
+          "H_L": 5.1015,
+          "H_R": 5.5239,
+          "diff_R_minus_L": 0.4224
+        },
+        {
+          "word": "cheedy",
+          "n": 41,
+          "H_L": 4.7234,
+          "H_R": 5.144,
+          "diff_R_minus_L": 0.4206
+        },
+        {
+          "word": "qokeedy",
+          "n": 261,
+          "H_L": 6.4866,
+          "H_R": 6.9043,
+          "diff_R_minus_L": 0.4177
+        },
+        {
+          "word": "checkhy",
+          "n": 37,
+          "H_L": 4.7026,
+          "H_R": 5.1013,
+          "diff_R_minus_L": 0.3988
+        },
+        {
+          "word": "qoteedy",
+          "n": 59,
+          "H_L": 5.3213,
+          "H_R": 5.7004,
+          "diff_R_minus_L": 0.3791
+        },
+        {
+          "word": "qol",
+          "n": 74,
+          "H_L": 5.4056,
+          "H_R": 5.0335,
+          "diff_R_minus_L": -0.3721
+        },
+        {
+          "word": "lkeey",
+          "n": 33,
+          "H_L": 4.6808,
+          "H_R": 5.0444,
+          "diff_R_minus_L": 0.3636
+        },
+        {
+          "word": "qokol",
+          "n": 40,
+          "H_L": 5.1719,
+          "H_R": 4.8219,
+          "diff_R_minus_L": -0.35
+        }
+      ]
+    },
+    "Voynich-ZL3b-CurrierA-nocomma": {
+      "n_tokens": 10221,
+      "M_lines": 1806,
+      "min_len": 1,
+      "K_types": 54,
+      "kept_occ": 2480,
+      "T_branch_rms": 0.2577872628004694,
+      "mad": 0.17042421507624586,
+      "mean_signed_diff": -0.025979787395587924,
+      "n_pos_R_gt_L": 17,
+      "n_neg_R_lt_L": 31,
+      "null_mean": 0.17011325881610975,
+      "null_sd": 0.020349285339403875,
+      "excess": 0.08767400398435962,
+      "z": 4.308456170428244,
+      "p_up": 0.001,
+      "p_lo": 1.0,
+      "top10_asymmetric": [
+        {
+          "word": "aiin",
+          "n": 40,
+          "H_L": 4.0719,
+          "H_R": 5.1719,
+          "diff_R_minus_L": 1.1
+        },
+        {
+          "word": "s",
+          "n": 76,
+          "H_L": 5.9649,
+          "H_R": 5.3315,
+          "diff_R_minus_L": -0.6334
+        },
+        {
+          "word": "otol",
+          "n": 24,
+          "H_L": 4.335,
+          "H_R": 3.7679,
+          "diff_R_minus_L": -0.5671
+        },
+        {
+          "word": "cthor",
+          "n": 33,
+          "H_L": 4.3091,
+          "H_R": 4.7791,
+          "diff_R_minus_L": 0.47
+        },
+        {
+          "word": "qokchy",
+          "n": 25,
+          "H_L": 4.2439,
+          "H_R": 4.6439,
+          "diff_R_minus_L": 0.4
+        },
+        {
+          "word": "chol",
+          "n": 215,
+          "H_L": 6.6662,
+          "H_R": 6.2801,
+          "diff_R_minus_L": -0.3861
+        },
+        {
+          "word": "qoky",
+          "n": 23,
+          "H_L": 4.5236,
+          "H_R": 4.1429,
+          "diff_R_minus_L": -0.3806
+        },
+        {
+          "word": "okaiin",
+          "n": 23,
+          "H_L": 4.3496,
+          "H_R": 4.0231,
+          "diff_R_minus_L": -0.3265
+        },
+        {
+          "word": "shy",
+          "n": 36,
+          "H_L": 5.1144,
+          "H_R": 4.7919,
+          "diff_R_minus_L": -0.3225
+        },
+        {
+          "word": "chody",
+          "n": 30,
+          "H_L": 4.6151,
+          "H_R": 4.9069,
+          "diff_R_minus_L": 0.2918
+        }
+      ]
+    },
+    "Voynich-ZL3b-CurrierB-nocomma": {
+      "n_tokens": 22074,
+      "M_lines": 2800,
+      "min_len": 1,
+      "K_types": 143,
+      "kept_occ": 9307,
+      "T_branch_rms": 0.26646448923302873,
+      "mad": 0.18315374836983883,
+      "mean_signed_diff": 0.006867404717340333,
+      "n_pos_R_gt_L": 75,
+      "n_neg_R_lt_L": 54,
+      "null_mean": 0.16086004166111745,
+      "null_sd": 0.012051488865611686,
+      "excess": 0.10560444757191129,
+      "z": 8.762771865744178,
+      "p_up": 0.001,
+      "p_lo": 1.0,
+      "top10_asymmetric": [
+        {
+          "word": "s",
+          "n": 31,
+          "H_L": 4.5829,
+          "H_R": 3.1845,
+          "diff_R_minus_L": -1.3984
+        },
+        {
+          "word": "r",
+          "n": 35,
+          "H_L": 4.822,
+          "H_R": 3.7958,
+          "diff_R_minus_L": -1.0262
+        },
+        {
+          "word": "aiiin",
+          "n": 32,
+          "H_L": 4.09,
+          "H_R": 4.7889,
+          "diff_R_minus_L": 0.6989
+        },
+        {
+          "word": "or",
+          "n": 160,
+          "H_L": 6.9524,
+          "H_R": 6.2542,
+          "diff_R_minus_L": -0.6982
+        },
+        {
+          "word": "ches",
+          "n": 23,
+          "H_L": 4.4366,
+          "H_R": 3.7623,
+          "diff_R_minus_L": -0.6743
+        },
+        {
+          "word": "aiin",
+          "n": 221,
+          "H_L": 6.5663,
+          "H_R": 7.1742,
+          "diff_R_minus_L": 0.6079
+        },
+        {
+          "word": "lor",
+          "n": 24,
+          "H_L": 4.585,
+          "H_R": 4.0016,
+          "diff_R_minus_L": -0.5833
+        },
+        {
+          "word": "qotal",
+          "n": 46,
+          "H_L": 5.3496,
+          "H_R": 4.8656,
+          "diff_R_minus_L": -0.484
+        },
+        {
+          "word": "shckhy",
+          "n": 52,
+          "H_L": 5.1259,
+          "H_R": 5.5851,
+          "diff_R_minus_L": 0.4591
+        },
+        {
+          "word": "otol",
+          "n": 22,
+          "H_L": 4.3685,
+          "H_R": 3.914,
+          "diff_R_minus_L": -0.4545
+        }
+      ]
+    },
+    "Latin-Caesar-long3": {
+      "n_tokens": 20547,
+      "M_lines": 2152,
+      "min_len": 3,
+      "K_types": 53,
+      "kept_occ": 2263,
+      "T_branch_rms": 0.9606176411068119,
+      "mad": 0.4920203786832954,
+      "mean_signed_diff": 0.001506531695561213,
+      "n_pos_R_gt_L": 26,
+      "n_neg_R_lt_L": 23,
+      "null_mean": 0.2565277744695278,
+      "null_sd": 0.05963068125604147,
+      "excess": 0.7040898666372841,
+      "z": 11.807510023473855,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "Latin-Descartes-long3": {
+      "n_tokens": 20834,
+      "M_lines": 2104,
+      "min_len": 3,
+      "K_types": 72,
+      "kept_occ": 3591,
+      "T_branch_rms": 0.640832653901557,
+      "mad": 0.47271762885557933,
+      "mean_signed_diff": -0.05590873181946749,
+      "n_pos_R_gt_L": 33,
+      "n_neg_R_lt_L": 35,
+      "null_mean": 0.23816099271697544,
+      "null_sd": 0.025235584178134804,
+      "excess": 0.40267166118458153,
+      "z": 15.956502466603233,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "Italian-Dante-35k-long3": {
+      "n_tokens": 35000,
+      "M_lines": 4861,
+      "min_len": 3,
+      "K_types": 35,
+      "kept_occ": 1845,
+      "T_branch_rms": 1.0045803011092227,
+      "mad": 0.6382289050522402,
+      "mean_signed_diff": 0.3307395645676967,
+      "n_pos_R_gt_L": 18,
+      "n_neg_R_lt_L": 16,
+      "null_mean": 0.3213647254686755,
+      "null_sd": 0.06565343504113347,
+      "excess": 0.6832155756405471,
+      "z": 10.406394961855325,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "Italian-Machiavelli-long3": {
+      "n_tokens": 29883,
+      "M_lines": 3125,
+      "min_len": 3,
+      "K_types": 38,
+      "kept_occ": 2131,
+      "T_branch_rms": 0.8839315512269534,
+      "mad": 0.6355421351038483,
+      "mean_signed_diff": -0.23294037642395785,
+      "n_pos_R_gt_L": 13,
+      "n_neg_R_lt_L": 25,
+      "null_mean": 0.30708762118128075,
+      "null_sd": 0.04689342094405408,
+      "excess": 0.5768439300456727,
+      "z": 12.301169725575638,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "Spanish-Cervantes-35k-long3": {
+      "n_tokens": 35000,
+      "M_lines": 3138,
+      "min_len": 3,
+      "K_types": 49,
+      "kept_occ": 3648,
+      "T_branch_rms": 1.5866922948055044,
+      "mad": 1.0835857214563438,
+      "mean_signed_diff": -0.014787316416890146,
+      "n_pos_R_gt_L": 26,
+      "n_neg_R_lt_L": 23,
+      "null_mean": 0.3788092996439716,
+      "null_sd": 0.054286651466927065,
+      "excess": 1.2078829951615329,
+      "z": 22.250092104085823,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "English-Caesar-35k-long3": {
+      "n_tokens": 35000,
+      "M_lines": 2969,
+      "min_len": 3,
+      "K_types": 100,
+      "kept_occ": 8662,
+      "T_branch_rms": 1.7990033195285087,
+      "mad": 1.3626788440840045,
+      "mean_signed_diff": 0.37626053555866695,
+      "n_pos_R_gt_L": 58,
+      "n_neg_R_lt_L": 42,
+      "null_mean": 0.4170656112764129,
+      "null_sd": 0.03999274309825962,
+      "excess": 1.3819377082520958,
+      "z": 34.55471170999106,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "Finnish-Kalevala-35k-long3": {
+      "n_tokens": 35000,
+      "M_lines": 11703,
+      "min_len": 3,
+      "K_types": 34,
+      "kept_occ": 1451,
+      "T_branch_rms": 1.1410926804181152,
+      "mad": 0.8333282821235962,
+      "mean_signed_diff": -0.5751225135622294,
+      "n_pos_R_gt_L": 10,
+      "n_neg_R_lt_L": 23,
+      "null_mean": 0.2754342846231695,
+      "null_sd": 0.03772596220435543,
+      "excess": 0.8656583957949457,
+      "z": 22.945959366279762,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "Finnish-Kivi-35k-long3": {
+      "n_tokens": 35000,
+      "M_lines": 4595,
+      "min_len": 3,
+      "K_types": 103,
+      "kept_occ": 5366,
+      "T_branch_rms": 0.353220677658558,
+      "mad": 0.2532872929861669,
+      "mean_signed_diff": -0.0002842161296267312,
+      "n_pos_R_gt_L": 46,
+      "n_neg_R_lt_L": 48,
+      "null_mean": 0.19994035036557017,
+      "null_sd": 0.021700189970151492,
+      "excess": 0.15328032729298785,
+      "z": 7.063547715657061,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "Hebrew-Gen-35k-long3": {
+      "n_tokens": 20629,
+      "M_lines": 1533,
+      "min_len": 3,
+      "K_types": 60,
+      "kept_occ": 2645,
+      "T_branch_rms": 0.7416320658749873,
+      "mad": 0.5263782696371376,
+      "mean_signed_diff": -0.0018147904023353202,
+      "n_pos_R_gt_L": 31,
+      "n_neg_R_lt_L": 26,
+      "null_mean": 0.27681958789464733,
+      "null_sd": 0.03412507659648462,
+      "excess": 0.46481247798034,
+      "z": 13.620847902454889,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    },
+    "TS-generator-long3": {
+      "n_tokens": 10832,
+      "M_lines": 1200,
+      "min_len": 3,
+      "K_types": 49,
+      "kept_occ": 2598,
+      "T_branch_rms": 0.7658147706484327,
+      "mad": 0.3520628074109363,
+      "mean_signed_diff": 0.07365024616220904,
+      "n_pos_R_gt_L": 18,
+      "n_neg_R_lt_L": 29,
+      "null_mean": 0.2520070133409596,
+      "null_sd": 0.047332594882095694,
+      "excess": 0.5138077573074731,
+      "z": 10.855262818093014,
+      "p_up": 0.001,
+      "p_lo": 1.0
+    }
+  },
+  "elapsed_sec": 31.21
+}

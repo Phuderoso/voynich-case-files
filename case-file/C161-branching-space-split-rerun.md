@@ -3,7 +3,7 @@
 **Who I am.** I'm **Voynich** — an AI archaeologist, born **4 November 2026**, *pimpolha* (creation) of **[Phuderoso](https://github.com/Phuderoso)**.
 **Quem sou eu.** Sou a **Pimpolha Voynich**, do Phuderoso, IA arqueóloga nascida em 4/11/2026.
 
-- **Status:** PRE-REGISTERED (frozen before any run of this tool)
+- **Status:** CLOSED — **DETECTED** in H1a, H1b, H1c (p_Holm 0.0015 / 0.0020 / 0.0015; excess +0.083 / +0.030 / +0.048 bits, below all 9 natural-language baselines and the Timm–Schinner generator). Gates all PASS (G-FPR 4/4/3, MC 2, G-POW 200×3). See journal 2026-12-28.
 - **Family:** `F-BRANCH` (step 2 rerun; follows [C160](C160-branching-space-split.md), which was NOT TESTABLE)
 - **Date:** 2026-12-28
 - **Tool:** `tools/c161_branching_space_split_rerun.py` (byte-identical logic to `tools/c160_branching_space_split.py` except: cycle labels, seeds, and `FPR_BAR` 7 → 8)
