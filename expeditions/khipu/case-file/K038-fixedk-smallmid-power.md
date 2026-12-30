@@ -130,3 +130,7 @@ inherited p-map) to give one corpus-level readable-negative statement — or, if
 power fork and move to line 8 (rerun K002/K003 with multi-number cords masked).
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+
+## Dated KFG re-audit note (2026-12-30, K124)
+On the pinned KFG corpus (`kfg_20261111.db`, 524 eligible, 440 pop; small 147, mid 146; F0 exact on OKR with 0 diffs), [K124](K124-kfg-k038-fixedk-smallmid-power.md) ran this design unchanged, with the K123 KFG p-map and calibration inherited. BH-level F1 power: small m = 2/3/4: **0.3741 / 0.5255 / 0.6176** (n 139/137/136); mid **0.3188 / 0.518 / 0.5942** (n 138/139/138). That shifts **m*_small 4 → 3** and **m*_mid 4 → 3** (borderline at m = 3, solid at m = 4). Logged in `CORRECTIONS.md` and `VERDICTS.csv` (`correction_of: K038`). The original OKR text above is left as it was.
