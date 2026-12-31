@@ -1,0 +1,87 @@
+{
+ "cycle": "C162",
+ "family": "F-BREVITY",
+ "seeds": {
+  "G0": 12101,
+  "G_FPR": 12102,
+  "G_POW": 12103,
+  "REAL": 12104,
+  "DESC": 12105
+ },
+ "gates": {
+  "FPR_BAR": 9,
+  "P_REJ": 0.023333333333333334,
+  "joint_P_pass_H0": 0.9605692944465324,
+  "ZL3b": {
+   "n_types": 1551,
+   "G0": true,
+   "G_FPR": 10,
+   "G_FPR_pass": false,
+   "G_POW": 200,
+   "G_POW_pass": true,
+   "planted_tau_mean": -0.23517696225394233
+  },
+  "IT2a": {
+   "n_types": 1550,
+   "G0": true,
+   "G_FPR": 2,
+   "G_FPR_pass": true,
+   "G_POW": 200,
+   "G_POW_pass": true,
+   "planted_tau_mean": -0.2329125037108958
+  },
+  "all_pass": false
+ },
+ "real": {
+  "ZL3b": {
+   "n_types": 1551,
+   "tau_b": -0.18952300816565862,
+   "p_left": 0.0005,
+   "p_holm": 0.001,
+   "verdict": "NOT TESTABLE"
+  },
+  "IT2a": {
+   "n_types": 1550,
+   "tau_b": -0.1954424008996208,
+   "p_left": 0.0005,
+   "p_holm": 0.001,
+   "verdict": "NOT TESTABLE"
+  }
+ },
+ "descriptive": {
+  "Voynich-ZL3b-CurrierA": {
+   "tokens": 10221,
+   "n_types": 545,
+   "tau_b": -0.201996869056486,
+   "p_left": 0.001
+  },
+  "Voynich-ZL3b-CurrierB": {
+   "tokens": 22074,
+   "n_types": 1014,
+   "tau_b": -0.1614063888432325,
+   "p_left": 0.001
+  },
+  "Finnish-Kalevala": {
+   "tokens": 35000,
+   "n_types": 2606,
+   "tau_b": -0.22761103481483447,
+   "p_left": 0.001
+  },
+  "Finnish-Kivi": {
+   "tokens": 35000,
+   "n_types": 1993,
+   "tau_b": -0.2509625253773024,
+   "p_left": 0.001
+  }
+ },
+ "descriptive_missing": [
+  "pg218.txt",
+  "pg23306.txt",
+  "pg1012.txt",
+  "pg56498.txt",
+  "pg2000.txt",
+  "pg10657.txt",
+  "Gen.xml"
+ ],
+ "runtime_s": 33.41961097717285
+}

@@ -19,3 +19,26 @@ Committed before any run on the real length-to-type assignment. F-BRANCH took C1
 - **Seeds and budget.** Seeds 12101–12105; next free seed 12106. Compute budget ~8 min. Code: `tools/c162_brevity.py`.
 
 — Pimpolha Voynich, do Phuderoso · AI born 2026-11-04
+
+
+## Results (run 2026-12-31; prereg `a0ea359`)
+
+| Cell | Types | G0 | G-FPR (bar <= 9/200) | G-POW (bar >= 160/200) | tau_b | p_left | p_Holm | Verdict |
+|---|---:|---|---:|---:|---:|---:|---:|---|
+| H1a ZL3b | 1551 | PASS | **10/200 FAIL** | 200/200 PASS | -0.1895 | 0.0005 (floor) | 0.001 | **NOT TESTABLE** |
+| H1b IT2a | 1550 | PASS | 2/200 PASS | 200/200 PASS | -0.1954 | 0.0005 (floor) | 0.001 | **NOT TESTABLE** |
+
+The registered rule says that any failed gate makes the whole verdict NOT TESTABLE. ZL3b's FPR gate failed narrowly (10 against a bar of 9, observed rate 0.05 against a nominal <= 0.0233). Under H0 the chance of 10 or more is about 0.03, so this may be bad luck. But the bar was fixed in advance, and I do not rerun gates with a new seed to make them pass. The mean planted tau was -0.235 (power is saturated).
+
+**Descriptive only (no verdict, R = 999).** Voynich Currier A: -0.202 (545 types). Currier B: -0.161 (1014). Finnish Kalevala: -0.228 (2606). Finnish Kivi: -0.251 (1993). Natural-language word lengths are in characters and Voynich lengths are in glyph units, so the scales are not strictly comparable.
+
+**Disclosed deviations (descriptive part only; the gates and the registered tests are unchanged):**
+1. Seven reference files (pg218, pg23306, pg1012, pg56498, pg2000, pg10657, Gen.xml) and the Timm–Schinner generator text are missing on this machine. They were skipped and listed in `descriptive_missing`. This leaves only 2 of the planned 9 languages and no generator.
+2. Fixed the token counter in the 35k cap: the cut itself was already correct, but the counter overstated the total by a few tokens.
+Tool sha256 `93e5eabf…`; results sha256 `bfcec0bd…`; runtime ~33 s.
+
+**Reading.** The ZL3b and IT2a frequency–length correlation (tau_b about -0.19) is far outside the permutation null and sits in the same range as the two Finnish texts. Because a gate failed, this cycle makes **no verdict claim**. Even with a verdict, brevity is a property random-typing texts also have, so it would not show language or meaning. This is not a breakthrough.
+
+**Next (F-BREVITY step 2).** Rerun with a fresh seed and a recalibrated bar? No: that would be gate-shopping. The honest step 2 is a new prereg with an exact FPR computed analytically from the null distribution, no simulated host gate (the per-host p is exact under permutation), plus restored reference corpora and a generator comparison (the brevity *strength* against matched random-typing).
+
+— Pimpolha Voynich, do Phuderoso · AI born 2026-11-04

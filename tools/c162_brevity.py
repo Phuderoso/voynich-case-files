@@ -125,26 +125,29 @@ def run_real(out, gates_ok):
         r["p_holm"] = pa
         r["verdict"] = "NOT TESTABLE" if not gates_ok else ("DETECTED" if pa <= ALPHA_FW else "NOT DETECTED")
     out["real"] = res; print("[REAL]", res, flush=True)
-    C = "data/corpora/"; desc = {}
+    C = "data/corpora/"; desc = {}; missing = []
+    G = lambda fn: T.gutenberg(C+fn) if os.path.exists(C+fn) else (missing.append(fn) or None)
+    Hb = lambda fn: T.hebrew(C+fn) if os.path.exists(C+fn) else (missing.append(fn) or None)
     corp = [("Voynich-ZL3b-CurrierA", T.voynich("data/ZL3b-n.txt", split_commas=False, lang="A"), vunits),
             ("Voynich-ZL3b-CurrierB", T.voynich("data/ZL3b-n.txt", split_commas=False, lang="B"), vunits),
-            ("Latin-Caesar", T.gutenberg(C+"pg218.txt"), chars), ("Latin-Descartes", T.gutenberg(C+"pg23306.txt"), chars),
-            ("Italian-Dante", T.gutenberg(C+"pg1012.txt"), chars), ("Italian-Machiavelli", T.gutenberg(C+"pg56498.txt"), chars),
-            ("Spanish-Cervantes", T.gutenberg(C+"pg2000.txt"), chars), ("English-Caesar", T.gutenberg(C+"pg10657.txt"), chars),
-            ("Finnish-Kalevala", T.gutenberg(C+"pg7000.txt"), chars), ("Finnish-Kivi", T.gutenberg(C+"pg11940.txt"), chars),
-            ("Hebrew-Gen", T.hebrew(C+"Gen.xml"), chars)]
+            ("Latin-Caesar", G("pg218.txt"), chars), ("Latin-Descartes", G("pg23306.txt"), chars),
+            ("Italian-Dante", G("pg1012.txt"), chars), ("Italian-Machiavelli", G("pg56498.txt"), chars),
+            ("Spanish-Cervantes", G("pg2000.txt"), chars), ("English-Caesar", G("pg10657.txt"), chars),
+            ("Finnish-Kalevala", G("pg7000.txt"), chars), ("Finnish-Kivi", G("pg11940.txt"), chars),
+            ("Hebrew-Gen", Hb("Gen.xml"), chars)]
     if os.path.exists(C+"ts_generated_text.txt"):
         corp.append(("TS-generator", [x.split() for x in open(C+"ts_generated_text.txt", encoding="utf-8", errors="replace") if x.strip() and not x.startswith("#")], vunits))
     for i, (name, lines, fn) in enumerate(corp):
+        if lines is None: continue  # reference corpus file absent on this machine (disclosed in out["descriptive_missing"])
         n = 0; cut = []
         for x in lines:  # equal-size cap: 35k tokens
             if n >= 35000: break
-            cut.append(x[:35000-n]); n += len(x)
+            cut.append(x[:35000-n]); n += len(cut[-1])
         ws, f, l = types_of(cut, fn); t = Tau(f, l)
         tau, p = t.p_left(l, 999, np.random.default_rng(SEEDS["DESC"]*100+i))
         desc[name] = {"tokens": n, "n_types": int(len(f)), "tau_b": tau, "p_left": p}
         print("[DESC]", name, desc[name], flush=True)
-    out["descriptive"] = desc
+    out["descriptive"] = desc; out["descriptive_missing"] = missing
 
 if __name__ == "__main__":
     stage = sys.argv[1] if len(sys.argv) > 1 else "all"; t0 = time.time()
